@@ -161,7 +161,7 @@ def on_sayfa(vids, news, logo_yol='/assets/basin/logo/', btn_call='', btn_wa='')
     return CSS + ('<section class="bd-on" aria-label="Basın dosyası">'
         '<div class="bd-ust"><span>RN Psikoloji · Çayyolu</span><span>Basın dosyası</span></div>'
         '<p class="bd-bas">Ekranda ve Gazetelerde</p>'
-        '<div class="bd-alt"><span>Kurucumuz Psikolog Rojin Nazik</span><span>13 yıl deneyim</span><span>3 kitap</span></div>'
+        '<div class="bd-alt"><span>Kurucumuz Psikolog Rojin Nazik</span><span>2014’ten beri psikolog</span><span>3 kitap</span></div>'
         '<p class="bd-ms"><b>MANŞET</b><a href="%s" target="_blank" rel="noopener" data-m="%s">%s<small>%s</small></a></p>'
         '<div class="bd-iki"><div class="bd-mon" data-kanal="%s"><div class="bd-ekr">%s<div class="bd-yt"></div><div class="bd-kar"></div>'
         '<span class="bd-bug"><i></i>YAYINDA</span><button class="bd-ses" type="button" hidden aria-pressed="false">🔊 Sesi aç</button>'
