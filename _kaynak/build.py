@@ -481,7 +481,7 @@ def business_ld():
             'sameAs': [IG_ROJIN],
             'founder': {'@type': 'Person', '@id': 'https://www.psikologrojinnazik.com/#rojin-nazik', 'name': 'Rojin Nazik', 'jobTitle': 'Psikolog',
                         'url': SITE + '/psikolog-rojin-nazik/', 'sameAs': ['https://www.wikidata.org/wiki/Q141626009', 'https://www.psikologrojinnazik.com/rojin-nazik-biyografi/', IG_ROJIN, 'https://www.tiktok.com/@psikologrojinnazik', 'https://www.youtube.com/channel/UCvpDFha6SY2jnBxZ4Ja8FOA', 'https://tr.linkedin.com/in/rojin-nazik-a96137209']},
-            'employee': [{'@type': 'Person', 'name': 'Elif Erdoğan', 'jobTitle': 'Psikolog', 'url': SITE + '/psikolog-elif-erdogan/',
+            'employee': [{'@type': 'Person', '@id': 'https://psikologeliferdogan.com/#elif-erdogan', 'name': 'Elif Erdoğan', 'jobTitle': 'Psikolog', 'url': SITE + '/psikolog-elif-erdogan/',
                           'sameAs': ['https://psikologeliferdogan.com/', IG_ELIF]}]}
 
 def ld(*objs):
@@ -1351,7 +1351,7 @@ def main():
         sm.append('<url><loc>%s%s</loc>%s</url>' % (SITE, p, ('<lastmod>%s</lastmod>' % mod) if mod else ''))
     sm.append('</urlset>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(sm))
-    open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nDisallow: /_kaynak/\n\nSitemap: %s/sitemap.xml\n' % SITE)
+    open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nDisallow: /_kaynak/\n\n# Yapay zekâ arama botları açıkça izinli (3 Ara)\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: PerplexityBot\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Google-Extended\nUser-agent: Bingbot\nAllow: /\nDisallow: /_kaynak/\n\nSitemap: %s/sitemap.xml\n' % SITE)
     # 23 Kas 2026: Çayyolu sunucusu yük altında ara sıra 502 veriyor; ölçüm ve form betikleri
     # yüklenemezse 1,5 ve 4 sn sonra farklı adresle yeniden denenir (dönüşüm kaybını önler).
     yedekli_betikler(ROOT)
