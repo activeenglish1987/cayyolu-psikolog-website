@@ -738,6 +738,8 @@ def home_page(recs, posts):
         for k in range(0, len(ps) - 1, 2):
             if len(ps[k]) > 60 and len(ps[k + 1]) < 40:
                 reviews.append((ps[k], ps[k + 1]))
+    # 3 Ara: isimli danışan yorumları sitede yayımlanmaz (sağlık tanıtım mevzuatı riski, 'en iyi'/'doktor' ifadeleri); yorumlar Google profilinde okunur
+    reviews = []
     REVIEWS[:] = reviews
     hero_img = opt('assets/img/rojin-nazik-acilis-2.jpg', 840, 'hero-rojin-studyo')
     office1 = opt('wp-content/uploads/2024/05/seans-odasi-1.jpg', 900, 'seans-odasi')
@@ -748,7 +750,7 @@ def home_page(recs, posts):
     press_html = ''.join('<figure class="press-item">%s<figcaption>%s</figcaption></figure>' % (img(opt(p, 560), 'Psikolog Rojin Nazik – ' + n), esc(n)) for p, n in press)
     books = [('wp-content/uploads/2024/05/bir-hayatla-evlenmek.webp', 'Bir Hayatla Evlenmek'), ('wp-content/uploads/2024/05/bir-odanin-otesi-500x500-1.webp', 'Bir Odanın Ötesi'), ('wp-content/uploads/2024/05/dengeyi-yakalamak.webp', 'Dengeyi Yakalamak')]
     books_html = ''.join('<figure class="book">%s<figcaption>%s</figcaption></figure>' % (img(opt(p, 420), n + ' – Rojin Nazik'), esc(n)) for p, n in books)
-    reviews_html = ''.join('<figure class="review"><blockquote>%s</blockquote><figcaption>%s</figcaption></figure>' % (esc(t), esc(n)) for t, n in reviews[:5])
+    reviews_html = ('<p style="grid-column:1/-1;margin:0">Danışanlarımızın değerlendirmelerini <a href="https://www.google.com/maps/search/?api=1&amp;query=RN+Psikoloji+%C3%87ayyolu+%C5%9Eubesi" target="_blank" rel="noopener">Google profilimizde</a> okuyabilirsiniz.</p>')
     # Ana sayfada semt bağlantıları açıklamalı kart (28 Ekim): sitenin en güçlü sayfasından semt sayfalarına bağlamlı bağlantı
     areas_html = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;width:100%%;margin-bottom:14px">%s</div>' % ''.join(
         '<a href="%s" style="display:block;padding:14px 16px;border:1px solid #E3E8F0;border-radius:14px;background:#fff;text-decoration:none;color:inherit">'
@@ -868,7 +870,7 @@ def home_page(recs, posts):
        'experts': expert_cards(), 'h_svc': section_head('Hizmetler', 'Hangi konuda destek almak istersiniz?'), 'services': service_cards(),
        'wa_help': wa('Merhaba, hangi hizmetin bana uygun olduğunu öğrenmek istiyorum.'),
        'press': press_html, 'sov': __import__('basin_sov').bant('cayyolu'), 'books': books_html, 'arrow': ICON['arrow'],
-       'h_rev': section_head('Danışan yorumları', 'Danışanlarımız ne diyor?'), 'reviews': reviews_html,
+       'h_rev': section_head('Danışan yorumları', 'Google profilimizdeki değerlendirmeler'), 'reviews': reviews_html,
        'h_steps': section_head('Görüşme süreci', 'İlk adım nasıl işler?'),
        'h_area': section_head('Bölgeler', 'Çayyolu ve çevresinde psikolog', 'Yaşamkent ofisimize yakın semtlerden danışanlarımız için hazırladığımız rehberler.'), 'areas': areas_html,
        'h_faq': section_head('Randevu öncesi', 'Sık sorulan sorular'), 'faq': faq_html(),
