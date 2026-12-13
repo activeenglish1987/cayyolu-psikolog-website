@@ -570,6 +570,7 @@ def side_card(expert=None):
 
 def article_page(rec, body_html, crumbs, kicker='', expert=None, lead='', hero_img=None, extra_after='', extra_ld=None, desc=None, title_tag=None):
     title = rec['title']
+    if expert and expert.get('ig') == IG_ROJIN: extra_after = IG_BANT + extra_after  # 13 Ara: Rojin Nazik sayfasında Instagram bandı
     bc_html, bc_ld = breadcrumb(crumbs)
     lds = [business_ld(), bc_ld]
     if rec.get('type') == 'post':
@@ -774,6 +775,7 @@ def home_page(recs, posts):
       %(open)s
       <ul class="hero-facts">
         <li>Kurucu: <b>Psikolog Rojin Nazik</b> · CNN Türk, Milliyet, Sabah'ta uzman konuk</li>
+        <li><a href="https://instagram.com/psikologrojinnazik?utm_source=cayyolupsikolog&amp;utm_medium=hero" target="_blank" rel="noopener" data-cta-area="instagram_hero" style="color:inherit;font-weight:700">Instagram'da 259 bin kişilik topluluk · @psikologrojinnazik ↗</a></li>
         <li>Pazartesi – Pazar · 09:00 – 22:00</li>
         <li>Ücretsiz otopark</li>
       </ul>
@@ -785,7 +787,7 @@ def home_page(recs, posts):
   </div>
 </section>
 %(trust)s
-
+%(igband)s
 <section class="section section-tight">
   <div class="wrap office-grid">
     %(office)s
@@ -865,7 +867,7 @@ def home_page(recs, posts):
   </div>
 </section>
 ''' % {'call': btn_call(), 'wa': btn_wa(), 'open': OPEN_STATUS, 'hero_img': img(hero_img, 'Psikolog Rojin Nazik, RN Psikoloji Çayyolu', eager=True, kucuk=700, sizes='(max-width: 900px) calc(100vw - 32px), 560px'),
-       'trust': TRUST, 'office': office_card(), 'o1': img(office1, 'RN Psikoloji Çayyolu seans odası', kucuk=560, sizes='(max-width: 900px) calc(50vw - 24px), 420px'), 'o2': img(office2, 'RN Psikoloji Çayyolu bekleme alanı', kucuk=560, sizes='(max-width: 900px) calc(50vw - 24px), 420px'),
+       'trust': TRUST, 'igband': IG_BANT, 'office': office_card(), 'o1': img(office1, 'RN Psikoloji Çayyolu seans odası', kucuk=560, sizes='(max-width: 900px) calc(50vw - 24px), 420px'), 'o2': img(office2, 'RN Psikoloji Çayyolu bekleme alanı', kucuk=560, sizes='(max-width: 900px) calc(50vw - 24px), 420px'),
        'h_exp': section_head('Uzmanlarımız', 'Size uygun uzmanla görüşün', 'Çocuk, ergen, yetişkin ve çift görüşmelerinde deneyimli psikologlarımız.'),
        'experts': expert_cards(), 'h_svc': section_head('Hizmetler', 'Hangi konuda destek almak istersiniz?'), 'services': service_cards(),
        'wa_help': wa('Merhaba, hangi hizmetin bana uygun olduğunu öğrenmek istiyorum.'),
@@ -876,6 +878,25 @@ def home_page(recs, posts):
        'h_faq': section_head('Randevu öncesi', 'Sık sorulan sorular'), 'faq': faq_html(),
        'guide_open': HOME_REHBER,
        'h_blog': section_head('Blog', 'Son yazılar'), 'latest': latest} + footer_html()
+
+# 13 Ara: Instagram sosyal kanıt bandı (psikologrojinnazik.com ile aynı 6 statik görsel; embed betiği yok, ölçü: utm + data-cta-area)
+_IG_GORSEL = [('ig-duygusal-zeka-kapak', 'Duygusal zekâsı yüksek insanların 7 işareti'), ('ig-duygusal-zeka-1', 'Duygusunu adıyla söyler'), ('ig-duygusal-zeka-4', 'Sınır koyar, duvar örmez'), ('ig-duygusal-zeka-son', 'Etrafınızda böyle biri var mı?'), ('ig-randevu-kapak', 'Randevu nasıl alınır?'), ('ig-randevu-nerede', 'Nerede görüşüyoruz? Kızılay, Yaşamkent, Online')]
+_IG_U = 'https://instagram.com/psikologrojinnazik?utm_source=cayyolupsikolog&amp;utm_medium=bant'
+IG_BANT = ('<style>.cy-ig{padding:28px 0;background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}'
+    '.cy-ig-in{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,2fr);gap:24px;align-items:center}'
+    '.cy-ig-k{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amber-ink)}'
+    '.cy-ig-t{margin:0;font-size:20px;line-height:1.35;color:var(--navy);font-weight:700}'
+    '.cy-ig-a{display:inline-block;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);font-weight:700;font-size:14.5px;text-decoration:none}'
+    '.cy-ig-g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}'
+    '.cy-ig-g a{display:block;border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:var(--mist-2);box-shadow:var(--sh-sm)}'
+    '.cy-ig-g img{width:100%;height:100%;object-fit:cover;display:block}'
+    '@media(max-width:900px){.cy-ig-in{grid-template-columns:minmax(0,1fr)}.cy-ig-g{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>'
+    '<section class="cy-ig" data-cta-area="instagram_band" aria-label="Instagram"><div class="wrap cy-ig-in"><div>'
+    '<p class="cy-ig-k">Kurucumuz Instagram\'da</p>'
+    '<p class="cy-ig-t">Instagram\'da 259 bin kişilik topluluk · @psikologrojinnazik</p>'
+    '<p class="cy-ig-k" style="margin-top:8px">CNN Türk İşin Uzmanı</p>'
+    '<a class="cy-ig-a" href="' + _IG_U + '" target="_blank" rel="noopener">Instagram\'da takip edin ↗</a></div>'
+    '<div class="cy-ig-g">' + ''.join('<a href="%s" target="_blank" rel="noopener" aria-label="Instagram gönderisi: %s"><img src="/assets/instagram/%s.webp" alt="%s" width="360" height="450" loading="lazy" decoding="async"></a>' % (_IG_U, a, n, a) for n, a in _IG_GORSEL) + '</div></div></section>')
 
 TRUST = '''<section class="trust-strip" aria-label="Neden RN Psikoloji"><ul>
 <li><b>2014’ten beri</b>danışmanlık deneyimi</li>
