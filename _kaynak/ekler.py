@@ -1595,3 +1595,12 @@ EKLER['/eryaman-psikolog/']['html'] += '''
 <p>Eryaman'dan görüşme planlamak için bize WhatsApp'tan yazabilir ya da arayabilirsiniz; size ve çocuğunuza uygun gün ve saati birlikte belirleriz.</p>
 '''
 EKLER['/eryaman-psikolog/']['tarih'] = '2026-12-07'
+
+# 14 Ara 2026 (GSC: "oyun terapisi ankara çocuk psikiyatrisi" 138 gösterim; Google çocuk psikoloğu sayfasını seçiyor) – oyun terapisi / çocuk psikiyatrisi ayrımı
+EKLER.setdefault('/oyun-terapisi-ankara/', {'html': '', 'tarih': '2026-12-14'})
+EKLER['/oyun-terapisi-ankara/']['html'] += """
+<h2>Oyun terapisi mi, çocuk psikiyatrisi mi?</h2>
+<p>Ankara'da çocuğu için destek arayan ailelerin sık sorduğu sorulardan biri, oyun terapisine mi yoksa bir çocuk ve ergen psikiyatristine mi başvurmaları gerektiğidir. Çocuk ve ergen psikiyatristi tıp doktorudur; tıbbi değerlendirme yapar ve gerekli gördüğünde ilaç tedavisi başlatabilir. Oyun terapisi ise psikologlar tarafından yürütülen, ilaç kullanılmayan bir yöntemdir: Çocuk, yaşadıklarını oyun, resim ve hikâye yoluyla ifade eder; ebeveyn görüşmeleriyle birlikte ilerler.</p>
+<p>İki yaklaşım birbirinin alternatifi değildir; bazı çocuklar için birlikte yürütülür. Uyku, yeme ya da dikkat sorunları çok yoğunsa, çocuk kendine zarar veriyorsa ya da günlük işlevselliği ciddi biçimde bozulduysa önce bir psikiyatri değerlendirmesi önerilir. Kaygı, korkular, öfke patlamaları, kardeş kıskançlığı, okul uyumu ya da zorlayıcı bir olay sonrası tepkiler gibi durumlarda oyun terapisiyle başlamak çoğu zaman uygundur. Yaş gruplarına göre nasıl çalıştığımızı <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> sayfamızda da anlattık.</p>
+"""
+EKLER['/oyun-terapisi-ankara/']['tarih'] = '2026-12-14'
