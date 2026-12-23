@@ -1086,7 +1086,7 @@ def landing_page(cfg):
         ''.join('<a class="area-chip" href="%s">%s %s psikolog</a>' % (p, ICON['pin'], esc(a)) for a, p in near),
         ''.join('<a class="area-chip" href="%s">%s Çayyolu %s</a>' % (p, ICON['arrow'], esc(t)) for p, t in FOCUS if p != cfg['path']))
     if cfg['path'] in UZMAN_SSS:
-        rec['modified'] = UZMAN_SSS_TARIHI
+        rec['modified'] = max(UZMAN_SSS_TARIHI, EKLER.get(cfg['path'], {}).get('tarih', ''))
     return article_page(rec, body, [('Ana Sayfa', '/'), (cfg['h1'], None)], kicker='RN Psikoloji · Yaşamkent ofisi',
                         lead=cfg['lead'], extra_after=after, extra_ld=[faq_ld(faqs), service_ld(cfg)], desc=cfg['desc'], title_tag=cfg['title'])
 
@@ -1277,7 +1277,7 @@ def main():
         expert = next((e for e in EXPERTS if e['path'] == p), None)
         boost = BOOST.get(p)
         if p in UZMAN_SSS:
-            r = dict(r, modified=UZMAN_SSS_TARIHI)
+            r = dict(r, modified=max(UZMAN_SSS_TARIHI, r.get('modified') or ''))
             if boost:
                 boost = dict(boost, faqs=UZMAN_SSS[p] + boost['faqs'])
             else:

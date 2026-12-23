@@ -1604,3 +1604,21 @@ EKLER['/oyun-terapisi-ankara/']['html'] += """
 <p>İki yaklaşım birbirinin alternatifi değildir; bazı çocuklar için birlikte yürütülür. Uyku, yeme ya da dikkat sorunları çok yoğunsa, çocuk kendine zarar veriyorsa ya da günlük işlevselliği ciddi biçimde bozulduysa önce bir psikiyatri değerlendirmesi önerilir. Kaygı, korkular, öfke patlamaları, kardeş kıskançlığı, okul uyumu ya da zorlayıcı bir olay sonrası tepkiler gibi durumlarda oyun terapisiyle başlamak çoğu zaman uygundur. Yaş gruplarına göre nasıl çalıştığımızı <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> sayfamızda da anlattık.</p>
 """
 EKLER['/oyun-terapisi-ankara/']['tarih'] = '2026-12-14'
+
+# 23 Ara 2026 (para araması 'çocuk psikoloğu'; sayfa 1.505 kelime) – yaş grupları, kardeş, ayrılık, ekran, uzmandan gözlem
+EKLER['/cayyolu-cocuk-psikologu/']['html'] += """
+<h2>Hangi yaştaki çocuklarla çalışıyoruz?</h2>
+<p>Çocuk görüşmeleri okul öncesi dönemden ergenliğe kadar geniş bir yaş aralığını kapsar; yöntem ise yaşa göre değişir. Üç-altı yaş arasındaki çocuklarda çalışma büyük ölçüde oyun ve ebeveyn görüşmeleri üzerinden yürür. Bu yaşta çocuk duygusunu sözle anlatmakta zorlanır; uyku, yemek, tuvalet alışkanlıkları ya da ayrılık anlarındaki tepkiler çoğu zaman ilk işaretlerdir. İlkokul çağında oyunun yanına konuşma, çizim ve günlük hayattan örneklerle çalışma eklenir. On iki yaşından sonra ise gencin kendi alanı ve mahremiyeti daha belirleyici hâle gelir; ebeveyn görüşmeleri devam eder ama gencin sesi öne çıkar.</p>
+<h2>Kardeş geldiğinde ya da evde düzen değiştiğinde</h2>
+<p>Yeni bir kardeşin doğumu, taşınma, okul değişikliği ya da ebeveynlerden birinin iş düzeninin değişmesi çocukların dengesini beklenenden fazla etkileyebilir. Bazı çocuklar daha küçük yaştaki davranışlara geri döner, bazıları öfkeli ya da içine kapanık görünür. Bu tepkiler çoğu zaman değişime uyum sürecinin parçasıdır. Haftalar geçtikçe azalmıyor, okul ya da arkadaşlık ilişkilerine yayılıyorsa bir uzmanla konuşmak ebeveynin ne yapacağını netleştirmesine yardımcı olur.</p>
+<h2>Ayrılık ve boşanma sürecindeki çocuklar</h2>
+<p>Ebeveynlerin ayrılık sürecinde çocuklar çoğu zaman suçluluk, sadakat çatışması ya da "bir daha birlikte olurlar mı" umuduyla yaşar. Görüşmelerde çocuğun bu duyguları güvenli bir ortamda anlatabilmesi ve iki ebeveynin de çocuğa aynı dili kullanabilmesi üzerinde çalışılır. Yetişkinlerin kendi süreçleri için <a href="/bosanma-sonrasi-danismanlik/">boşanma sonrası danışmanlık</a> sayfamızda daha fazla bilgi bulabilirsiniz.</p>
+<h2>Ekran, tablet ve telefon</h2>
+<p>Ailelerin en sık başvuru nedenlerinden biri ekran süresi ve bunun etrafında yaşanan kavgalardır. Görüşmelerde yalnızca süreyi azaltmaya değil, ekranın çocuğun gününde hangi ihtiyacı karşıladığına da bakılır: sıkılma, yalnızlık, kaygıdan kaçış ya da arkadaşlarla bağ kurma. Bu ihtiyaç anlaşıldığında kurallar da daha az çatışmayla uygulanabilir. Konuyla ilgili ayrıntılı yazımız: <a href="/cocuklar-ve-sosyal-medya/">çocuklar ve sosyal medya</a>.</p>
+<h2>Uzmandan gözlem: "Bizde bir sorun yok, sadece öğrenmek istedik"</h2>
+<p>Yaşamkent ofisimizde sık karşılaştığımız bir durum, ebeveynlerin bir sorundan çok bir merakla gelmesidir: "Çocuğumuz yaşına uygun mu gelişiyor, biz doğru mu yapıyoruz?" Bu tür görüşmeler çoğu zaman birkaç ebeveyn görüşmesiyle tamamlanır ve ailenin kendine güvenini artırır. Destek almak için bir krizin olması gerekmez; erken yapılan kısa bir değerlendirme, ileride büyüyebilecek zorlukların önüne geçebilir. Çocuğunuzun ya da sizin güvenliğinizle ilgili acil bir durum varsa beklemeden 112'yi arayın.</p>
+"""
+EKLER['/cayyolu-cocuk-psikologu/']['sss'] = EKLER['/cayyolu-cocuk-psikologu/'].get('sss', []) + [
+    ["Çocuk psikoloğu kaç yaşından itibaren görüşme yapar?", "Okul öncesi dönemden itibaren görüşme yapılabilir. Üç-altı yaşta çalışma çoğunlukla oyun ve ebeveyn görüşmeleriyle yürür; yaş büyüdükçe çocukla doğrudan yapılan görüşmelerin payı artar."],
+    ["Bir sorun olmadan da çocuk psikoloğuna gidilir mi?", "Evet. Çocuğunun gelişimini merak eden ya da ebeveynlik konusunda yol almak isteyen aileler için birkaç ebeveyn görüşmesi yeterli olabilir; destek almak için kriz beklemek gerekmez."]]
+EKLER['/cayyolu-cocuk-psikologu/']['tarih'] = '2026-12-23'
