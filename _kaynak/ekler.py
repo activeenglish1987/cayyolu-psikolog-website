@@ -1314,7 +1314,7 @@ ACIKLAMA = {
     '/beysukent-psikolog/': "Beysukent'e yakın ofisimizde yetişkin, üniversite öğrencisi, çift ve ergen görüşmeleri. Akşam ve hafta sonu randevu, yüz yüze ya da online.",
     '/bilkent-psikolog/': "Bilkent ve Beytepe'ye yakın ofisimizde üniversite öğrencileri, akademisyenler ve yetişkinlerle yüz yüze ya da online görüşme. Akşam randevusu.",
     '/alacaatli-psikolog/': "Alacaatlı'ya yakın ofisimizde yetişkin, çift, aile, çocuk ve ergen görüşmeleri. Ücretsiz otopark, akşam ve hafta sonu randevu, online seçenek.",
-    '/eryaman-psikolog/': "Eryaman ve Etimesgut'a yakın ofisimizde yetişkin, çift, aile, çocuk ve ergen görüşmeleri; ücretsiz otopark, akşam ve hafta sonu randevusu.",
+    '/eryaman-psikolog/': "Eryaman ve Etimesgut'tan online psikolog görüşmesi ya da Yaşamkent ofisinde yüz yüze (araçla ~20–30 dk, ücretsiz otopark). Yetişkin, çift, çocuk ve ergen.",
     '/cayyolu-psikolog-fiyatlari/': "Çayyolu, Yaşamkent ve Konutkent'te psikolog seans ücretleri: bireysel, çift, aile, çocuk ve ergen görüşmelerinde ücreti belirleyen etkenler.",
     '/cayyolu-psikolojik-danismanlik-merkezi/': "RN Psikoloji Çayyolu: bireysel, çift, aile, çocuk ve ergen psikolojik danışmanlık merkezi. Konutkent ofisi, ücretsiz otopark, online görüşme.",
     '/cocuklarda-uyku-sorunlari/': "Çocuk yalnız uyuyamıyor, gece sık uyanıyor ya da kâbus görüyorsa ne yapmalı? Uyku düzeni, ekran ve kaygıyla ilişkisi üzerine ebeveyn rehberi.",

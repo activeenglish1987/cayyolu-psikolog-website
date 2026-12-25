@@ -250,8 +250,8 @@ LANDINGS = [
  'kw': 'Eryaman psikolog',
  'mod': '2026-10-07',
  'h1': 'Eryaman ve Etimesgut Psikolog',
- 'title': 'Eryaman Psikolog | Etimesgut, Yüz Yüze ve Online – RN Psikoloji',
- 'desc': "Eryaman ve Etimesgut'a yakın Yaşamkent ofisimizde yetişkin, çift, aile, çocuk ve ergen görüşmeleri; ücretsiz otopark, akşam ve hafta sonu randevusu. 0552 418 79 73.",
+ 'title': "Eryaman Psikolog | Online ve Yaşamkent'te Yüz Yüze – RN Psikoloji",
+ 'desc': "Eryaman ve Etimesgut'tan online psikolog görüşmesi ya da Yaşamkent ofisinde yüz yüze (araçla ~20–30 dk, ücretsiz otopark). Yetişkin, çift, çocuk ve ergen.",
  'lead': "Eryaman ve Etimesgut'tan gelen danışanlar için Yaşamkent ofisimizde yüz yüze; yoğun günlerde online psikolojik danışmanlık.",
  'body': """
 <div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Eryaman'dan psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Ofisimiz Eryaman'da değil, Yaşamkent'te (Konutkent, Dumlupınar Bulvarı No:399); Eryaman'dan araçla trafiğe bağlı olarak genellikle 20–30 dakika sürer ve binada ücretsiz otopark vardır.</li><li>Her hafta yola çıkmak zor olduğunda aynı uzmanla online görüşme yapılabilir; pek çok danışan ilk görüşmeyi yüz yüze yapıp sonra online ya da dönüşümlü devam eder.</li><li>Yetişkin, çift, aile, çocuk ve ergen görüşmeleri yapılır; randevular her gün 09:00–22:00 arasında planlanabilir.</li></ul></div>
