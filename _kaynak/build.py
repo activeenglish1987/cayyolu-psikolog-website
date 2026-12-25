@@ -236,6 +236,10 @@ AREAS = [
     ('Alacaatlı', '/alacaatli-psikolog/'),
     ('Bilkent', '/bilkent-psikolog/'),
     ('Eryaman', '/eryaman-psikolog/'),
+    ('Koru', '/koru-psikolog/'),
+    ('Mutlukent', '/mutlukent-psikolog/'),
+    ('Dodurga', '/dodurga-psikolog/'),
+    ('Angora Evleri', '/angora-evleri-psikolog/'),
 ]
 SEMT_KISA = {
     '/umitkoy-psikolog/': "Ümitköy'e birkaç dakika mesafede; çalışan aileler için akşam ve hafta sonu randevusu.",
@@ -246,6 +250,10 @@ SEMT_KISA = {
     '/alacaatli-psikolog/': "Alacaatlı'daki aileler için çocuk, çift ve aile görüşmeleri.",
     '/bilkent-psikolog/': "Bilkent ve Beytepe'deki öğrenciler, akademisyenler ve çalışanlar için yüz yüze ve online görüşme.",
     '/eryaman-psikolog/': "Eryaman ve Etimesgut'tan gelenler için ücretsiz otoparklı ofis ve online seçenek.",
+    '/koru-psikolog/': "Koru'daki aileler, gençler ve yetişkinler için yüz yüze ve online görüşme.",
+    '/mutlukent-psikolog/': "Mutlukent'te yaşam geçişlerindeki yetişkinler ve çiftler için.",
+    '/dodurga-psikolog/': "Dodurga'da yeni düzen kuran genç aileler ve çocuklar için.",
+    '/angora-evleri-psikolog/': "Angora Evleri ve Beysukent tarafında gizliliğe özen gösterilen görüşmeler.",
 }
 FOCUS = [
     ('/cayyolu-cocuk-psikologu/', 'Çocuk ve Ergen Psikoloğu'),

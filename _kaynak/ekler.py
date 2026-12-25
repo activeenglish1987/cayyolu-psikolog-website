@@ -1676,3 +1676,43 @@ EKLER['/cayyolu-cocuk-psikologu/']['html'] += """
 """
 EKLER['/cayyolu-cocuk-psikologu/']['tarih'] = '2026-12-25'
 EKLER['/eryaman-psikolog/']['tarih'] = '2026-12-26'
+
+# 26 Ara 2026 – yeni semt sayfalarına ek özgün bölümler
+EKLER.setdefault('/koru-psikolog/', {'html': '', 'tarih': '2026-12-26'})
+EKLER['/koru-psikolog/']['html'] += """
+<h2>Ekran, telefon ve ev kuralları üzerine pazarlık</h2>
+<p>Koru'daki ailelerle yaptığımız görüşmelerde ekran kullanımı neredeyse her zaman gündeme geliyor. Kural koymak kolay, uygulamak zordur: Ebeveynler bir gün sıkı, ertesi gün yorgunluktan gevşek davrandığında çocuklar kuralın değil ebeveynin ruh hâlinin önemli olduğunu öğrenir. Görüşmelerde yalnızca süreyi azaltmaya değil, ekranın çocuğun gününde hangi ihtiyacı karşıladığına bakıyoruz: sıkılma, arkadaşlarla bağ kurma, kaygıdan uzaklaşma ya da sadece dinlenme. İhtiyaç anlaşıldığında, kurallar da daha az tartışmayla ve ailenin gerçek düzenine uygun biçimde konabiliyor.</p>
+<h2>Okulla birlikte çalışmak</h2>
+<p>Çocuğun zorlandığı konu okulda da görünüyorsa öğretmen ve okul rehberlik servisiyle iletişim süreci kolaylaştırır. Bu iş birliği yalnızca ailenin bilgisi ve onayıyla yapılır; görüşmelerin içeriği okulla paylaşılmaz, yalnızca çocuğa nasıl destek olunabileceğine dair genel öneriler konuşulur. Pek çok ailede evde ve okulda aynı dilin kullanılması, çocuğun kendini daha güvende hissetmesini sağlıyor. Okul değiştiren ya da yeni bir okula başlayan çocuklarda bu iş birliği özellikle ilk aylarda değerlidir.</p>
+"""
+EKLER['/koru-psikolog/']['tarih'] = '2026-12-26'
+
+EKLER.setdefault('/mutlukent-psikolog/', {'html': '', 'tarih': '2026-12-26'})
+EKLER['/mutlukent-psikolog/']['html'] += """
+<h2>Emekliliğe yaklaşırken günlük düzen ve kimlik</h2>
+<p>Emeklilik çoğu zaman uzun süredir beklenen bir dönemdir; ama işin sağladığı düzen, unvan ve sosyal çevre bir anda ortadan kalktığında kişi kendini boşlukta hissedebilir. Mutlukent'ten gelen bazı danışanlar ilk aylarda keyifle başlayan serbest zamanın birkaç ay içinde huzursuzluğa ve uyku sorunlarına dönüştüğünü anlatıyor. Eşlerin ikisinin de evde daha fazla vakit geçirmeye başlaması da yeni bir uyum gerektirir; kimin hangi alanda söz sahibi olduğu, ev içindeki rutinler ve birbirine ne kadar alan bırakıldığı yeniden konuşulur. Görüşmelerde bu geçişi planlamak, kişinin değer verdiği şeylere göre yeni bir gün düzeni kurmasına yardım eder.</p>
+<h2>Sağlıkla ilgili kaygılar</h2>
+<p>Yaş ilerledikçe kendi sağlığına ya da eşinin sağlığına dair kaygılar artabilir. Bazı kişiler bedenindeki her değişikliği uzun süre zihninde evirip çevirir, sık sık internette belirti araştırır ya da tersine doktora gitmekten kaçınır. Tıbbi değerlendirmenin yerini tutmasa da psikolojik görüşmeler, bu kaygının günlük hayatı ne ölçüde etkilediğini anlamaya ve kaygıyla daha sakin bir ilişki kurmaya yardımcı olur. Bedensel belirtiler yeniyse ya da şiddetleniyorsa önce bir hekim muayenesi önerilir.</p>
+"""
+EKLER['/mutlukent-psikolog/']['tarih'] = '2026-12-26'
+
+EKLER.setdefault('/dodurga-psikolog/', {'html': '', 'tarih': '2026-12-26'})
+EKLER['/dodurga-psikolog/']['html'] += """
+<h2>Uzun iş yolu ve akşamları ailece kalan zaman</h2>
+<p>Dodurga'ya taşınan pek çok ebeveyn için işe gidiş geliş süresi uzamış durumda. Akşam eve gelindiğinde çocukların yemek, ödev ve uyku saatine kısa bir zaman kalıyor; bu kısa zaman da çoğu zaman yorgunluk ve aceleyle geçiyor. Ebeveynler bunun suçluluğunu, çocuklar ise ilgisizliğini yaşayabiliyor. Görüşmelerde zamanın uzunluğundan çok niteliği üzerine çalışıyoruz: yatmadan önce on dakikalık telefonsuz bir sohbet, hafta sonu çocuğun seçtiği küçük bir etkinlik ya da sabah kahvaltısında birkaç dakikalık ortak an. Küçük ve düzenli ritüeller, çocuğun ebeveyniyle bağını güvende hissetmesine yardım eder.</p>
+<h2>Ebeveyn tükenmişliği</h2>
+<p>Küçük çocuk büyüten ebeveynlerde sürekli yorgunluk, çabuk sinirlenme ve "artık hiçbir şeye yetişemiyorum" duygusu sık görülür. Bu tablo çoğu zaman sevgi eksikliği değil, uzun süre dinlenmeden taşınan yükün sonucudur. Ebeveyn danışmanlığında hem çocukla ilgili kaygılar hem de ebeveynin kendi sınırları ele alınır. Eşler arasında iş bölümünü yeniden düzenlemek, destek isteyebileceği kişileri belirlemek ve kendine küçük de olsa ayrı bir zaman açmak bu yükü hafifletmenin ilk adımlarıdır.</p>
+"""
+EKLER['/dodurga-psikolog/']['tarih'] = '2026-12-26'
+
+EKLER.setdefault('/angora-evleri-psikolog/', {'html': '', 'tarih': '2026-12-26'})
+EKLER['/angora-evleri-psikolog/']['html'] += """
+<h2>Uzakta okuyan ya da yaşayan çocuğu olan aileler</h2>
+<p>Bu bölgeden gelen ailelerin bir kısmının çocukları başka bir şehirde ya da yurt dışında okuyor. Gencin uzakta yaşadığı ilk yıl hem gence hem aileye yeni bir uyum yükler: Ebeveyn haber alamadığında kaygılanır, sık aradığında gencin özerklik ihtiyacıyla çatışır. Bazı gençler zorlandığını aileyi üzmemek için saklar. Görüşmelerde ebeveynlerin bu kaygıyla nasıl baş edebileceği ve gençle güvene dayalı, boğmayan bir iletişim düzeninin nasıl kurulabileceği konuşulur. Gerektiğinde gencin kendisiyle de online görüşmeler planlanabilir.</p>
+<h2>Online görüşmeyle süreklilik</h2>
+<p>İş seyahatleri, yoğun dönemler ya da yaz aylarında şehir dışında geçirilen zamanlar düzenli görüşmeleri aksatabilir. Bu yüzden Angora Evleri'nden gelen danışanlarla en baştan, gerektiğinde online görüşmeye geçme seçeneğini konuşuyoruz. Online görüşmeler aynı uzmanla, aynı süre ve yapıda yürür; evde rahatça konuşulabilecek, sesin duyulmayacağı bir oda yeterlidir. Pek çok danışan yüz yüze başlayıp yoğun haftalarda online devam ederek süreci yarıda bırakmadan tamamlıyor.</p>
+"""
+EKLER['/angora-evleri-psikolog/']['tarih'] = '2026-12-26'
+for _p in ('/umitkoy-psikolog/', '/yasamkent-psikolog/', '/konutkent-psikolog/', '/incek-psikolog/', '/beysukent-psikolog/', '/bilkent-psikolog/', '/alacaatli-psikolog/'):
+    EKLER.setdefault(_p, {'html': '', 'tarih': '2026-12-26'})
+    EKLER[_p]['tarih'] = '2026-12-26'

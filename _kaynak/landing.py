@@ -15,6 +15,7 @@ LANDINGS = [
  'desc': "Ümitköy'e birkaç dakika mesafedeki ofisimizde yetişkin, çift, çocuk ve ergen görüşmeleri. Pazartesi – Pazar 09:00 – 22:00. Randevu: 0552 418 79 73.",
  'lead': "Ümitköy'de yaşıyor ya da çalışıyorsanız, Dumlupınar Bulvarı üzerindeki ofisimiz size çok yakın. Yetişkin, çift, çocuk ve ergen görüşmeleri için hafta içi ve cumartesi randevu verebiliyoruz.",
  'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Ümitköy'den psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Ümitköy'den ofisimize kısa bir mesafede ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Ümitköy'den en sık iş stresi, ebeveynlik ve çift ilişkisindeki gerginlikler için başvuruluyor; çocuk ve ergen görüşmeleri de yapılır.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
 <h2>Ümitköy'de psikolog arayanlar için kısa bilgi</h2>
 <p>Ümitköy; üniversitelere, iş merkezlerine ve Eskişehir Yolu'na yakınlığıyla hem öğrencilerin hem de yoğun tempoda çalışan ailelerin tercih ettiği bir semt. Bu tempo; iş stresi, uykusuzluk, ilişkide iletişim sorunları ya da çocukların okul uyumu gibi konuları gündelik hayatın parçası hâline getirebiliyor. RN Psikoloji Çayyolu şubesi, Ümitköy'den gelen danışanlarımızın trafiğe takılmadan, uzun yol yapmadan ulaşabileceği bir konumda.</p>
 <p>Görüşmeler randevu ile ve yüz yüze yapılır. İlk adımı atmak için telefonla aramanız ya da WhatsApp'tan kısa bir mesaj bırakmanız yeterli; başvuru nedeninize göre size uygun uzmanı ve saati birlikte belirleriz.</p>
@@ -56,6 +57,7 @@ LANDINGS = [
  'desc': "Yaşamkent ofisimizde yüz yüze psikolojik danışmanlık: yetişkin, çift, aile, çocuk ve ergen. Ücretsiz otopark. Pazartesi – Pazar 09:00 – 22:00. Tel: 0552 418 79 73.",
  'lead': "RN Psikoloji'nin Yaşamkent ofisi, Dumlupınar Bulvarı üzerinde, Yaşamkent ve Konutkent'in kesiştiği noktada. Yakınınızda, randevulu ve yüz yüze psikolojik danışmanlık.",
  'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Yaşamkent'te psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Yaşamkent'e en yakın ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Yaşamkent'ten yetişkinler kaygı ve yoğun iş temposu, aileler ise çocuklarının okul ve davranış konuları için sık başvuruyor.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
 <h2>Yaşamkent'te, yürüme ve kısa sürüş mesafesinde</h2>
 <p>Yaşamkent'te psikolog ararken çoğu kişi için en önemli iki şey, güvenilir bir uzman ve düzenli gelebileceği bir konum. Görüşmelerin etkili olması için süreklilik önemli; bu yüzden eve ya da işe yakın bir ofis, sürecin aksamadan devam etmesini kolaylaştırır. Yaşamkent ofisimiz tam da bu ihtiyaç için burada.</p>
 <p>Ofisimizde yetişkin bireysel görüşmeler, çift ve aile görüşmeleri ile çocuk ve ergen görüşmeleri yapılır. Sakin, aydınlık ve mahremiyete uygun seans odalarımızda, randevu saatinize göre sizi bekleme yaşatmadan karşılamaya özen gösteririz.</p>
@@ -97,6 +99,7 @@ LANDINGS = [
  'desc': "Konutkent'te, Dumlupınar Bulvarı üzerindeki ofisimizde yetişkin, çift, çocuk ve ergen görüşmeleri. Pazartesi – Pazar 09:00 – 22:00. Randevu: 0552 418 79 73.",
  'lead': "Ofisimiz Konutkent'in içinde, Dumlupınar Bulvarı No:399'da. Konutkent sitelerinden birkaç dakikada ulaşabileceğiniz, sakin ve mahremiyete önem veren bir ortamda görüşüyoruz.",
  'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Konutkent'te psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Ofisimiz doğrudan Konutkent'te, Dumlupınar Bulvarı No:399 Kat:28'dedir; binada ücretsiz otopark bulunur.</li><li>Konutkent'ten evden çalışan yetişkinler, çiftler ve okul çağında çocuğu olan aileler sık başvuruyor.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
 <h2>Konutkent'te mahallenizdeki psikolog</h2>
 <p>Konutkent, site yaşamının yoğun olduğu, ailelerin ve çalışan profesyonellerin bir arada yaşadığı bir bölge. Böyle bir çevrede psikolojik destek almak isteyen birçok kişi, hem yakın hem de gizliliğe özen gösterilen bir yer arıyor. RN Psikoloji Çayyolu şubesi Konutkent'in tam içinde; randevu saatleri, danışanların birbirleriyle karşılaşmayacağı şekilde planlanır.</p>
 <p>Yakınlık, psikolojik danışmanlıkta küçümsenmeyecek bir avantajdır: yol ve trafik yükü azaldıkça görüşmelere düzenli devam etmek kolaylaşır. Konutkent'ten gelen danışanlarımızın çoğu iş çıkışı ya da cumartesi saatlerini tercih ediyor.</p>
@@ -135,6 +138,7 @@ LANDINGS = [
  'desc': "İncek'e yakın ofisimizde çocuk, ergen, aile, çift ve yetişkin görüşmeleri. Ücretsiz otopark, Pazartesi – Pazar 09:00 – 22:00. Randevu: 0552 418 79 73.",
  'lead': "İncek'ten gelen danışanlarımız için Yaşamkent ofisimiz kısa bir sürüş mesafesinde. Özellikle çocuklu aileler, çiftler ve yetişkinler için randevulu, yüz yüze psikolojik danışmanlık.",
  'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: İncek'ten psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>İncek'ten ofisimize araçla ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>İncek'teki ailelerden en sık çocuk, ergen ve ebeveyn görüşmeleri için başvuru alıyoruz; yetişkin ve çift görüşmeleri de yapılır.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
 <h2>İncek'te yaşayan aileler için psikolojik destek</h2>
 <p>İncek, son yıllarda genç ailelerin ve çocuklu hanelerin yoğun olarak yerleştiği, doğayla iç içe ama şehir merkezine uzak bir yaşam alanı. Bu mesafe, gündelik ihtiyaçlar için olduğu gibi psikolojik destek için de yakın bir seçenek bulmayı önemli hâle getiriyor. Yaşamkent ofisimiz, İncek'ten merkeze inmeden ulaşabileceğiniz bir konumda.</p>
 <p>Taşınma ve yeni bir çevreye uyum, okul değişikliği, iki ebeveynin de çalıştığı yoğun bir aile düzeni ya da çift ilişkisinde biriken yorgunluk; İncek'ten gelen danışanlarımızla en sık konuştuğumuz konular arasında.</p>
@@ -173,6 +177,7 @@ LANDINGS = [
  'desc': "Beysukent'e yakın ofisimizde yetişkin, üniversite öğrencisi, çift ve ergen görüşmeleri. Pazartesi – Pazar 09:00 – 22:00. Randevu: 0552 418 79 73.",
  'lead': "Beysukent'e yakın Yaşamkent ofisimizde; yetişkinler, üniversite öğrencileri, çiftler ve ergenler için randevulu, yüz yüze psikolojik danışmanlık.",
  'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Beysukent'ten psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Beysukent'ten ofisimize kısa bir mesafede ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Beysukent'ten gençler, üniversite öğrencileri ve birlikte yaşamaya yeni başlayan çiftler sık başvuruyor.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
 <h2>Beysukent ve çevresinden gelen danışanlarımız</h2>
 <p>Beysukent, üniversite yerleşkelerine yakınlığıyla öğrencilerin, akademisyenlerin ve ailelerin bir arada yaşadığı bir semt. Bu çeşitlilik, psikolojik destek ihtiyaçlarına da yansıyor: bir yanda sınav ve gelecek kaygısı yaşayan gençler, diğer yanda iş ve aile sorumluluklarını dengelemeye çalışan yetişkinler.</p>
 <p>RN Psikoloji Çayyolu şubesi, Beysukent'e yakın konumuyla her iki gruba da ulaşılabilir bir seçenek sunuyor. Görüşmeler yüz yüze, randevu ile ve gizlilik ilkesine bağlı kalınarak yapılır.</p>
@@ -214,6 +219,7 @@ LANDINGS = [
  'desc': "Bilkent ve Beytepe'ye yakın Yaşamkent ofisimizde üniversite öğrencileri, akademisyenler ve yetişkinlerle yüz yüze ya da online görüşme. Randevu: 0552 418 79 73.",
  'lead': "Bilkent ve Hacettepe Beytepe yerleşkelerine yakın Yaşamkent ofisimizde; öğrenciler, akademisyenler ve bölgede yaşayan yetişkinler için randevulu psikolojik danışmanlık.",
  'body': """
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Bilkent ve Beytepe'den psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Bilkent ve Beytepe'den ofisimize araçla ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Öğrenciler sınav kaygısı, uyum ve yalnızlık; akademisyenler ve çalışanlar iş yükü ve tükenmişlik için sık başvuruyor.</li><li>Ders ve iş programına göre akşam ve hafta sonu saatleri planlanabilir; yoğun dönemlerde görüşmeler online sürdürülebilir.</li></ul></div>
 <h2>Bilkent ve Beytepe'den gelen danışanlarımız</h2>
 <p>Bilkent ve Beytepe çevresi; üniversite öğrencileri, akademisyenler ve sitelerde yaşayan ailelerden oluşan bir bölge. Başvurular da bu yapıyı yansıtıyor: Akademik baskı ve sınav dönemleri, şehre ve yurda uyum, yalnızlık, ilişkiler ve gelecek kaygısı en sık konuşulan konular arasında.</p>
 <p>RN Psikoloji'nin Yaşamkent ofisi, Bilkent ve Beytepe ile aynı bulvar (Eskişehir Yolu) üzerindedir; M2 metrosuyla Koru'ya, oradan otobüs ya da taksiyle kısa sürede ulaşılır. Ders ve iş programına uygun saatleri birlikte planlarız; dönem arası ya da şehir dışındayken görüşmelere <a href="/online-terapi/">online</a> devam etmek mümkündür.</p>
@@ -292,6 +298,7 @@ LANDINGS = [
  'desc': "Alacaatlı'ya yakın Yaşamkent ofisimizde yetişkin, çift, aile, çocuk ve ergen görüşmeleri. Ücretsiz otopark. Randevu: 0552 418 79 73.",
  'lead': "Alacaatlı'dan gelen danışanlarımız için Yaşamkent ofisimiz kısa bir mesafede. Yetişkin, çift, aile, çocuk ve ergen görüşmeleri; Pazartesi – Pazar.",
  'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Alacaatlı'dan psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Alacaatlı'dan ofisimize kısa bir mesafede ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Alacaatlı'dan en sık çocuk, çift ve aile görüşmeleri ile hamilelik ve doğum sonrası dönem için başvuru alıyoruz.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
 <h2>Alacaatlı'dan kısa mesafede psikolog</h2>
 <p>Alacaatlı, geniş bahçeli evleri ve yeni konut projeleriyle sakin bir yaşam arayan ailelerin tercih ettiği bir bölge. Sakin yaşamın içinde de iş yükü, çocukların okul dönemleri, çift ilişkisindeki gerginlikler ya da yaşam değişiklikleri zorlayıcı olabiliyor. Destek almak istediğinizde uzun yol gitmeden ulaşabileceğiniz bir ofis, sürece düzenli devam etmenizi kolaylaştırır.</p>
 <p>RN Psikoloji'nin Yaşamkent ofisi, Alacaatlı'dan kısa bir sürüşle ulaşılabilen Konutkent'te. Görüşmeler randevu ile, yüz yüze ve gizlilik ilkesi çerçevesinde yapılır.</p>
@@ -729,5 +736,149 @@ LANDINGS.append({
   ("Çocuğum görüşmede anlattıklarını bize söyler misiniz?", "Çocuğun anlattıkları mahremiyeti gözetilerek ele alınır; ebeveynlerle genel yönlendirmeler paylaşılır. Güvenlik riski olduğunda aile mutlaka bilgilendirilir."),
   ("Görüşmeler ne sıklıkla yapılır?", "Çocuk görüşmeleri genellikle haftada bir planlanır; ebeveyn görüşmeleri belirli aralıklarla eklenir."),
   ("Yaşamkent'ten randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ],
+})
+
+
+# 26 Ara 2026 – yeni semt sayfası
+LANDINGS.append({
+ 'path': '/koru-psikolog/',
+ 'kw': 'Koru psikolog',
+ 'h1': 'Koru Psikolog',
+ 'title': 'Koru Psikolog | Yüz Yüze ve Online – RN Psikoloji',
+ 'desc': "Koru'dan psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online görüşme: yetişkin, çift, ergen ve çocuk. Ücretsiz otopark, her gün 09–22.",
+ 'lead': "Koru'da yaşayan yetişkinler, çiftler ve aileler için Konutkent ofisimizde yüz yüze; yoğun haftalarda online psikolojik danışmanlık.",
+ 'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Koru'dan psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Koru'dan ofisimize kısa bir mesafede ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Koru'dan en sık ergenlik ve sınav dönemi, iki ebeveynin de çalıştığı ailelerde iş–ev dengesi ve çift ilişkisi için başvuruluyor.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
+<h2>Koru'da yaşayan aileler ve yetişkinler için psikolojik destek</h2>
+<p>Koru, Çayyolu'nun batısında, site yaşamının ve geniş ailelerin yoğun olduğu bir yerleşim. Başvurularda en çok duyduğumuz cümle, gün içinde herkesin kendi programına dağıldığı bir evde "birbirimize yetişemiyoruz" duygusu. Sabah servisleri, iş yolu, akşam kursları ve antrenmanlar arasında aile bir ekip gibi işler; ama bu ekipte duygular çoğu zaman konuşulmadan kalır. Görüşmelerde bu temponun her aile üyesini nasıl etkilediğine birlikte bakıyoruz.</p>
+<p>Koru'dan bize ulaşanlar arasında yetişkinler, çiftler, ergenler ve küçük çocuklu aileler var. Bireysel görüşmeler, çift görüşmeleri, ebeveyn danışmanlığı ve çocuklarla oyun temelli çalışma aynı ofiste, ihtiyaca göre planlanır.</p>
+%(cta)s
+<h2>Ergenlik ve sınav dönemi</h2>
+<p>Koru'daki ailelerin sık başvuru nedenlerinden biri, lise çağındaki gençlerin sınav dönemidir. Bu dönemde gencin uykusu, iştahı ve ruh hâli değişebilir; ebeveynler ise "nasıl destek olacağımızı bilmiyoruz" diye gelir. Bazı gençler odasına kapanır, bazıları her konuşmayı tartışmaya çevirir. Görüşmelerde gençle ayrı, ebeveynlerle ayrı ve gerektiğinde birlikte çalışılır. Amaç yalnızca sınav kaygısını azaltmak değil, evde konuşmanın yeniden mümkün olmasıdır. Ayrıntılı bilgi için <a href="/cayyolu-cocuk-psikologu/">çocuk ve ergen görüşmeleri</a> sayfamıza bakabilirsiniz.</p>
+<h2>İki ebeveynin de çalıştığı evlerde iş–ev dengesi</h2>
+<p>Çalışan iki ebeveynin olduğu evlerde yük çoğu zaman görünmez biçimde paylaşılır: Kim okul toplantısına gidecek, kim hasta çocukla evde kalacak, akşam yemeğini kim düşünecek? Bu sorular konuşulmadığında küçük kırgınlıklar birikir. Görüşmelerde sorumlulukların nasıl dağıldığını açıkça konuşmak, her iki ebeveynin de "yalnız taşıyorum" duygusunu azaltır. Eşler arasında gerginlik belirginleştiyse <a href="/cayyolu-cift-terapisi/">çift terapisi</a> de sürece eklenebilir.</p>
+<h2>Yetişkinler için bireysel görüşmeler</h2>
+<p>Koru'dan bireysel görüşme için başvuran yetişkinler en sık kaygı, uyku sorunları, iş yerindeki baskı ve yaşam geçişlerinden söz ediyor. Bazıları ise belirgin bir sorun olmadan, "bir süredir kendim gibi değilim" diye gelir. İlk görüşmede bu duygunun nereden geldiği ve görüşmelerden ne beklendiği konuşulur. Terapist seçimine dair merak ettikleriniz için <a href="/cayyolu-terapist/">Çayyolu'nda terapist</a> sayfamıza göz atabilirsiniz.</p>
+<h2>Uzmandan gözlem: "Bir hafta sonu dinlenirsek geçer"</h2>
+<p>Koru'dan gelen ailelerde sık duyduğumuz bir beklenti, yoğun bir dönemin ardından kısa bir tatilin her şeyi düzelteceği düşüncesidir. Dinlenmek gerçekten iyi gelir; ama evdeki iletişim düzeni değişmediğinde aynı gerginlik birkaç gün içinde geri döner. Çoğu zaman fark yaratan, haftanın içine küçük ama düzenli bir "konuşma zamanı" koymaktır. Görüşmelerde bunun ailenize uygun biçimini birlikte bulmaya çalışırız.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Zorlanma haftalardır sürüyorsa; uyku, okul ya da iş düzeni bozulduysa; evde tartışmalar sıklaştıysa ya da bir aile üyesi belirgin biçimde içine kapandıysa bir uzmanla konuşmak iyi gelebilir. Kendinizin ya da bir yakınınızın güvenliğiyle ilgili acil bir durum varsa beklemeden 112'yi arayın.</p>
+<p>Komşu semtlerden <a href="/umitkoy-psikolog/">Ümitköy</a> ve <a href="/yasamkent-psikolog/">Yaşamkent</a> sayfalarımıza da bakabilir, ücretleri neyin belirlediğini <a href="/cayyolu-psikolog-fiyatlari/">psikolog fiyatları</a> sayfamızda okuyabilirsiniz.</p>
+''',
+ 'faqs': [
+  ("Koru'dan ofisinize nasıl ulaşırım?", "Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır ve Koru'dan kısa bir mesafededir; binada ücretsiz otopark bulunur."),
+  ('Ergen çocuğum için görüşme yapıyor musunuz?', 'Evet. Gençle ayrı, ebeveynlerle ayrı ve gerektiğinde birlikte görüşmeler planlanır; gencin mahremiyeti gözetilir.'),
+  ('Akşam ya da hafta sonu randevu var mı?', 'Evet. Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir.'),
+  ('Online görüşme yapılabilir mi?', 'Evet. Ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.'),
+  ("Koru'dan randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ],
+})
+
+
+# 26 Ara 2026 – yeni semt sayfası
+LANDINGS.append({
+ 'path': '/mutlukent-psikolog/',
+ 'kw': 'Mutlukent psikolog',
+ 'h1': 'Mutlukent Psikolog',
+ 'title': 'Mutlukent Psikolog | Yüz Yüze ve Online – RN Psikoloji',
+ 'desc': "Mutlukent'ten psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online görüşme: yetişkin, çift ve aile. Ücretsiz otopark, her gün 09–22.",
+ 'lead': "Mutlukent'te yaşayan yetişkinler, çiftler ve aileler için Konutkent ofisimizde yüz yüze ya da online psikolojik danışmanlık.",
+ 'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Mutlukent'ten psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Mutlukent'ten ofisimize kısa bir mesafede ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Mutlukent'ten en sık çocukları büyüyen ebeveynler, yetişkin çocuklarıyla ilişkisini yeniden kuran aileler ve çiftler başvuruyor.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
+<h2>Mutlukent'ten gelen danışanlarımız</h2>
+<p>Mutlukent, Çayyolu ve Ümitköy çevresinde, uzun yıllardır yerleşik ailelerin yaşadığı oturmuş bir semt. Bu semtten gelen başvurularda aile yaşam döngüsünün geç dönemlerine ait konular öne çıkıyor: Çocukların üniversiteye ya da başka bir şehre gitmesi, evin sessizleşmesi, emekliliğe yaklaşmak, yaşlanan anne babaya bakım. Bunlar doğal geçişlerdir; ama kimi zaman beklenmedik bir boşluk ya da gerginlik duygusuyla birlikte gelir.</p>
+<p>Ofisimizde yetişkin, çift, aile, ergen ve çocuk görüşmeleri yapılır. İlk görüşmede başvuru nedeninizi ve size uygun görüşme düzenini birlikte belirleriz.</p>
+%(cta)s
+<h2>Çocuklar evden ayrıldığında</h2>
+<p>Yıllarca günlük programı çocukların okulu ve ihtiyaçları belirlemiş ebeveynler için evin bir anda sessizleşmesi kafa karıştırıcı olabilir. Kimi ebeveyn kendini işe vurur, kimi sürekli telefonla çocuğunu arar, kimi ise eşiyle yıllardır konuşulmamış konularla yüz yüze gelir. Görüşmelerde bu dönemi bir kayıp kadar yeni bir başlangıç olarak da ele almaya, çift olarak ortak bir hayatı yeniden düşünmeye alan açarız. Bu süreçte eşler arasında uzaklaşma belirginleştiyse <a href="/cayyolu-cift-terapisi/">çift terapisi</a> yardımcı olabilir.</p>
+<h2>Yetişkin çocukla ilişkiyi yeniden kurmak</h2>
+<p>Çocuk büyüdükçe ebeveynlik biçimi de değişmek zorundadır. Mutlukent'ten gelen ailelerde sık konuştuğumuz konulardan biri, yetişkin çocuğun kararlarına ne ölçüde karışılacağıdır: iş seçimi, evlilik, taşınma ya da para. Ebeveynin endişesi ile gencin özerklik ihtiyacı çatıştığında konuşmalar kısa sürede kırgınlığa dönüşebilir. Görüşmeler bu ilişkiyi kontrolden çok karşılıklı saygı üzerine yeniden kurmaya yardım eder.</p>
+<h2>Kendini kaybolmuş hisseden yetişkinler</h2>
+<p>Bu semtten bireysel görüşme için gelen yetişkinler çoğu zaman "hep başkaları için yaşadım, şimdi ne istediğimi bilmiyorum" der. Uzun yıllar aile, iş ve sorumluluklar etrafında şekillenen bir hayatın ardından kişinin kendi ihtiyaçlarını yeniden fark etmesi zaman alabilir. Bireysel görüşmelerde değerler, ilgi alanları ve ilişkiler üzerine çalışılır. Terapist seçimine dair bilgiler <a href="/cayyolu-terapist/">Çayyolu'nda terapist</a> sayfamızda yer alıyor.</p>
+<h2>Uzmandan gözlem: "Artık sorun çıkaracak yaşta değiliz"</h2>
+<p>Mutlukent'ten gelen bazı çiftler, uzun bir evliliğin ardından destek almayı yadırgadıklarını söyler. Oysa ilişkide en çok değişimin yaşandığı dönemlerden biri tam da çocukların evden ayrıldığı yıllardır. Yıllarca ebeveyn olarak birlikte çalışmış iki kişi, yeniden "çift" olmayı öğrenmek zorunda kalır. Bu konuları konuşmak için hiçbir yaş geç değildir; çoğu zaman birkaç görüşme bile iletişimi belirgin biçimde rahatlatır.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Uzun süredir devam eden bir isteksizlik, uyku ve iştah değişiklikleri, eşinizle ya da çocuğunuzla tekrar eden tartışmalar veya yaşlanan bir yakınınıza bakım verirken tükenmişlik hissediyorsanız bir uzmanla konuşmak iyi gelebilir. Acil bir durumda beklemeden 112'yi arayın.</p>
+<p>Yakın semtlerden <a href="/umitkoy-psikolog/">Ümitköy</a> ve <a href="/konutkent-psikolog/">Konutkent</a> sayfalarımıza da bakabilirsiniz; ücret bilgisi için <a href="/cayyolu-psikolog-fiyatlari/">psikolog fiyatları</a>.</p>
+''',
+ 'faqs': [
+  ("Mutlukent'ten ofisinize nasıl ulaşırım?", "Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır ve Mutlukent'ten kısa bir mesafededir; binada ücretsiz otopark bulunur."),
+  ('Çocuklarımız evden ayrıldıktan sonra yaşadığımız boşluk için destek alabilir miyiz?', 'Evet. Bu dönem hem bireysel hem çift görüşmelerinde sık ele alınan doğal bir yaşam geçişidir.'),
+  ('Uzun yıllık evlilikte çift terapisi işe yarar mı?', 'Evet. Çocukların evden ayrıldığı yıllar ilişkide en çok değişimin yaşandığı dönemlerdendir; görüşmeler iletişimi yeniden kurmaya yardım eder.'),
+  ('Online görüşme yapılabilir mi?', 'Evet. Ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.'),
+  ("Mutlukent'ten randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ],
+})
+
+
+# 26 Ara 2026 – yeni semt sayfası
+LANDINGS.append({
+ 'path': '/dodurga-psikolog/',
+ 'kw': 'Dodurga psikolog',
+ 'h1': 'Dodurga Psikolog',
+ 'title': 'Dodurga Psikolog | Yüz Yüze ve Online – RN Psikoloji',
+ 'desc': "Dodurga'dan psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online görüşme: çocuk, ebeveyn, çift ve yetişkin. Ücretsiz otopark.",
+ 'lead': "Dodurga'da yaşayan aileler ve yetişkinler için Konutkent ofisimizde yüz yüze; yoğun haftalarda online psikolojik danışmanlık.",
+ 'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Dodurga'dan psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Dodurga'dan ofisimize araçla kısa bir mesafede ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Dodurga'dan en sık yeni taşınan genç aileler, okul öncesi ve ilkokul çağında çocuğu olan ebeveynler başvuruyor.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
+<h2>Dodurga'da yeni bir düzen kuran aileler için</h2>
+<p>Dodurga, Çayyolu'nun güneyinde son yıllarda hızla gelişen, yeni sitelerin ve genç ailelerin yoğunlaştığı bir bölge. Buradan gelen başvurularda taşınmanın kendisi sık bir konu: Yeni ev, yeni okul, işe giden yolun değişmesi, eski komşulardan ve aile büyüklerinden uzaklaşmak. Taşınma çoğu zaman güzel bir hedefle yapılır; ama ilk aylar beklenenden daha yorucu geçebilir ve bu yorgunluk aile içi ilişkilere yansır.</p>
+<p>Ofisimizde yetişkin, çift, aile ve çocuk görüşmeleri yapılır; küçük çocuklarla çalışmada oyun ve ebeveyn görüşmeleri birlikte yürür.</p>
+%(cta)s
+<h2>Okul öncesi ve ilkokul çağındaki çocuklar</h2>
+<p>Dodurga'daki ailelerin önemli bir kısmının küçük çocukları var. En sık duyduğumuz konular uyku düzeni, yeni okula ya da kreşe uyum, ayrılırken ağlama, öfke nöbetleri ve kardeş kıskançlığı. Bu yaşta çocuklar duygularını sözle değil davranışla anlatır; taşınma gibi bir değişiklikten sonra daha küçük yaştaki alışkanlıklara geri dönmeleri sık görülür. Çalışmaya genellikle ebeveynlerle bir ön görüşmeyle başlanır; gerekirse çocukla oyun temelli görüşmeler planlanır. Ayrıntılar için <a href="/cayyolu-cocuk-psikologu/">çocuk psikoloğu</a> sayfamıza bakabilirsiniz.</p>
+<h2>Taşınma sonrası çift ilişkisi</h2>
+<p>Taşınma kararını çoğu zaman eşlerden biri daha çok ister, diğeri daha çok fedakârlık yapar. Bir eşin iş yolunun uzaması, diğerinin evde daha fazla yük üstlenmesi ya da sosyal çevrenin daralması söylenmeyen kırgınlıklar doğurabilir. Bu kırgınlıklar genellikle bulaşık, fatura ya da çocuğun uyku saati gibi küçük konular üzerinden tartışmaya dönüşür. <a href="/cayyolu-cift-terapisi/">Çift görüşmelerinde</a> bu dengesizliği suçlamadan konuşmak ve yeni evde ortak bir düzen kurmak üzerinde çalışılır.</p>
+<h2>Yeni bir çevrede yalnızlık</h2>
+<p>Dodurga'ya başka bir şehirden ya da Ankara'nın uzak bir semtinden taşınan yetişkinler, ilk aylarda belirgin bir yalnızlık duygusundan söz ediyor. Özellikle evden çalışan ya da küçük çocukla evde kalan ebeveynler için gün çok uzun ve sessiz geçebilir. Bireysel görüşmelerde bu duygunun yanı sıra kişinin yeni çevrede kendine nasıl bir alan açabileceği de konuşulur. Terapist seçimiyle ilgili bilgiler için <a href="/cayyolu-terapist/">Çayyolu'nda terapist</a> sayfamıza göz atabilirsiniz.</p>
+<h2>Uzmandan gözlem: "Ev bitince her şey yoluna girecek sanıyorduk"</h2>
+<p>Yeni bir eve taşınan ailelerden sık duyduğumuz bu cümle, ev hazırlığı sürecinde ertelenmiş duyguların taşınmadan sonra ortaya çıktığını anlatır. Aylarca süren hazırlık, kredi, tadilat ve kararlar sırasında herkes "sonra konuşuruz" der. Taşınma bitip hayat yavaşladığında birikmiş yorgunluk ve kırgınlıklar görünür hâle gelir. Bu normaldir; çoğu aile için birkaç görüşmede bu birikimi konuşmak yeni evde daha sakin bir başlangıç yapmayı kolaylaştırır.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Çocuğunuzun uyku, yemek ya da davranışlarındaki değişiklik haftalardır sürüyorsa, eşinizle tartışmalar sıklaştıysa ya da kendinizi sürekli yorgun ve yalnız hissediyorsanız bir uzmanla konuşmak iyi gelebilir. Acil bir durumda beklemeden 112'yi arayın.</p>
+<p>Yakın semtlerden <a href="/yasamkent-psikolog/">Yaşamkent</a> ve <a href="/incek-psikolog/">İncek</a> sayfalarımıza da bakabilirsiniz; ücretler için <a href="/cayyolu-psikolog-fiyatlari/">psikolog fiyatları</a>.</p>
+''',
+ 'faqs': [
+  ("Dodurga'dan ofisinize nasıl ulaşırım?", "Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır ve Dodurga'dan araçla kısa bir mesafededir; binada ücretsiz otopark bulunur."),
+  ('Küçük çocuğumuz taşınmadan sonra uyumakta zorlanıyor, destek alabilir miyiz?', 'Evet. Taşınma sonrası uyku ve uyum zorlukları sık görülür; genellikle ebeveyn görüşmesiyle başlanır, gerekirse çocukla oyun temelli çalışılır.'),
+  ('Çift görüşmesi için ikimizin de gelmesi şart mı?', 'Genellikle iki eş birlikte katılır; eşiniz hazır değilse bireysel olarak başlayabilirsiniz.'),
+  ('Akşam ya da hafta sonu randevu var mı?', 'Evet. Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir.'),
+  ("Dodurga'dan randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ],
+})
+
+
+# 26 Ara 2026 – yeni semt sayfası
+LANDINGS.append({
+ 'path': '/angora-evleri-psikolog/',
+ 'kw': 'Angora Evleri psikolog',
+ 'h1': 'Angora Evleri Psikolog',
+ 'title': 'Angora Evleri Psikolog | Yüz Yüze ve Online – RN Psikoloji',
+ 'desc': "Angora Evleri ve Beysukent'ten psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online, gizliliğe özen gösterilen görüşmeler.",
+ 'lead': 'Angora Evleri ve çevresindeki yetişkinler, çiftler ve aileler için Konutkent ofisimizde yüz yüze ya da online psikolojik danışmanlık.',
+ 'body': '''
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Angora Evleri'nden psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Angora Evleri, Beysukent tarafındadır; ofisimize araçla kısa bir mesafede ulaşılır. Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur.</li><li>Angora Evleri'nden en sık ergen-ebeveyn ilişkisi, çift ilişkisi ve gizliliğe önem veren yetişkinlerin bireysel görüşmeleri için başvuruluyor.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında planlanabilir; ofise gelmenin zor olduğu haftalarda aynı uzmanla online görüşme yapılabilir.</li></ul></div>
+<h2>Angora Evleri ve çevresinden gelen danışanlarımız</h2>
+<p>Angora Evleri, Beysukent tarafında site ve müstakil konutlardan oluşan, ailelerin uzun süre yaşamayı tercih ettiği bir yerleşim. Bu bölgeden gelen danışanlar arasında yetişkinler, çiftler ve ergenlik çağında çocuğu olan aileler öne çıkıyor. Sık duyduğumuz bir ihtiyaç da gizlilik: Komşuların, okul çevresinin ya da iş çevresinin birbirini tanıdığı bir ortamda kişiler, destek aldıklarının duyulmamasını önemsiyor.</p>
+<p>Görüşmelerde konuşulanlar etik kurallar çerçevesinde gizli tutulur; gizliliğin tek istisnası ciddi bir güvenlik riskidir ve bu sınır ilk görüşmede açıkça anlatılır. Ofise gelmek istemeyenler için görüşmeler online da yapılabilir.</p>
+%(cta)s
+<h2>Ergenlerle ebeveynler arasında</h2>
+<p>Bu bölgeden gelen ailelerin sık konularından biri, ergenlik çağındaki gençle iletişimin kopmasıdır. Telefon ve sosyal medya kullanımı, ders başarısı, arkadaş çevresi ve eve dönüş saatleri gibi konular evde gerginlik yaratabilir. Bazı gençler ebeveynlerinin beklentilerinin ağırlığını sessizce taşır ve bunu ancak uyku, iştah ya da ders motivasyonundaki değişikliklerle belli eder. Görüşmelerde gence kendi alanında dinlenme imkânı tanınır, ebeveynlerle ise gencin mahremiyetini koruyarak çalışılır. Ayrıntılar için <a href="/cayyolu-cocuk-psikologu/">çocuk ve ergen görüşmeleri</a>.</p>
+<h2>Uzun ilişkilerde yeniden yakınlaşmak</h2>
+<p>Angora Evleri'nden gelen çiftlerin bir kısmı uzun süredir birlikte; çocuklar büyümüş, kariyerler oturmuş, ama aradaki yakınlık bir yerde kaybolmuş. "Kavga etmiyoruz ama konuşmuyoruz da" cümlesi bu çiftlerde sık duyulur. <a href="/cayyolu-cift-terapisi/">Çift görüşmelerinde</a> bu sessizliğin arkasındaki kırgınlıklar ve karşılanmamış ihtiyaçlar suçlamadan konuşulur; iki kişinin yeniden birbirine merak duyabilmesi için küçük ama düzenli adımlar planlanır.</p>
+<h2>Gizliliğe önem veren yetişkinler için bireysel görüşmeler</h2>
+<p>Bireysel görüşme için başvuran yetişkinler en sık iş yükü, kaygı, uyku sorunları ve kendini sürekli güçlü göstermek zorunda hissetmekten söz ediyor. Çevresinde "her şey yolunda" görünen kişiler için zorlandığını kabul etmek ayrıca zor olabilir. Görüşmeler bu yükü güvenli bir alanda konuşmaya ve kişinin kendine daha gerçekçi beklentiler kurmasına yardım eder. Terapist seçimine dair ayrıntılar <a href="/cayyolu-terapist/">Çayyolu'nda terapist</a> sayfamızda.</p>
+<h2>Uzmandan gözlem: "Kimse bilmesin istiyorum"</h2>
+<p>İlk aramada sık duyduğumuz bu cümle, destek almanın hâlâ bir zayıflık gibi algılandığını gösteriyor. Oysa görüşmeye gelen pek çok kişi, çevresinde güçlü ve başarılı olarak bilinen insanlardır. Gizliliğin nasıl korunduğunu baştan konuşmak bu kaygıyı büyük ölçüde azaltır; bazı danışanlar da ilk görüşmeleri online yaparak başlamayı tercih eder.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Zorlandığınız durum haftalardır sürüyorsa, ergen çocuğunuzla iletişim tamamen koptuysa, eşinizle aranızdaki mesafe büyüdüyse ya da kendinizi sürekli gergin ve yorgun hissediyorsanız bir uzmanla konuşmak iyi gelebilir. Acil bir durumda beklemeden 112'yi arayın.</p>
+<p>Yakın semtlerden <a href="/beysukent-psikolog/">Beysukent</a> ve <a href="/bilkent-psikolog/">Bilkent</a> sayfalarımıza da bakabilirsiniz; ücretler için <a href="/cayyolu-psikolog-fiyatlari/">psikolog fiyatları</a>.</p>
+''',
+ 'faqs': [
+  ("Angora Evleri'nden ofisinize nasıl ulaşırım?", "Ofisimiz Konutkent'te, Dumlupınar Bulvarı No:399'dadır; Angora Evleri'nden araçla kısa bir mesafededir ve binada ücretsiz otopark bulunur."),
+  ('Görüşmelerde gizlilik nasıl korunuyor?', 'Konuşulanlar etik kurallar çerçevesinde gizli tutulur; tek istisna ciddi bir güvenlik riskidir ve bu sınır ilk görüşmede anlatılır.'),
+  ('Ergen çocuğumuz görüşmeye gelmek istemiyor, ne yapabiliriz?', 'Ebeveyn görüşmeleriyle başlanabilir; gencin hazır hissettiğinde katılması için nasıl yaklaşılacağı birlikte planlanır.'),
+  ('İlk görüşmeyi online yapabilir miyim?', 'Evet. İsteyenler ilk görüşmeyi online yapıp sonra yüz yüze devam edebilir.'),
+  ('Randevu almak için ne yapmalıyım?', "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
  ],
 })
