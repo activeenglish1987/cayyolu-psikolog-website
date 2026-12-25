@@ -1622,19 +1622,3 @@ EKLER['/cayyolu-cocuk-psikologu/']['sss'] = EKLER['/cayyolu-cocuk-psikologu/'].g
     ["Çocuk psikoloğu kaç yaşından itibaren görüşme yapar?", "Okul öncesi dönemden itibaren görüşme yapılabilir. Üç-altı yaşta çalışma çoğunlukla oyun ve ebeveyn görüşmeleriyle yürür; yaş büyüdükçe çocukla doğrudan yapılan görüşmelerin payı artar."],
     ["Bir sorun olmadan da çocuk psikoloğuna gidilir mi?", "Evet. Çocuğunun gelişimini merak eden ya da ebeveynlik konusunda yol almak isteyen aileler için birkaç ebeveyn görüşmesi yeterli olabilir; destek almak için kriz beklemek gerekmez."]]
 EKLER['/cayyolu-cocuk-psikologu/']['tarih'] = '2026-12-23'
-
-# 25 Ara 2026 (kullanıcı: "terapist çayyolu kelimesine de çalış") – bireysel sayfası 'Çayyolu terapist' hedefi
-EKLER['/bireysel-danismanlik/']['html'] += """
-<h2>Çayyolu'nda terapist arıyorsanız</h2>
-<p>Çayyolu'nda terapist arayanların çoğu aslında aynı soruyu soruyor: Kiminle, nasıl bir görüşmeye başlayacağım? Ofisimizde görüşmeleri psikologlar yürütür; "terapist" burada belirli bir unvan değil, terapi görüşmesini yapan uzmanı anlatan genel bir kelimedir. Bu yüzden terapist seçerken unvandan çok uzmanın eğitimi, çalıştığı yaş grubu ve konular, kullandığı yaklaşım ve kendinizi onunla rahat hissedip hissetmediğiniz önemlidir. İlk görüşmede bunları sormanız son derece doğaldır.</p>
-<h2>Terapistle ilk görüşmede neler konuşulur?</h2>
-<p>İlk görüşmede sizi buraya getiren konu, bunun gündelik hayatınızı nasıl etkilediği ve görüşmelerden ne beklediğiniz konuşulur. Hemen her şeyi anlatmak zorunda değilsiniz; terapist sizin hızınıza göre ilerler. Görüşmenin sonunda nasıl bir çalışma düzeninin uygun olabileceği, görüşmelerin sıklığı ve yüz yüze mi online mı devam edileceği birlikte belirlenir. Terapistle uyum yakalayamadığınızı hissederseniz bunu söylemeniz de sürecin bir parçasıdır; gerekirse ekibimizdeki başka bir uzmana yönlendirme yapılabilir.</p>
-<h2>Çayyolu, Ümitköy ve Yaşamkent'ten ulaşım</h2>
-<p>Ofisimiz Yaşamkent'te, Konutkent'e komşu konumda; Çayyolu, Ümitköy, İncek ve Beysukent'ten birkaç dakikalık mesafededir ve ücretsiz otopark bulunur. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabilir; iş çıkışı saatleri sık tercih edilir. Ofise gelmek zor olduğunda aynı uzmanla online görüşme de mümkündür.</p>
-<h2>Uzmandan gözlem: "Terapiste gidecek kadar kötü değilim"</h2>
-<p>Çayyolu'ndan arayan yetişkinlerin sık kurduğu cümlelerden biri budur. Oysa terapiye başvurmak için bir krizin içinde olmak gerekmez. Uykusu bozulan, sabrı azalan, aynı tartışmaları tekrar tekrar yaşayan ya da bir karar karşısında sıkışıp kalan pek çok kişi birkaç görüşmede durumuna farklı bir yerden bakabildiğini söyler. Kendinizin ya da bir başkasının güvenliğiyle ilgili acil bir durum varsa beklemeden 112'yi arayın.</p>
-"""
-EKLER['/bireysel-danismanlik/']['sss'] = EKLER['/bireysel-danismanlik/'].get('sss', []) + [
-    ["Çayyolu'nda terapist ile psikolog arasında fark var mı?", "Ofisimizde terapi görüşmelerini psikologlar yürütür. 'Terapist' terapi görüşmesi yapan uzmanı anlatan genel bir kelimedir; seçerken uzmanın eğitimine, çalıştığı konulara ve kendinizi rahat hissedip hissetmediğinize bakmanız önerilir."],
-    ["Terapistimi beğenmezsem değiştirebilir miyim?", "Evet. Uyum yakalayamadığınızı hissederseniz bunu konuşabilirsiniz; gerekirse ekibimizdeki başka bir uzmanla devam edilebilir."]]
-EKLER['/bireysel-danismanlik/']['tarih'] = '2026-12-25'
