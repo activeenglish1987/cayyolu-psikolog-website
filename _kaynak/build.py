@@ -1353,7 +1353,7 @@ def main():
                                          [('Ana Sayfa', '/'), ('Uzmanlarımız', '/uzmanlarimiz/'), ('Psikolog Elif Erdoğan', None)], kicker='Psikolog', expert=ex,
                                          extra_after=related_block('Diğer uzmanlarımız', expert_cards(exclude=elif_rec['path'])),
                                          desc='Psikolog Elif Erdoğan: yetişkin, ergen ve çift görüşmeleri, oyun terapisi ve psikolojik test. Yorumlar nerede okunur, ilk görüşme nasıl geçer? Yaşamkent ofisi.',
-                                         title_tag='Psikolog Elif Erdoğan: Çalışma Alanları ve Yorumlar | RN Psikoloji'))
+                                         title_tag='Psikolog Elif Erdoğan: Çalışma Alanları ve Yorumlar'))
     pages.append((elif_rec['path'], elif_rec['modified']))
     # blog listeleri
     write('/blog/', blog_index(posts, '/blog/')); pages.append(('/blog/', None))
