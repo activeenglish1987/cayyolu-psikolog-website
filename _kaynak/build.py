@@ -933,7 +933,10 @@ SISTER = {
  '/incek-psikolog/': [(RN + '/ayrilma-kaygisi/', 'Çocuklarda ayrılma kaygısı')],
 }
 RETITLE = {
- '/bireysel-danismanlik/': {'seo_title': 'Çayyolu Bireysel Terapi ve Danışmanlık | RN Psikoloji', 'modified': '2026-10-28'},
+ '/bireysel-danismanlik/': {'title': 'Çayyolu Terapist ve Bireysel Terapi',
+   'seo_title': 'Çayyolu Terapist | Bireysel Terapi ve Danışmanlık – RN Psikoloji',
+   'seo_desc': "Çayyolu'nda terapist arayan yetişkinler için bireysel terapi: kaygı, stres, ilişki ve yaşam geçişleri. Yaşamkent ofisi, ücretsiz otopark, her gün 09–22.",
+   'modified': '2026-12-25'},
  '/ankara-psikolog-cayyolu-kizilay-umitkoy-yasamkent-incek-ve-cevresinde-guvenilir-psikolojik-destek/': {
    'title': "Batı Ankara'da Psikolojik Destek: Çayyolu, Ümitköy, Yaşamkent ve İncek",
    'seo_title': "Batı Ankara'da Psikolojik Destek | Çayyolu, Ümitköy, Yaşamkent, İncek",
