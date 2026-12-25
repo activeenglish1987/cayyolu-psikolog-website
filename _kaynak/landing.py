@@ -596,3 +596,50 @@ EXTRA = {
   'faqs': [("Alacaatlı'dan akşam saatinde gelebilir miyim?", "Evet. Pazartesi – Pazar 22:00'ye kadar randevu verilmektedir.")],
  },
 }
+
+# 25 Ara 2026 (kullanıcı: "terapist çayyolu kelimesine ayrı sayfa çalış") – 'Çayyolu terapist' için ayrı sayfa
+LANDINGS.append({
+ 'path': '/cayyolu-terapist/',
+ 'kw': 'Çayyolu terapist',
+ 'h1': 'Çayyolu Terapist: Yetişkin, Çift, Çocuk ve Aile Görüşmeleri',
+ 'title': 'Çayyolu Terapist | Yüz Yüze ve Online Terapi – RN Psikoloji',
+ 'desc': "Çayyolu'nda terapist arıyorsanız: yetişkin, çift, çocuk ve aile görüşmeleri, terapist seçerken nelere bakılır, ilk görüşme. Yaşamkent ofisi, her gün 09–22.",
+ 'lead': "Çayyolu'nda terapist ararken kiminle, nasıl bir görüşmeye başlayacağınızı bilmek ilk adımı kolaylaştırır. Bu sayfada terapist seçimini, ilk görüşmeyi ve ofisimizdeki görüşme seçeneklerini sade bir dille anlattık.",
+ 'body': '''
+<h2>Çayyolu'nda terapist arıyorsanız önce bunu bilin</h2>
+<p>"Terapist", terapi görüşmesini yürüten uzmanı anlatan genel bir kelimedir; tek başına bir unvan değildir. Ofisimizde terapi görüşmelerini psikologlar yürütür. Bu yüzden terapist seçerken unvandan çok uzmanın aldığı eğitime, hangi yaş grubu ve konularla çalıştığına, kullandığı yaklaşıma ve kendinizi onunla rahat hissedip hissetmediğinize bakmak gerekir. Bu soruları ilk aramada ya da ilk görüşmede sormanız son derece doğaldır.</p>
+<ul class="topic-grid">
+<li><b>Yetişkinler:</b> kaygı, stres, tükenmişlik, özgüven, yaşam geçişleri</li>
+<li><b>Çiftler:</b> iletişim, güven, tekrarlayan tartışmalar</li>
+<li><b>Çocuklar:</b> oyun terapisi, uyku, öfke, okul uyumu</li>
+<li><b>Ergenler:</b> sınav stresi, ekran, arkadaşlık, aile içi çatışma</li>
+<li><b>Aileler:</b> ebeveyn danışmanlığı, ayrılık sonrası düzen</li>
+<li><b>Online:</b> ofise gelemediğiniz haftalarda aynı uzmanla görüşme</li>
+</ul>
+%(cta)s
+<h2>Hangi terapist size uygun?</h2>
+<p>Kendiniz için destek arıyorsanız <a href="/bireysel-danismanlik/">bireysel danışmanlık</a>, ilişkinizle ilgili bir konu için <a href="/cayyolu-cift-terapisi/">çift terapisi</a>, çocuğunuz için <a href="/cayyolu-cocuk-psikologu/">çocuk ve ergen görüşmeleri</a>, evdeki düzenin herkesi etkilediği durumlarda ise <a href="/cayyolu-aile-terapisi/">aile terapisi</a> uygun başlangıç olabilir. Hangisiyle başlayacağınızdan emin değilseniz bunu bilmek zorunda değilsiniz; ilk aramada kısaca konuyu anlatmanız, sizi doğru görüşmeye ve uzmana yönlendirmemize yeter.</p>
+<h2>İlk görüşmede neler olur?</h2>
+<p>İlk görüşmede sizi buraya getiren konu, bunun gündelik hayatınızı nasıl etkilediği ve görüşmelerden ne beklediğiniz konuşulur. Her şeyi ilk görüşmede anlatmak zorunda değilsiniz; terapist sizin hızınıza göre ilerler. Görüşmenin sonunda nasıl bir çalışma düzeninin uygun olabileceği, görüşmelerin sıklığı ve yüz yüze mi online mı devam edileceği birlikte belirlenir. Terapistle uyum yakalayamadığınızı hissederseniz bunu söylemeniz sürecin bir parçasıdır; gerekirse ekibimizdeki başka bir uzmanla devam edilebilir.</p>
+<h2>Görüşmeyi yürüten uzmanlarımız</h2>
+<p>Kurucumuz <a href="/psikolog-rojin-nazik/">Psikolog Rojin Nazik</a> yetişkin, çift ve aile görüşmeleri; <a href="/psikolog-elif-erdogan/">Psikolog Elif Erdoğan</a> yetişkin, ergen, çift görüşmeleri ve çocuklarla oyun terapisi yürütür. İlk aramada konunuza göre hangi uzmanla görüşmenin uygun olacağını birlikte belirleriz.</p>
+<h2>Çayyolu, Ümitköy ve Yaşamkent'ten ulaşım</h2>
+<p>Ofisimiz Yaşamkent'te, Konutkent'e komşu konumda; Çayyolu, Ümitköy, İncek ve Beysukent'ten birkaç dakikalık mesafededir ve ücretsiz otopark bulunur. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabilir; iş çıkışı ve hafta sonu saatleri sık tercih edilir. Ofise gelmenin zor olduğu dönemlerde aynı uzmanla <a href="/online-terapi/">online terapi</a> de mümkündür.</p>
+<h2>Uzmandan gözlem: "Terapiste gidecek kadar kötü değilim"</h2>
+<p>Çayyolu'ndan arayan yetişkinlerin sık kurduğu cümlelerden biri budur. Oysa terapiye başlamak için bir krizin içinde olmak gerekmez. Uykusu bozulan, sabrı azalan, aynı tartışmaları tekrar tekrar yaşayan ya da bir karar karşısında sıkışıp kalan pek çok kişi birkaç görüşmede durumuna farklı bir yerden bakabildiğini söyler. Erken başlanan destek çoğu zaman daha kısa sürer.</p>
+<h2>Terapi ne kadar sürer?</h2>
+<p>Terapinin süresi konuya, hedeflere ve görüşmelerin düzenine göre değişir. Belirli bir konu üzerine odaklanan çalışmalar birkaç ay içinde tamamlanabilirken, uzun süredir devam eden zorluklarda süreç daha uzun olabilir. İlerleme düzenli aralıklarla birlikte değerlendirilir; hedeflere ulaşıldığında görüşmeler seyreltilerek sonlandırılır. Süreç boyunca neyin işe yaradığını ve neyin değişmesi gerektiğini terapistinizle açıkça konuşabilirsiniz.</p>
+<h2>Gizlilik</h2>
+<p>Görüşmelerde konuşulanlar etik kurallar çerçevesinde gizli tutulur. Gizliliğin tek istisnası, sizin ya da bir başkasının güvenliğinin ciddi risk altında olduğu durumlardır; bu sınır ilk görüşmede açıkça anlatılır. Çocuk ve ergen görüşmelerinde ebeveynlerle hangi bilgilerin paylaşılacağı da baştan konuşulur.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Zorlandığınız durum haftalardır sürüyorsa; uykunuz, iştahınız, işiniz ya da ilişkileriniz etkilenmeye başladıysa veya kendinizi sürekli gergin, yorgun ya da çaresiz hissediyorsanız bir terapistle konuşmak iyi gelebilir. Kendinizin ya da bir başkasının güvenliğiyle ilgili acil bir durum varsa beklemeden 112'yi arayın.</p>
+<p>Ücretlerin neye göre değiştiğini <a href="/cayyolu-psikolog-fiyatlari/">psikolog fiyatları</a> sayfamızda anlattık.</p>
+''',
+ 'faqs': [
+  ("Çayyolu'nda terapist ile psikolog arasında fark var mı?", "Ofisimizde terapi görüşmelerini psikologlar yürütür. 'Terapist' terapi görüşmesi yapan uzmanı anlatan genel bir kelimedir; seçerken uzmanın eğitimine, çalıştığı konulara ve kendinizi rahat hissedip hissetmediğinize bakmanız önerilir."),
+  ("Terapistimi beğenmezsem değiştirebilir miyim?", "Evet. Uyum yakalayamadığınızı hissederseniz bunu konuşabilirsiniz; gerekirse ekibimizdeki başka bir uzmanla devam edilebilir."),
+  ("Terapi görüşmeleri ne sıklıkla yapılır?", "Genellikle haftada bir ya da iki haftada bir planlanır; sıklık ihtiyacınıza göre ilk görüşmelerde birlikte belirlenir."),
+  ("Akşam ya da hafta sonu görüşme yapılabiliyor mu?", "Evet. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabilir."),
+  ("Çayyolu'ndan randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ],
+})

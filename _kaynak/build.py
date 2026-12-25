@@ -253,6 +253,7 @@ FOCUS = [
     ('/cayyolu-aile-terapisi/', 'Aile Terapisi'),
     ('/cayyolu-psikolojik-danismanlik-merkezi/', 'Psikolojik Danışmanlık Merkezi'),
     ('/cayyolu-psikolog-fiyatlari/', 'Psikolog Fiyatları'),
+    ('/cayyolu-terapist/', 'Terapist'),
 ]
 
 ICON = {
@@ -933,7 +934,8 @@ SISTER = {
  '/incek-psikolog/': [(RN + '/ayrilma-kaygisi/', 'Çocuklarda ayrılma kaygısı')],
 }
 RETITLE = {
- '/bireysel-danismanlik/': {'seo_title': 'Çayyolu Bireysel Terapi ve Danışmanlık | RN Psikoloji', 'modified': '2026-10-28'},
+ '/bireysel-danismanlik/': {'seo_title': 'Çayyolu Bireysel Terapi ve Danışmanlık | RN Psikoloji', 'modified': '2026-10-28',
+   'seo_desc': "Çayyolu ve Yaşamkent'te yetişkinler için bireysel terapi: kaygı, stres, özgüven, ilişki sorunları ve yaşam geçişlerinde birebir psikolojik destek."},
  '/ankara-psikolog-cayyolu-kizilay-umitkoy-yasamkent-incek-ve-cevresinde-guvenilir-psikolojik-destek/': {
    'title': "Batı Ankara'da Psikolojik Destek: Çayyolu, Ümitköy, Yaşamkent ve İncek",
    'seo_title': "Batı Ankara'da Psikolojik Destek | Çayyolu, Ümitköy, Yaşamkent, İncek",
