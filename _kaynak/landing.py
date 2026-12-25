@@ -254,6 +254,7 @@ LANDINGS = [
  'desc': "Eryaman ve Etimesgut'a yakın Yaşamkent ofisimizde yetişkin, çift, aile, çocuk ve ergen görüşmeleri; ücretsiz otopark, akşam ve hafta sonu randevusu. 0552 418 79 73.",
  'lead': "Eryaman ve Etimesgut'tan gelen danışanlar için Yaşamkent ofisimizde yüz yüze; yoğun günlerde online psikolojik danışmanlık.",
  'body': """
+<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Eryaman'dan psikolog görüşmesi nasıl yapılır?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Ofisimiz Eryaman'da değil, Yaşamkent'te (Konutkent, Dumlupınar Bulvarı No:399); Eryaman'dan araçla trafiğe bağlı olarak genellikle 20–30 dakika sürer ve binada ücretsiz otopark vardır.</li><li>Her hafta yola çıkmak zor olduğunda aynı uzmanla online görüşme yapılabilir; pek çok danışan ilk görüşmeyi yüz yüze yapıp sonra online ya da dönüşümlü devam eder.</li><li>Yetişkin, çift, aile, çocuk ve ergen görüşmeleri yapılır; randevular her gün 09:00–22:00 arasında planlanabilir.</li></ul></div>
 <h2>Eryaman ve Etimesgut'tan gelen danışanlarımız</h2>
 <p>Eryaman ve Etimesgut, genç ailelerin ve çalışan yetişkinlerin yoğun olduğu, hızla büyüyen semtler. Başvurularda iş ve aile sorumluluklarını dengelemenin yarattığı stres, çift ilişkisi, ebeveynlik ve çocukların okul uyumu öne çıkıyor.</p>
 <p>RN Psikoloji'nin Yaşamkent ofisi, Eryaman'dan araçla, trafiğe bağlı olarak genellikle 20–30 dakikalık mesafededir. Akşam saatleri ve Cumartesi randevusu, iş çıkışı gelmek isteyenler için kolaylık sağlar; yoğun dönemlerde görüşmeler <a href="/online-terapi/">online</a> da yapılabilir.</p>
@@ -273,7 +274,7 @@ LANDINGS = [
 <li><b>Online görüşme:</b> yoğun programlar için</li>
 </ul>
 %(cta)s
-<h2>Eryaman psikolog tavsiyesi: uzman seçimi ve randevu</h2>
+<h2>Uzman seçimi ve randevu</h2>
 <p>Yetişkin, çift ve aile görüşmeleri için <a href="/psikolog-rojin-nazik/">Psikolog Rojin Nazik</a>; çocuklarla oyun terapisi ve ergenlerle görüşmeler için <a href="/psikolog-elif-erdogan/">Psikolog Elif Erdoğan</a> ile çalışabilirsiniz. Çocuğunuz için destek arıyorsanız <a href="/cayyolu-cocuk-psikologu/">çocuk psikoloğu</a> sayfamıza da göz atabilirsiniz.</p>
 """,
  'faqs': [
