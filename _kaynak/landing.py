@@ -643,3 +643,90 @@ LANDINGS.append({
   ("Çayyolu'ndan randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
  ],
 })
+
+# 25 Ara 2026 (kullanıcı: "hepsini gir") – semt + çocuk psikoloğu sayfaları
+LANDINGS.append({
+ 'path': '/umitkoy-cocuk-psikologu/',
+ 'kw': 'Ümitköy çocuk psikoloğu',
+ 'h1': 'Ümitköy Çocuk Psikoloğu: Çocuklar ve Ebeveynler İçin Destek',
+ 'title': 'Ümitköy Çocuk Psikoloğu | Oyun Terapisi ve Ebeveyn Görüşmesi',
+ 'desc': "Ümitköy'de çocuk psikoloğu arayan aileler için: okul öncesi ve okul çağı görüşmeleri, oyun terapisi, ebeveyn danışmanlığı. Yaşamkent ofisi, ücretsiz otopark.",
+ 'lead': "Ümitköy'deki aileler çocukları için destek ararken çoğu zaman aynı sorularla gelir: Çocuğumdaki değişiklik geçici mi, kime gitmeliyim, süreç nasıl işler? Bu sayfada bu soruları sırayla yanıtladık.",
+ 'body': '''
+<h2>Ümitköy'deki aileler hangi konularla başvuruyor?</h2>
+<p>Ümitköy'den gelen ebeveynlerin başvuru nedenleri çoğu zaman çocuğun gündelik düzenindeki bir değişiklikle başlar: Sabahları okula gitmekte zorlanma, akşamları uykuya dalamama, küçük şeylere verilen büyük öfke tepkileri ya da daha önce rahat olduğu ortamlarda çekingenleşme. Bazı aileler ise öğretmenden gelen bir geri bildirimle yola çıkar. Bu işaretlerin bir kısmı gelişimin doğal parçasıdır; bir kısmı ise çocuğun zorlandığı bir şeyi davranışla anlatma biçimidir. Ayrımı yapmak için önce ebeveynlerle ayrıntılı bir görüşme yapılır.</p>
+<ul class="topic-grid">
+<li><b>Okul:</b> okula başlama, okul reddi, ders çalışma çatışmaları</li>
+<li><b>Duygular:</b> kaygı, korkular, öfke patlamaları</li>
+<li><b>Uyku ve yemek:</b> uykuya geçiş, gece uyanmaları, seçici yeme</li>
+<li><b>Arkadaşlık:</b> grup içinde zorlanma, dışlanma, utangaçlık</li>
+<li><b>Aile değişiklikleri:</b> kardeş, taşınma, ayrılık</li>
+<li><b>Ekran:</b> tablet ve telefon etrafında süren kavgalar</li>
+</ul>
+%(cta)s
+<h2>İlk adım: Önce ebeveyn görüşmesi</h2>
+<p>Çocukla çalışmaya başlamadan önce genellikle yalnızca ebeveynlerle bir ilk görüşme yapılır. Bu görüşmede çocuğun gelişim öyküsü, evdeki ve okuldaki durumu, sorunun ne zamandır sürdüğü ve ailenin bugüne kadar neler denediği konuşulur. Ebeveynler çocuğun yanında rahat konuşamayacakları konuları bu görüşmede paylaşabilir. Ardından çocukla tanışma görüşmesi planlanır ve sürecin nasıl ilerleyeceği birlikte belirlenir.</p>
+<h2>Yaşa göre değişen çalışma biçimi</h2>
+<p>Üç-altı yaş arasındaki çocuklarla çalışma büyük ölçüde oyun üzerinden yürür; çocuk yaşadıklarını oyuncaklar, çizimler ve oyun sahneleriyle anlatır. İlkokul çağında oyuna konuşma ve günlük hayattan örnekler eklenir; çocuk duygularını adlandırmayı ve zor anlarda ne yapabileceğini adım adım öğrenir. Ergenliğe yaklaşan çocuklarda ise gencin kendi alanı ve mahremiyeti daha belirleyici hâle gelir. Küçük yaştaki çocuklar için yöntemin ayrıntıları <a href="/oyun-terapisi-ankara/">oyun terapisi</a> sayfamızda yer alır.</p>
+<h2>Okul ve öğretmenle iş birliği</h2>
+<p>Çocuğun okulda yaşadığı zorluklar söz konusu olduğunda öğretmenin gözlemleri değerli bir bilgi kaynağıdır. Ebeveynin onayıyla öğretmenle görüşmek ya da öğretmenin gözlemlerini ebeveyn aracılığıyla almak, evde ve okulda aynı yaklaşımın izlenmesine yardım eder. Okulla hangi bilgilerin paylaşılacağına her zaman aile karar verir.</p>
+<h2>Ümitköy'den ofisimize</h2>
+<p>Ofisimiz Yaşamkent'te, Konutkent'e komşu konumdadır ve ücretsiz otopark bulunur. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabilir; pek çok aile görüşmeleri okul çıkışı saatlerine ya da hafta sonuna yerleştirir. Yetişkinler için görüşme seçenekleri <a href="/umitkoy-psikolog/">Ümitköy psikolog</a> sayfamızda, çocuk ve ergen görüşmelerinin genel çerçevesi ise <a href="/cayyolu-cocuk-psikologu/">çocuk ve ergen psikoloğu</a> sayfamızda anlatılır.</p>
+<h2>Uzmandan gözlem: "Evde başka, okulda başka"</h2>
+<p>Ümitköy'den gelen ebeveynlerin sık anlattığı bir durum, çocuğun evde ve okulda çok farklı davranmasıdır: Okulda uyumlu ve sessiz olan çocuk eve gelince öfkeli ve huzursuzdur ya da tam tersi. Bu çoğu zaman çocuğun gün boyu bastırdığı gerginliği güvende hissettiği yerde boşaltmasıyla ilgilidir. Görüşmelerde bu iki tablonun birlikte ele alınması, ebeveynin çocuğun davranışına farklı bir yerden bakmasını sağlar ve evdeki çatışmaları azaltır.</p>
+<h2>Süreç ne kadar sürer?</h2>
+<p>Çocuk görüşmelerinin süresi konuya ve çocuğun yaşına göre değişir. Belirli bir korku ya da uyum sorunu üzerine yapılan çalışmalar birkaç ay içinde tamamlanabilirken, birden fazla alanı etkileyen zorluklarda süreç daha uzun olabilir. Görüşmeler genellikle haftada bir yapılır; ilerleme ebeveyn görüşmelerinde düzenli olarak birlikte değerlendirilir. Çocuk kendini daha iyi hissetmeye başladığında görüşmeler hemen kesilmez, aralıklar açılarak sonlandırılır. Bu, öğrenilen becerilerin günlük hayatta yerleşmesine fırsat tanır ve olası küçük geri dönüşlerin de güvenle karşılanmasını sağlar.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Zorlanma birkaç haftadan uzun sürüyorsa, çocuğun okula gitmesini, uykusunu ya da arkadaşlıklarını etkiliyorsa veya ebeveyn olarak ne yapacağınızı bilemediğinizi hissediyorsanız bir çocuk psikoloğuyla görüşmek iyi gelebilir. Çocuğunuzun kendine ya da başkasına zarar verme riski varsa beklemeden 112'yi arayın. Ücretlerin neye göre değiştiğini <a href="/cayyolu-psikolog-fiyatlari/">psikolog fiyatları</a> sayfamızda anlattık.</p>
+''',
+ 'faqs': [
+  ("Ümitköy'den çocuğum için ilk görüşmeye birlikte mi gelmeliyiz?", "Genellikle ilk görüşme yalnızca ebeveynlerle yapılır. Çocuğun öyküsü ve ailenin gözlemleri dinlendikten sonra çocukla tanışma görüşmesi planlanır."),
+  ("Çocuk görüşmeleri kaç yaşından itibaren yapılır?", "Okul öncesi dönemden itibaren görüşme yapılabilir. Küçük yaşlarda çalışma çoğunlukla oyun ve ebeveyn görüşmeleriyle yürür."),
+  ("Öğretmenle görüşüyor musunuz?", "Ailenin onayıyla öğretmenin gözlemleri alınabilir. Okulla hangi bilgilerin paylaşılacağına aile karar verir."),
+  ("Görüşmeleri okul çıkışına planlayabilir miyiz?", "Evet. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabilir; okul çıkışı ve hafta sonu saatleri sık tercih edilir."),
+  ("Ümitköy'den randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ],
+})
+
+LANDINGS.append({
+ 'path': '/yasamkent-cocuk-psikologu/',
+ 'kw': 'Yaşamkent çocuk psikoloğu',
+ 'h1': 'Yaşamkent Çocuk Psikoloğu: Ofisimiz Mahallenizde',
+ 'title': 'Yaşamkent Çocuk Psikoloğu | Çocuk ve Ergen Görüşmeleri',
+ 'desc': "Yaşamkent'te çocuk psikoloğu: oyun terapisi, ebeveyn görüşmesi, okul ve davranış sorunlarında destek. Ofisimiz Yaşamkent'te; ücretsiz otopark, her gün 09–22.",
+ 'lead': "Ofisimiz Yaşamkent'te. Çocuğu için destek arayan Yaşamkentli aileler için görüşmelerin nasıl planlandığını, çocuğun sürece nasıl hazırlanacağını ve ebeveynin rolünü bu sayfada anlattık.",
+ 'body': '''
+<h2>Mahallede bir çocuk psikoloğu: Avantajları ve merak edilenler</h2>
+<p>Çocuk görüşmeleri çoğu zaman haftalık ve birkaç ay süren bir düzen gerektirir. Ofisin eve yakın olması, okul ve kurs programının arasına görüşme yerleştirmeyi kolaylaştırır; yolun kısa olması çocuğun görüşmeye yorgun ve gergin gelmesini de önler. Yaşamkentli ailelerin bir kısmı ise mahallede tanıdık biriyle karşılaşma ihtimalini merak eder. Bekleme alanı ve randevu düzeni, ailelerin birbiriyle karşılaşmasını en aza indirecek biçimde planlanır; görüşmede konuşulanlar ise etik kurallar çerçevesinde gizli kalır.</p>
+<ul class="topic-grid">
+<li><b>Okul öncesi:</b> ayrılık kaygısı, tuvalet ve uyku düzeni, öfke nöbetleri</li>
+<li><b>İlkokul:</b> okula uyum, dikkat ve ödev çatışmaları, korkular</li>
+<li><b>Ortaokul:</b> sınav stresi, arkadaş grubu, beden algısı</li>
+<li><b>Ergenlik:</b> içe kapanma, ekran, aileyle iletişim</li>
+<li><b>Aile:</b> kardeş kıskançlığı, ayrılık, yeni düzen</li>
+<li><b>Ebeveynlik:</b> sınır koymak, tutarlı olmak, birlikte karar almak</li>
+</ul>
+%(cta)s
+<h2>Çocuğunuzu ilk görüşmeye nasıl hazırlarsınız?</h2>
+<p>Çocuğa görüşmeyi bir ceza ya da "sorunlu olduğu için" gidilen bir yer gibi anlatmamak önemlidir. Küçük çocuklara "duygular hakkında konuşan ve oyun oynayan biriyle tanışacağız" demek, okul çağındaki çocuklara ise "son zamanlarda zorlandığın şeyleri konuşabileceğin biri" diye anlatmak yeterli olur. Çocuğun sorularını geçiştirmeden yanıtlamak ve ilk görüşmede ebeveynin yakında olacağını bilmesi, kaygısını azaltır. Ayrıntılı öneriler için <a href="/cocuga-psikologa-gidecegini-anlatmak/">çocuğa psikoloğa gideceğini anlatmak</a> yazımıza bakabilirsiniz.</p>
+<h2>Oyun terapisi ve diğer yöntemler</h2>
+<p>Küçük yaştaki çocuklarla çalışmanın temelinde oyun vardır; çocuk yaşadıklarını ve duygularını oyun aracılığıyla ifade eder. Okul çağında buna duyguları tanıma, zor anlarda sakinleşme ve sorun çözme becerileri üzerine yapılan çalışmalar eklenir. Hangi yöntemin uygun olduğu çocuğun yaşına, konusuna ve ailenin ihtiyacına göre belirlenir. <a href="/oyun-terapisi-ankara/">Oyun terapisi</a> sayfamızda yöntemin ayrıntılarını bulabilirsiniz.</p>
+<h2>Ebeveynin rolü</h2>
+<p>Çocuk görüşmelerinde ebeveyn, sürecin en önemli ortağıdır. Belirli aralıklarla yapılan ebeveyn görüşmelerinde çocuğun gelişimi değerlendirilir, evde uygulanabilecek küçük adımlar konuşulur ve ebeveynin kendi zorlandığı anlar da ele alınır. Çocuğun görüşmede anlattıkları onun mahremiyeti gözetilerek ele alınır; ebeveynlerle genel yönlendirmeler ve öneriler paylaşılır.</p>
+<h2>Ofis ve randevu</h2>
+<p>Ofisimiz Yaşamkent'te, Konutkent'e komşu konumdadır ve ücretsiz otopark bulunur. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabilir. Ebeveyn görüşmeleri gerektiğinde online da yapılabilir; çocukla yapılan görüşmeler ise çoğunlukla yüz yüze yürütülür. Yetişkinler için seçenekler <a href="/yasamkent-psikolog/">Yaşamkent psikolog</a> sayfamızda, çocuk ve ergen görüşmelerinin genel çerçevesi <a href="/cayyolu-cocuk-psikologu/">çocuk ve ergen psikoloğu</a> sayfamızda yer alır.</p>
+<h2>Uzmandan gözlem: "Ona ne söyleyeceğimizi bilemedik"</h2>
+<p>Yaşamkent'ten gelen ebeveynlerin sık paylaştığı bir duygu, çocuğun yaşadığı bir değişiklik karşısında ne söyleyeceğini bilememektir: bir kayıp, bir ayrılık ya da evdeki bir hastalık. Pek çok ebeveyn çocuğu korumak için konuyu hiç açmamayı seçer. Oysa çocuklar evdeki değişikliği genellikle hisseder ve açıklama yapılmadığında boşluğu kendi hayal gücüyle doldurur. Ebeveyn görüşmelerinde çocuğun yaşına uygun, sade ve dürüst bir anlatım birlikte hazırlanır.</p>
+<h2>Ebeveynler farklı düşündüğünde</h2>
+<p>Bazı ailelerde ebeveynlerden biri destek almayı gerekli görürken diğeri "zamanla geçer" diye düşünür. Bu farklılık doğaldır ve çocuğa zarar vermez; önemli olan kararın çocuğun önünde tartışılmamasıdır. İlk ebeveyn görüşmesine iki ebeveynin birlikte katılması, iki farklı bakış açısının da dinlenmesini ve ortak bir yol bulunmasını kolaylaştırır. Ayrı yaşayan ebeveynlerde de mümkünse iki tarafın sürece dahil olması, çocuğun iki evde de benzer bir yaklaşımla karşılaşmasına yardım eder. Bir ebeveynin katılamadığı durumlarda süreç diğer ebeveynle başlatılabilir.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Çocuğunuzdaki değişiklik birkaç haftadır sürüyor, okul, uyku ya da arkadaşlık ilişkilerini etkiliyorsa veya aile olarak çıkış yolu bulmakta zorlanıyorsanız bir çocuk psikoloğuyla görüşmek iyi gelebilir. Çocuğunuzun ya da bir başkasının güvenliği risk altındaysa beklemeden 112'yi arayın. Ücretlerin neye göre değiştiğini <a href="/cayyolu-psikolog-fiyatlari/">psikolog fiyatları</a> sayfamızda anlattık.</p>
+''',
+ 'faqs': [
+  ("Yaşamkent'te mahallede biriyle karşılaşır mıyız?", "Randevular, bekleme alanında ailelerin karşılaşmasını en aza indirecek biçimde planlanır. Görüşmede konuşulanlar etik kurallar çerçevesinde gizli kalır."),
+  ("Çocuğumla görüşmeler online yapılabilir mi?", "Ebeveyn görüşmeleri gerektiğinde online yapılabilir. Çocukla yapılan görüşmeler ise çoğunlukla yüz yüze yürütülür."),
+  ("Çocuğum görüşmede anlattıklarını bize söyler misiniz?", "Çocuğun anlattıkları mahremiyeti gözetilerek ele alınır; ebeveynlerle genel yönlendirmeler paylaşılır. Güvenlik riski olduğunda aile mutlaka bilgilendirilir."),
+  ("Görüşmeler ne sıklıkla yapılır?", "Çocuk görüşmeleri genellikle haftada bir planlanır; ebeveyn görüşmeleri belirli aralıklarla eklenir."),
+  ("Yaşamkent'ten randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ],
+})

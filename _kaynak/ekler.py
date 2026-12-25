@@ -1622,3 +1622,56 @@ EKLER['/cayyolu-cocuk-psikologu/']['sss'] = EKLER['/cayyolu-cocuk-psikologu/'].g
     ["Çocuk psikoloğu kaç yaşından itibaren görüşme yapar?", "Okul öncesi dönemden itibaren görüşme yapılabilir. Üç-altı yaşta çalışma çoğunlukla oyun ve ebeveyn görüşmeleriyle yürür; yaş büyüdükçe çocukla doğrudan yapılan görüşmelerin payı artar."],
     ["Bir sorun olmadan da çocuk psikoloğuna gidilir mi?", "Evet. Çocuğunun gelişimini merak eden ya da ebeveynlik konusunda yol almak isteyen aileler için birkaç ebeveyn görüşmesi yeterli olabilir; destek almak için kriz beklemek gerekmez."]]
 EKLER['/cayyolu-cocuk-psikologu/']['tarih'] = '2026-12-23'
+
+# 25 Ara 2026 (kullanıcı: "semt sayfalarını geliştir") – her semte özgü tek konu + yeni çocuk psikoloğu sayfalarına bağlam bağlantısı
+def _semt(p, html):
+    EKLER.setdefault(p, {'html': '', 'tarih': '2026-12-25'})
+    EKLER[p]['html'] += html
+    EKLER[p]['tarih'] = '2026-12-25'
+
+_semt('/umitkoy-psikolog/', """
+<h2>Ümitköy'de yaşlanan anne babasına bakım verenler</h2>
+<p>Ümitköy'den başvuran yetişkinlerin bir kısmı, kendi işi ve çocuklarıyla birlikte yaşlanan anne babasının bakımını da üstlenmiş kişilerdir. Doktor randevuları, ilaç takibi ve her gün değişen ihtiyaçlar arasında kişi kendine ayıracak zaman bulamaz; suçluluk, öfke ve yorgunluk aynı anda yaşanabilir. Görüşmelerde bakım yükünü kardeşlerle ve aileyle nasıl paylaşabileceğiniz, kendi sınırlarınızı nasıl koruyabileceğiniz ve bu dönemin getirdiği yas duygularıyla nasıl baş edebileceğiniz konuşulur.</p>
+<p>Uzmandan gözlem: Bakım veren yetişkinler çoğu zaman "şikâyet etmeye hakkım yok" diye düşünerek yorgunluklarını kimseyle paylaşmaz. Bu duyguları dile getirebilmek bile çoğu kişi için ilk rahatlamadır.</p>
+<p>Çocuğunuz için destek arıyorsanız <a href="/umitkoy-cocuk-psikologu/">Ümitköy çocuk psikoloğu</a> sayfamıza bakabilirsiniz.</p>
+""")
+_semt('/yasamkent-psikolog/', """
+<h2>Yaşamkent'te ilk kez destek almaya karar veren erkekler</h2>
+<p>Yaşamkent ofisimize başvuranlar arasında, hayatında ilk kez bir psikologla görüşmeye karar veren erkeklerin sayısı az değildir. Çoğu zaman bu karar uzun bir bekleyişin ardından gelir: İş yerindeki gerginlik, evdeki tartışmalar ya da uyku sorunları bir süre "idare edilir", sonra taşınamaz hâle gelir. Pek çok erkek ilk görüşmede ne anlatacağını bilemeyeceğinden, duygularını ifade etmekte zorlanacağından endişe eder. Görüşmeler bu konuda baskı kurmadan, somut sorunlardan başlayarak ilerler.</p>
+<p>Uzmandan gözlem: Erkek danışanların sık kurduğu cümle "Ben aslında eşim istediği için geldim" olur. Birkaç görüşme sonra pek çoğu, kendisi için de konuşmaya değer konular olduğunu fark eder.</p>
+<p>Çocuğunuz için destek arıyorsanız <a href="/yasamkent-cocuk-psikologu/">Yaşamkent çocuk psikoloğu</a> sayfamıza bakabilirsiniz.</p>
+""")
+_semt('/konutkent-psikolog/', """
+<h2>Konutkent'te evden çalışanlar: sınırlar ve yalnızlık</h2>
+<p>Konutkent'ten başvuran yetişkinlerin bir bölümü evden ya da karma düzende çalışıyor. Evden çalışmak yol yorgunluğunu azaltsa da iş ile özel hayat arasındaki sınırı bulanıklaştırabilir: Mesai saatleri uzar, mola verilmez, gün boyunca kimseyle yüz yüze konuşulmaz. Bir süre sonra kişi kendini hem yorgun hem yalnız hissedebilir. Görüşmelerde gün içinde iş ile dinlenme arasında net geçişler kurmak, sosyal temasın azalmasının etkilerini fark etmek ve aileyle aynı evde çalışırken ortaya çıkan gerginlikleri konuşmak üzerinde durulur.</p>
+<p>Uzmandan gözlem: Evden çalışan danışanlar çoğu zaman yalnızlığı en son fark ettikleri sorun olarak anlatır; önce isteksizlik ve dikkat dağınıklığı fark edilir, yalnızlık ancak konuşurken ortaya çıkar.</p>
+""")
+_semt('/incek-psikolog/', """
+<h2>İncek'te kuşaklar bir arada: büyükanne ve büyükbabayla yakın yaşamak</h2>
+<p>İncek'ten gelen ailelerin bir kısmı, çocuk bakımında büyükanne ve büyükbabadan destek alıyor ya da onlarla aynı sitede, hatta aynı evde yaşıyor. Bu yakınlık büyük bir destek olduğu kadar zaman zaman gerginlik kaynağı da olabilir: Çocuk yetiştirmede farklı yaklaşımlar, ebeveynin kararlarının sorgulanması ya da çocuğun iki farklı kural düzeni arasında kalması gibi. Aile görüşmelerinde kuşaklar arasında saygılı bir iş bölümü kurmak ve çocuk için tutarlı bir düzen oluşturmak üzerine çalışılır.</p>
+<p>Uzmandan gözlem: Bu konuda başvuran ebeveynler çoğu zaman "yardımlarına ihtiyacımız var, kırmak istemiyoruz" der. Sınır koymak ilişkiyi bozmak anlamına gelmez; çoğu zaman herkesin rolünü netleştirerek ilişkiyi rahatlatır.</p>
+""")
+_semt('/beysukent-psikolog/', """
+<h2>Beysukent'te birlikte yaşamaya başlayan çiftler</h2>
+<p>Beysukent ve çevresinden başvuran genç yetişkinlerin bir kısmı, partneriyle yeni birlikte yaşamaya başlamış ya da evliliğin ilk yılındaki çiftlerdir. Ayrı evlerde sorunsuz görünen ilişki, aynı çatı altında ev işleri, para, arkadaş ve aile ziyaretleri gibi konularda yeni tartışmalar getirebilir. Bu dönemde yaşanan anlaşmazlıklar çoğu zaman iki kişinin farklı aile alışkanlıklarını tek bir düzende birleştirme çabasıdır. Çift görüşmelerinde beklentileri açıkça konuşmak ve ortak kurallar oluşturmak üzerinde durulur.</p>
+<p>Uzmandan gözlem: Genç çiftler sorunların "küçük" olduğunu düşünerek destek almayı erteler. Oysa ilk yıllarda kazanılan konuşma alışkanlığı, ileride gelecek büyük değişimlerde çiftin en güçlü dayanağı olur.</p>
+""")
+_semt('/bilkent-psikolog/', """
+<h2>Bilkent'te başka şehirden ya da yurt dışından gelen öğrenciler</h2>
+<p>Bilkent ve Beytepe çevresinden başvuran öğrencilerin önemli bir kısmı ailesinden uzakta, ilk kez kendi başına yaşıyor. Ev özlemi, yeni bir şehre ve kampüs hayatına uyum, arkadaş çevresi kurmanın zorluğu ve aileye "her şey yolunda" görüntüsü verme baskısı bu dönemde sık konuşulan konulardır. Uyum zorlukları çoğu zaman ilk dönemin sonunda, sınavlarla birlikte belirginleşir. Görüşmelerde öğrencinin yeni hayatında destek kaynaklarını çoğaltması ve kendi temposunu bulması üzerine çalışılır; görüşmeler ders programına göre yüz yüze ya da online planlanabilir.</p>
+<p>Uzmandan gözlem: Ailesinden uzakta okuyan öğrenciler zorlandıklarını aileye söylemekten çoğu zaman kaçınır; "endişelenmesinler" diye düşünürler. Bu yükü kimseyle paylaşmamak, zorluğu olduğundan daha ağır hissettirebilir.</p>
+""")
+_semt('/alacaatli-psikolog/', """
+<h2>Alacaatlı'da hamilelik ve doğum sonrası dönem</h2>
+<p>Alacaatlı'dan başvuran genç ailelerin bir kısmı, ilk bebeğini bekleyen ya da yeni doğum yapmış ebeveynlerdir. Hamilelikte doğuma ve bebeğin sağlığına dair kaygılar, doğumdan sonra uykusuzluk, yetersizlik hissi ve eşler arasında değişen iş bölümü bu dönemin sık konuşulan konularıdır. Bu duyguların bir kısmı geçicidir; birkaç haftadan uzun süren belirgin çökkünlük, yoğun kaygı ya da bebeğe bağlanmakta zorlanma ise destek gerektirir. Gerektiğinde hekimle birlikte yürütülecek bir süreç önerilir.</p>
+<p>Uzmandan gözlem: Yeni anneler çoğu zaman "mutlu olmam gerekirken neden böyle hissediyorum" diye kendini suçlar. Bu duyguların konuşulabilir olduğunu bilmek, yardım istemenin önündeki en büyük engeli kaldırır. Kendinize ya da bebeğinize zarar verme düşünceleri varsa beklemeden 112'yi arayın.</p>
+""")
+_semt('/eryaman-psikolog/', """
+<h2>Eryaman'da vardiyalı ve düzensiz saatlerde çalışanlar</h2>
+<p>Eryaman ve Etimesgut'tan başvuranlar arasında vardiyalı ya da düzensiz saatlerde çalışan yetişkinler de var. Değişen çalışma saatleri uyku düzenini bozar, aileyle geçirilen zamanı azaltır ve zamanla sinirlilik, yorgunluk ve isteksizlik olarak geri döner. Bu kişilerin en sık sorduğu soru, düzensiz bir programla düzenli görüşme yapılıp yapılamayacağıdır. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabildiği için vardiya değişikliklerine göre gün ve saat esnetilebilir; gerektiğinde online görüşmeyle süreklilik korunur.</p>
+<p>Uzmandan gözlem: Vardiyalı çalışanlar çoğu zaman uyku sorunlarını işin doğal bir parçası olarak kabul eder. Uyku düzeni üzerine yapılan küçük değişiklikler bile ruh hâline beklenenden fazla yansıyabilir.</p>
+""")
+EKLER['/cayyolu-cocuk-psikologu/']['html'] += """
+<p>Ümitköy ve Yaşamkent'ten gelen aileler için ayrıntılar: <a href="/umitkoy-cocuk-psikologu/">Ümitköy çocuk psikoloğu</a> · <a href="/yasamkent-cocuk-psikologu/">Yaşamkent çocuk psikoloğu</a>.</p>
+"""
+EKLER['/cayyolu-cocuk-psikologu/']['tarih'] = '2026-12-25'
