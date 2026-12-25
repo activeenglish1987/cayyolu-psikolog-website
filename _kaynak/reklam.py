@@ -370,11 +370,10 @@ def govde(S, P):
     # Uzun metinler sayfayı yazı yazı yapmasın: kapalı "Daha fazla bilgi" içinde (Google ve merak eden için duruyor)
     icerik = ('<h3>%s</h3>%s' % (esc(P['icerik'][0]), ''.join('<p>%s</p>' % esc(x) for x in P['icerik'][1]))) if P.get('icerik') else ''
     # Puan, kitaplar, ekip ve ofis iki sitede de (Google profili, Çayyolu sitesinin de ofisi olan Konutkent ofisinin profili)
-    puan = '<span>★★★★★</span> <b>5.0</b> Doktorsitesi (169) · <b>4.8</b> Google (120+)'
+    puan = '<span>★★★★★</span> <b>4.8</b> Google (120+ değerlendirme)'
     kitaplar = '<div class="kt">%s</div>' % ''.join(
         '<figure><img src="/assets/lp/kitap-%s.webp" alt="%s – Psikolog Rojin Nazik" width="300" height="300" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>' % (k, esc(a), esc(a)) for k, a in KITAPLAR)
     puan_kart = ('<section class="kart"><h2>Danışanlar ne diyor?</h2><div class="pn">'
-                 '<div><b>5.0</b><span>★★★★★</span>Doktorsitesi<small>169 değerlendirme</small></div>'
                  '<div><b>4.8</b><span>★★★★★</span>Google<small>120\'yi aşkın değerlendirme</small></div></div>'
                  '<a class="gl" href="https://g.page/psikologrojinnazik" target="_blank" rel="noopener">Google değerlendirmelerini okuyun →</a></section>')
     ekip_kart = ('<section class="kart"><h2>Ekibimiz</h2><div class="ek">'
