@@ -1740,3 +1740,32 @@ EKLER['/umitkoy-psikolog/']['sss'] = EKLER['/umitkoy-psikolog/'].get('sss', []) 
     ("Ümitköy'de çocuğum için de randevu alabilir miyim?", "Evet. Çocuk ve ergen görüşmeleri de yapılır; ayrıntılar Ümitköy çocuk psikoloğu sayfamızda. Randevu için 0552 418 79 73'ü arayabilir ya da WhatsApp'tan yazabilirsiniz."),
 ]
 EKLER['/umitkoy-psikolog/']['tarih'] = '2026-12-28'
+
+# 28 Ara: "oyun terapisi ankara" hedef sayfası güçlendirme (GSC 8,0 → 21,6)
+EKLER['/oyun-terapisi-ankara/']['html'] += """
+<h2>Oyun terapisi hangi yaşlarda yapılır?</h2>
+<p>Oyun terapisi en çok 3 ile 12 yaş arasındaki çocuklarla kullanılır. Okul öncesi dönemde çocuk duygularını büyük ölçüde oyun sahneleri, oyuncak figürler ve çizimler üzerinden anlatır; bu yaşta konuşarak yapılan bir görüşme çoğu zaman yetersiz kalır. İlkokul çağında oyuna kurallı oyunlar, hikâye kurma ve duyguları adlandırma çalışmaları eklenir. Ergenliğe yaklaşan çocuklarda ise oyun yerini giderek konuşmaya ve ergenin ilgi alanlarına uygun yöntemlere bırakır; bu yaş grubunda süreç ergen görüşmesi biçiminde planlanır. Hangi yaklaşımın uygun olduğunu ilk görüşmede çocuğun gelişim düzeyine göre birlikte belirleriz.</p>
+<h2>İlk görüşmede ebeveynle neler konuşulur?</h2>
+<p>Oyun terapisi, çocukla değil ebeveynle yapılan bir ilk görüşmeyle başlar. Bu görüşmede çocuğun gelişim öyküsü, sizi kaygılandıran davranışların ne zamandan beri sürdüğü, evde ve okulda neler gözlemlediğiniz, ailede son dönemde yaşanan değişiklikler (taşınma, kardeş doğumu, ayrılık, kayıp gibi) konuşulur. Çocuğun yanında konuşulması uygun olmayan konular bu görüşmede rahatça ele alınabilir. Görüşmenin sonunda süreç için hedefler, görüşme sıklığı ve ebeveynle düzenli değerlendirme görüşmelerinin nasıl yapılacağı netleşir.</p>
+<p>Çocuğunuzu ilk seansa hazırlarken "seni doktora götürüyoruz" yerine "duygular hakkında oyunlar oynayan, çocuklarla konuşan biriyle tanışacağız" gibi basit ve dürüst bir açıklama yeterlidir. Ödül ya da ceza diliyle anlatmamak, çocuğun gelişi bir sorunun cezası gibi algılamasını önler.</p>
+<h2>Yaşamkent ofisinde oyun terapisi</h2>
+<p>Oyun terapisi görüşmelerimiz Yaşamkent ofisimizde, çocuğun yaşına uygun oyun malzemeleriyle yürütülür. Ofis Konutkent'te, Dumlupınar Bulvarı No:399'dadır; binada ücretsiz otopark bulunur, bu da küçük çocukla gelen aileler için ulaşımı kolaylaştırır. Çayyolu, Ümitköy, Yaşamkent, İncek ve Konutkent'ten gelen aileler için randevular pazar dahil her gün 09:00–22:00 arasında, okul saatleri dışına denk gelecek şekilde planlanabilir.</p>
+<p>Oyun terapisinin yüz yüze yapılması önerilir; küçük çocukla online görüşmenin sınırları vardır. Bununla birlikte ebeveyn danışmanlığı görüşmeleri ihtiyaç halinde online da yapılabilir. Süreci nasıl başlatacağınızı öğrenmek için bizi arayabilir ya da WhatsApp'tan yazabilirsiniz; ilk telefon görüşmesinde çocuğunuzun durumunu ayrıntılı anlatmanız gerekmez.</p>
+"""
+EKLER['/oyun-terapisi-ankara/']['sss'] = EKLER['/oyun-terapisi-ankara/'].get('sss', []) + [
+ ("Ankara'da oyun terapisi için nasıl randevu alırım?", "0552 418 79 73'ü arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk adım ebeveynle yapılan bir ön görüşmedir; uygun gün ve saat telefonda birlikte belirlenir."),
+ ("Çocuk psikiyatristi misiniz, ilaç yazıyor musunuz?", "Hayır. Psikolojik danışmanlık ve oyun terapisi hizmeti veriyoruz; psikiyatri hizmeti vermiyoruz. Tıbbi değerlendirme ya da ilaç gerekebileceğini düşündüğümüz durumlarda çocuk ve ergen psikiyatristine yönlendiririz."),
+ ("Oyun terapisi hangi yaştaki çocuklar için uygundur?", "En çok 3–12 yaş arası çocuklarla kullanılır. Daha büyük çocuklarda ve ergenlerde görüşme, yaşa uygun konuşma temelli yöntemlerle planlanır."),
+ ("Oyun terapisi online yapılabilir mi?", "Küçük çocuklarla oyun terapisinin yüz yüze yapılması önerilir. Ebeveyn danışmanlığı görüşmeleri ise gerektiğinde online yapılabilir."),
+]
+EKLER['/oyun-terapisi-ankara/']['tarih'] = '2026-12-28'
+
+# 28 Ara: "çocuk ve ergen danışmanlığı" (GSC 17,7 → 21,9; eski adres 301 ile bu sayfaya geliyor)
+EKLER['/cayyolu-cocuk-psikologu/']['sss'] = EKLER['/cayyolu-cocuk-psikologu/'].get('sss', []) + [
+ ("Çayyolu'nda çocuk ve ergen danışmanlığı nasıl başlar?", "Çocuk ve ergen danışmanlığı, ebeveynle yapılan bir ön görüşmeyle başlar; ardından çocuk ya da ergen kendi alanında görülür. Yaşamkent ofisimizde (Konutkent, ücretsiz otopark) her gün 09:00–22:00 arasında randevu verilir; bilgi için 0552 418 79 73'ü arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+ ("Çocuk ve ergen danışmanlığında ebeveyn de görüşmelere katılır mı?", "Evet, belirli aralıklarla ebeveyn görüşmeleri yapılır. Çocuğun ya da ergenin güvenini korumak için görüşme içeriği ayrıntılı paylaşılmaz; ancak genel gidişat, evde yapılabilecekler ve güvenlikle ilgili konular ebeveynle konuşulur."),
+]
+EKLER['/cayyolu-cocuk-psikologu/']['tarih'] = '2026-12-28'
+EKLER.setdefault('/konutkent-cocuk-psikologu/', {'html': '', 'tarih': '2026-12-28'})
+EKLER['/konutkent-cocuk-psikologu/']['html'] += '\n<p>Küçük yaştaki çocuklarla çalışmada oyunun nasıl kullanıldığını, hangi durumlarda iyi gelebileceğini ve seansların nasıl ilerlediğini <a href="/oyun-terapisi-ankara/">Ankara\'da oyun terapisi</a> rehberimizde ayrıntılı anlattık.</p>\n'
+EKLER['/konutkent-cocuk-psikologu/']['tarih'] = '2026-12-28'
