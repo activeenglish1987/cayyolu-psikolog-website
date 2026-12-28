@@ -1727,3 +1727,9 @@ EKLER['/konutkent-psikolog/']['html'] += """
 for _p, _ad in (('/umitkoy-cocuk-psikologu/', 'Ümitköy'), ('/yasamkent-cocuk-psikologu/', 'Yaşamkent')):
     EKLER.setdefault(_p, {'html': '', 'tarih': '2026-12-28'})
     EKLER[_p]['html'] += '\n<p>Ofisimiz Konutkent\'te olduğu için Konutkent\'ten gelen aileler için ayrı bir sayfa hazırladık: <a href="/konutkent-cocuk-psikologu/">Konutkent çocuk psikoloğu</a>.</p>\n'
+
+# 28 Ara GSC: düşük TO blog açıklamaları
+ACIKLAMA.update({'/cocugum-arkadas-edinemiyor/': 'Çocuğunuz arkadaş edinemiyorsa: utangaçlık mı, destek gerektiren bir durum mu? İşaretler ve evde yapılabilecekler. Çayyolu randevu: 0552 418 79 73', '/cocugum-tirnak-yiyor/': "Tırnak yemenin olası nedenleri, uyarmak yerine işe yarayan yaklaşımlar ve uzmana ne zaman başvurulmalı. Çayyolu'nda randevu: 0552 418 79 73", '/ergen-cocuk-odasindan-cikmiyor/': 'Odasından çıkmayan, konuşmayan ergen: olağan ergenlik ile destek gerektiren içe kapanmayı ayırt eden işaretler. Çayyolu randevu: 0552 418 79 73', '/cocugum-ders-calismak-istemiyor/': 'Çocuğunuz ders çalışmak istemiyorsa: olası nedenler, ödev saatini kavgaya çevirmeden yapılabilecekler ve ne zaman destek almalı. Randevu: 0552 418 79 73', '/cocugum-cok-utangac/': 'Yeni ortamlarda çok çekingen çocuk: utangaçlık ile kaygının farkı, evde yapılabilecekler, ne zaman uzmana gidilir. Çayyolu randevu: 0552 418 79 73'})
+# 28 Ara: dizinde kalan kişilik sayfasına bağlantı (diğer kişilik sayfaları noindex oldu)
+for _k in ('/bireysel-danismanlik/', '/yetiskinler-icin/'):
+    EKLER[_k]['html'] += '\n<p>Kişilik özelliklerinin günlük hayattaki zorluklarla ilişkisini merak ediyorsanız <a href="/kisilik-orgutlenmesi-duzeyi-bozuklugun-siddeti/">kişilik örgütlenmesi ve düzeyleri</a> yazımıza göz atabilirsiniz.</p>'

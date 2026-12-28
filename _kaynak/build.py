@@ -397,7 +397,7 @@ def footer_html():
       <p>Çayyolu, Ümitköy, Konutkent, Yaşamkent ve İncek'e yakın ofisimizde yüz yüze psikolojik danışmanlık.</p>
       <p class="footer-note">RN Psikoloji Çayyolu şubesinde çalışan uzmanlar klinik tanı veya tedavi hizmeti vermez; günlük yaşamda karşılaşılan zorluklar karşısında psikolojik destek ve danışmanlık hizmeti sunar. Tanı gerektiren durumlarda psikiyatriste yönlendirme yapılır.</p>
     </div>
-    <div><h3>Uzmanlarımız</h3><ul>%(exp)s</ul><h3 class="mt">Bölgeler</h3><ul>%(areas)s</ul><h3 class="mt">Kurumsal</h3><ul><li><a href="/hakkimizda/">Hakkımızda</a></li><li><a href="/basinda-biz/">Basında Biz</a></li><li><a href="/kitaplarimiz/">Kitaplarımız</a></li><li><a href="/konferanslar/">Konferanslar</a></li><li><a href="/galeri/">Galeri</a></li><li><a href="/randevu-sik-sorulan-sorular/">Sık sorulan sorular</a></li><li><a href="/danisanlar-icin-el-kitabi/">Danışanlar İçin El Kitabı</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+    <div><h3>Uzmanlarımız</h3><ul>%(exp)s</ul><h3 class="mt">Bölgeler</h3><ul>%(areas)s</ul><h3 class="mt">Kurumsal</h3><ul><li><a href="/hakkimizda/">Hakkımızda</a></li><li><a href="/basinda-biz/">Basında Biz</a></li><li><a href="/kitaplarimiz/">Kitaplarımız</a></li><li><a href="/konferanslar/">Konferanslar</a></li><li><a href="/galeri/">Galeri</a></li><li><a href="/randevu-sik-sorulan-sorular/">Sık sorulan sorular</a></li><li><a href="/blog/">Blog</a></li></ul></div>
     <div><h3>Hizmetler</h3><ul>%(svc)s</ul><h3 class="mt">Çayyolu'nda</h3><ul>%(focus)s</ul><h3 class="mt">Ebeveynler için</h3><ul><li><a href="/cocugum-arkadas-edinemiyor/">Çocuğum arkadaş edinemiyor</a></li><li><a href="/ergen-cocuk-odasindan-cikmiyor/">Ergen odasından çıkmıyor</a></li><li><a href="/ogretmen-psikologa-gotur-dedi/">Öğretmen &quot;psikoloğa götür&quot; dedi</a></li><li><a href="/ortak-yazili-sinav-kaygisi/">Ortak yazılı sınav kaygısı</a></li><li><a href="/ergen-psikologa-gitmek-istemiyor/">Ergen psikoloğa gitmek istemiyor</a></li><li><a href="/cocugum-tirnak-yiyor/">Çocuğum tırnak yiyor</a></li></ul></div>
     <div><h3>İletişim</h3>
       <p class="footer-line">%(pin)s<span>%(addr)s</span></p>
@@ -535,6 +535,8 @@ def merkez_notu_html(path):
             '<p style="margin:10px 0 0;font-size:14px;opacity:.85"><a href="/uzmanlarimiz/">RN Psikoloji Çayyolu uzman ekibi</a> · Yaşamkent ofisi</p></aside>') % (esc(h), esc(t))
 
 def write(path, content):
+    if path in NOINDEX_SAYFA:
+        content = content.replace('content="index, follow, max-image-preview:large"', 'content="noindex, follow"')
     if path in MERKEZ_NOTLARI and 'merkez-notu' not in content:
         a = content.find('<article')
         if a >= 0:
@@ -635,6 +637,7 @@ def fmt_date(d):
 def related_block(title, cards_html):
     return '<section class="section section-alt"><div class="wrap"><div class="section-head"><h2>%s</h2></div>%s</div></section>' % (esc(title), cards_html)
 
+NOINDEX_SAYFA = {'/kisilik-kavrami/', '/kisilik-oruntuleri-ve-dinamik-yaklasim/', '/kaygili-kacingan-ve-fobik-kisilikler/', '/danisanlar-icin-el-kitabi/'}  # 28 Ara GSC: 3 ayda <10 gösterim → noindex,follow + site haritası dışı
 KISILIK = ['/kisilik-kavrami/', '/kisilik-oruntuleri-ve-dinamik-yaklasim/', '/kisilik-orgutlenmesi-duzeyi-bozuklugun-siddeti/', '/kaygili-kacingan-ve-fobik-kisilikler/']
 DURAK = set('ve ile bir bu için da de mi mı mu mü ne nasıl nedir neden ki çok daha en gibi olan olarak veya ya her kadar sonra önce sizin size siz çocuğunuz çocuk çocuğun psikolog destek zaman almalı'.split())
 
@@ -1321,10 +1324,10 @@ def main():
             after = related_block('Diğer yazılar', '<div class="blog-grid">%s</div>' % ''.join(blog_card(x) for x in others))
         else:
             after = related_block('Hizmetlerimiz', service_cards())
-        if p in KISILIK:
+        if p in KISILIK and [q for q in KISILIK if q != p and q not in NOINDEX_SAYFA]:
             # Kişilik sayfaları birbirine bağlanır (önceden hiçbir sayfadan bağlantı almıyorlardı)
             after = related_block('Kişilik üzerine diğer sayfalar', '<ul class="ilgili-liste">%s</ul>' % ''.join(
-                '<li><a href="%s">%s</a></li>' % (q, esc(next(x['title'] for x in recs if x['path'] == q))) for q in KISILIK if q != p)) + after
+                '<li><a href="%s">%s</a></li>' % (q, esc(next(x['title'] for x in recs if x['path'] == q))) for q in KISILIK if q != p and q not in NOINDEX_SAYFA)) + after
         kicker = expert['role'] if expert else ('Blog' if r['type'] == 'post' else '')
         extra_ld = None
         body += sister_html(p)
@@ -1381,6 +1384,7 @@ def main():
     # sitemap + robots
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for p, mod in pages:
+        if p in NOINDEX_SAYFA: continue
         sm.append('<url><loc>%s%s</loc>%s</url>' % (SITE, p, ('<lastmod>%s</lastmod>' % mod) if mod else ''))
     sm.append('</urlset>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(sm))
