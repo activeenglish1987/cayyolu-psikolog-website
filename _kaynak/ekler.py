@@ -1733,3 +1733,10 @@ ACIKLAMA.update({'/cocugum-arkadas-edinemiyor/': 'Çocuğunuz arkadaş edinemiyo
 # 28 Ara: dizinde kalan kişilik sayfasına bağlantı (diğer kişilik sayfaları noindex oldu)
 for _k in ('/bireysel-danismanlik/', '/yetiskinler-icin/'):
     EKLER[_k]['html'] += '\n<p>Kişilik özelliklerinin günlük hayattaki zorluklarla ilişkisini merak ediyorsanız <a href="/kisilik-orgutlenmesi-duzeyi-bozuklugun-siddeti/">kişilik örgütlenmesi ve düzeyleri</a> yazımıza göz atabilirsiniz.</p>'
+
+# 28 Ara GSC paketi: Ümitköy SSS (ümitköy psikolog 8,7→9,6; sayfa 9,7→13,5)
+EKLER['/umitkoy-psikolog/']['sss'] = EKLER['/umitkoy-psikolog/'].get('sss', []) + [
+    ("Ümitköy'den ofisinize gelmek kolay mı?", "Yaşamkent ofisimiz Konutkent, Dumlupınar Bulvarı No:399'dadır; Ümitköy'e kısa bir mesafededir ve binada ücretsiz otopark vardır. Yoğun haftalarda aynı uzmanla online görüşme de yapılabilir."),
+    ("Ümitköy'de çocuğum için de randevu alabilir miyim?", "Evet. Çocuk ve ergen görüşmeleri de yapılır; ayrıntılar Ümitköy çocuk psikoloğu sayfamızda. Randevu için 0552 418 79 73'ü arayabilir ya da WhatsApp'tan yazabilirsiniz."),
+]
+EKLER['/umitkoy-psikolog/']['tarih'] = '2026-12-28'
