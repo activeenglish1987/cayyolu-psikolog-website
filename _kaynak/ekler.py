@@ -1672,7 +1672,7 @@ _semt('/eryaman-psikolog/', """
 <p>Uzmandan gözlem: Vardiyalı çalışanlar çoğu zaman uyku sorunlarını işin doğal bir parçası olarak kabul eder. Uyku düzeni üzerine yapılan küçük değişiklikler bile ruh hâline beklenenden fazla yansıyabilir.</p>
 """)
 EKLER['/cayyolu-cocuk-psikologu/']['html'] += """
-<p>Ümitköy ve Yaşamkent'ten gelen aileler için ayrıntılar: <a href="/umitkoy-cocuk-psikologu/">Ümitköy çocuk psikoloğu</a> · <a href="/yasamkent-cocuk-psikologu/">Yaşamkent çocuk psikoloğu</a>.</p>
+<p>Ümitköy, Yaşamkent ve Konutkent'ten gelen aileler için ayrıntılar: <a href="/umitkoy-cocuk-psikologu/">Ümitköy çocuk psikoloğu</a> · <a href="/yasamkent-cocuk-psikologu/">Yaşamkent çocuk psikoloğu</a> · <a href="/konutkent-cocuk-psikologu/">Konutkent çocuk psikoloğu</a>.</p>
 """
 EKLER['/cayyolu-cocuk-psikologu/']['tarih'] = '2026-12-25'
 EKLER['/eryaman-psikolog/']['tarih'] = '2026-12-26'
@@ -1719,3 +1719,11 @@ for _p in ('/umitkoy-psikolog/', '/yasamkent-psikolog/', '/konutkent-psikolog/',
 
 # 26 Ara: telefon odaklı açıklamalar (sonuçta numarayı görüp doğrudan arama)
 ACIKLAMA.update({'/umitkoy-psikolog/': "Ümitköy'e birkaç dakika mesafede, ücretsiz otoparklı ofiste yetişkin, çift, çocuk ve ergen görüşmeleri; her gün 09–22. Randevu: 0552 418 79 73.", '/yasamkent-psikolog/': "Yaşamkent'te yüz yüze psikolojik danışmanlık: yetişkin, çift, aile, çocuk ve ergen. Ücretsiz otopark, her gün 09–22. Randevu: 0552 418 79 73.", '/konutkent-psikolog/': "Konutkent'te Dumlupınar Bulvarı ofisinde yetişkin, çift, çocuk ve ergen görüşmeleri; ücretsiz otopark, her gün 09–22. Randevu: 0552 418 79 73.", '/incek-psikolog/': "İncek'e yakın ofiste çocuk, ergen, aile, çift ve yetişkin görüşmeleri; ücretsiz otopark, yüz yüze ya da online. Randevu: 0552 418 79 73.", '/beysukent-psikolog/': "Beysukent'e yakın ofiste yetişkin, üniversite öğrencisi, çift ve ergen görüşmeleri; yüz yüze ya da online, her gün 09–22. Randevu: 0552 418 79 73.", '/bilkent-psikolog/': "Bilkent'ten gelenler için Konutkent ofisinde yüz yüze ya da online görüşme; öğrenci, yetişkin ve çift. Her gün 09–22. Randevu: 0552 418 79 73.", '/alacaatli-psikolog/': "Alacaatlı'ya yakın Konutkent ofisinde yetişkin, çift, çocuk ve ergen görüşmeleri; ücretsiz otopark, her gün 09–22. Randevu: 0552 418 79 73.", '/cayyolu-terapist/': "Çayyolu'nda terapist arıyorsanız: yetişkin, çift, çocuk ve aile görüşmeleri, Yaşamkent ofisi, her gün 09–22. Randevu: 0552 418 79 73.", '/koru-psikolog/': "Koru'dan psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online görüşme; ücretsiz otopark, her gün 09–22. Randevu: 0552 418 79 73.", '/mutlukent-psikolog/': "Mutlukent'ten psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online görüşme; ücretsiz otopark, her gün 09–22. Randevu: 0552 418 79 73.", '/dodurga-psikolog/': "Dodurga'dan psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online görüşme; ücretsiz otopark, her gün 09–22. Randevu: 0552 418 79 73.", '/angora-evleri-psikolog/': "Angora Evleri'nden psikolog arayanlar için Konutkent ofisinde yüz yüze ya da online görüşme; her gün 09–22. Randevu: 0552 418 79 73.", '/eryaman-psikolog/': "Eryaman ve Etimesgut'tan online görüşme ya da Yaşamkent ofisinde yüz yüze (araçla ~20–30 dk, ücretsiz otopark). Randevu: 0552 418 79 73."})
+
+# 28 Ara 2026 – Konutkent çocuk sayfasına çift yönlü bağlantılar
+EKLER['/konutkent-psikolog/']['html'] += """
+<p>Çocuğunuz için destek arıyorsanız aynı semtteki ofisimizde yapılan görüşmeleri <a href="/konutkent-cocuk-psikologu/">Konutkent çocuk psikoloğu</a> sayfamızda anlattık.</p>
+"""
+for _p, _ad in (('/umitkoy-cocuk-psikologu/', 'Ümitköy'), ('/yasamkent-cocuk-psikologu/', 'Yaşamkent')):
+    EKLER.setdefault(_p, {'html': '', 'tarih': '2026-12-28'})
+    EKLER[_p]['html'] += '\n<p>Ofisimiz Konutkent\'te olduğu için Konutkent\'ten gelen aileler için ayrı bir sayfa hazırladık: <a href="/konutkent-cocuk-psikologu/">Konutkent çocuk psikoloğu</a>.</p>\n'
