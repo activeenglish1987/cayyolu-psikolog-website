@@ -40,7 +40,7 @@ svg{width:1.15em;height:1.15em;flex:none}
 .btn-line{background:#fff;color:var(--navy);border-color:var(--line)}
 .btn-line:hover{border-color:var(--navy);color:var(--navy)}
 .btn-light{background:#fff;color:var(--navy)}
-.btn-sm{min-height:42px;padding:8px 16px;font-size:14.5px}
+.btn-sm{min-height:44px;padding:8px 16px;font-size:14.5px}
 .btn-sm svg{width:17px;height:17px}
 .btn-row{display:flex;flex-wrap:wrap;gap:10px}
 .btn-col{display:flex;flex-direction:column;gap:10px}

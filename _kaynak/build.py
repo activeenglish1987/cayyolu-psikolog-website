@@ -539,6 +539,23 @@ def merkez_notu_html(path):
             '<blockquote style="margin:0;line-height:1.7;font-style:italic">“%s”</blockquote>'
             '<p style="margin:10px 0 0;font-size:14px;opacity:.85"><a href="/uzmanlarimiz/">RN Psikoloji Çayyolu uzman ekibi</a> · Yaşamkent ofisi</p></aside>') % (esc(h), esc(t))
 
+def wa_konu_mesaji(path):
+    """Sayfa yolundan konu çıkarır; WhatsApp'ta kişi ne için yazdığını yeniden anlatmak zorunda kalmasın."""
+    p = path
+    if 'bosanma' in p: k = "boşanma sonrası danışmanlık için"
+    elif 'evlilik-oncesi' in p: k = "evlilik öncesi danışmanlık için"
+    elif any(x in p for x in ('cift', 'evlilik', 'iliski', 'aldatil', 'kiskanc')): k = "çift terapisi için"
+    elif 'ergen' in p and 'cocuk' not in p: k = "ergen çocuğum için"
+    elif any(x in p for x in ('cocuk', 'oyun-terapisi', 'okul', 'bebek')): k = "çocuğum için"
+    elif 'aile' in p or 'ebeveyn' in p: k = "aile görüşmesi için"
+    elif 'online' in p or 'yurt-disi' in p: k = "online görüşme için"
+    elif any(x in p for x in ('kaygi', 'panik', 'anksiyete', 'fobi')): k = "kaygı konusunda görüşme için"
+    elif 'yetiskin' in p or 'bireysel' in p: k = "bireysel görüşme için"
+    else: return "Merhaba, Çayyolu'ndaki ofisiniz için randevu bilgisi almak istiyorum."
+    if k == "online görüşme için":
+        return "Merhaba, online görüşme için bilgi almak istiyorum."
+    return "Merhaba, Çayyolu'nda %s randevu bilgisi almak istiyorum." % k
+
 def write(path, content):
     if path in NOINDEX_SAYFA:
         content = content.replace('content="index, follow, max-image-preview:large"', 'content="noindex, follow"')
@@ -561,6 +578,17 @@ def write(path, content):
         for anchor in ('<h2>Sık sorulan sorular</h2>', '</article>'):
             if anchor in content:
                 content = content.replace(anchor, gozlem_html(path) + anchor, 1); break
+    # Fiyat sayfası: ilk ekranda ücreti telefona yönlendiren net çağrı (rakam yok) (2026-12-28)
+    if path == '/cayyolu-psikolog-fiyatlari/' and 'class="ucret-tel"' not in content:
+        _i = content.find('<div class="btn-row hero-btns">')
+        if _i >= 0:
+            content = (content[:_i] + '<p class="ucret-tel" style="margin:4px 0 10px;font-size:16px"><strong>Güncel ücreti telefonda öğrenin.</strong> Görüşme türüne göre bilgiyi birkaç dakikada verelim.</p>'
+                       + content[_i:].replace('<span>Hemen Ara · 0552 418 79 73</span>', '<span>Güncel ücreti sorun · 0552 418 79 73</span>', 1))
+    # WhatsApp hazır mesajı sayfa konusuna göre (genel mesaj yerine; numara ve olay aynı) — ana sayfa (kural E) hariç (2026-12-28)
+    if path != '/':
+        _genel = quote('Merhaba, randevu bilgisi almak istiyorum.')
+        if _genel in content:
+            content = content.replace(_genel, quote(wa_konu_mesaji(path)))
     dest = os.path.join(ROOT, path.strip('/'), 'index.html') if path != '/' else os.path.join(ROOT, 'index.html')
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     open(dest, 'w', encoding='utf-8').write(content)
@@ -990,6 +1018,10 @@ for _yol, _bas in {
     '/cayyolu-ve-cevresinde-uzman-terapi-hizmetleri-cocuk-terapisi-cift-terapisi-oyun-terapisi-ve-daha-fazlasi/': {'seo_title': "Çayyolu Uzman Terapi: Çocuk, Çift ve Oyun Terapisi | RN Psikoloji"},
 }.items():
     RETITLE.setdefault(_yol, {}).update({**_bas, 'modified': '2026-10-21'})
+
+# 28 Aralık: 10 eski sayfanın title ve H1'i (HIZLI ZİRVE, Aşama 3)
+for _yol, _bas in {'/cift-iliski-terapisi/': {'seo_title': 'İlişki Terapisi ve Çift Danışmanlığı | RN Psikoloji Çayyolu', 'title': "Çayyolu'nda Çift ve İlişki Terapisi"}, '/bosanma-sonrasi-danismanlik/': {'seo_title': 'Boşanma Sonrası Danışmanlık | RN Psikoloji Çayyolu'}, '/cocuk-ergen-danismanligi/': {'seo_title': 'Çocuk ve Ergen Danışmanlığı | RN Psikoloji Çayyolu'}, '/evlilik-oncesi-danismanlik/': {'seo_title': 'Evlilik Öncesi Danışmanlık | RN Psikoloji Çayyolu'}, '/kaygi-sorunlari/': {'seo_title': 'Kaygı Sorunları ve Kaygı Bozukluğu | RN Psikoloji Çayyolu', 'title': 'Kaygı Sorunları ve Kaygı Bozukluğu'}, '/yetiskinler-icin/': {'seo_title': 'Yetişkin Terapisi | RN Psikoloji Çayyolu', 'title': 'Yetişkinler İçin Bireysel Terapi'}, '/online-terapi/': {'seo_title': 'Online Terapi ve Online Psikolog | RN Psikoloji', 'title': 'Online Terapi ve Online Psikolog'}, '/kisilik-orgutlenmesi-duzeyi-bozuklugun-siddeti/': {'seo_title': 'Kişilik Örgütlenmesi Düzeyi | Bozukluğun Şiddeti'}, '/konferanslar/': {'seo_title': 'Konferanslar ve Seminerler | RN Psikoloji Çayyolu', 'title': 'Konferanslar ve Seminerler'}, '/onerilenler/': {'seo_title': 'Film ve Kitap Önerileri | RN Psikoloji Çayyolu', 'title': 'Film ve Kitap Önerileri'}}.items():
+    RETITLE.setdefault(_yol, {}).update({**_bas, 'modified': '2026-12-28'})
 
 # Ekipte EMDR eğitimi/uygulaması yok: eski WordPress içeriğindeki "EMDR uygulanır/uzmanı" ifadeleri yayından çıkarılır (2026-10-21)
 SEMT_SAYFA = [('Ümitköy', '/umitkoy-psikolog/'), ('Yaşamkent', '/yasamkent-psikolog/'), ('Konutkent', '/konutkent-psikolog/'),
