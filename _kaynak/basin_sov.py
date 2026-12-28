@@ -37,7 +37,7 @@ PT = {
 PT_SEC = {'rojin': ['sessiz', 'pazar', 'ebeveyn', 'sefkat', 'gurbet'], 'cayyolu': ['ebeveyn', 'yalan', 'erteleme', 'bakim', 'sessiz'], 'elif': ['pazar', 'erteleme', 'sefkat', 'sessiz', 'ebeveyn']}
 SOSYAL = [('Instagram', '260 B takipçi', 'https://www.instagram.com/psikologrojinnazik/'),
           ('TikTok', '112 B+ takipçi', 'https://www.tiktok.com/@psikologrojinnazik'),
-          ('YouTube', 'kanal', 'https://www.youtube.com/channel/UCvpDFha6SY2jnBxZ4Ja8FOA'),
+          ('YouTube', 'kanal', 'https://www.youtube.com/@psikologrojinnazik'),
           ('LinkedIn', 'profil', 'https://tr.linkedin.com/in/rojin-nazik-a96137209')]
 SITE = {
  'rojin': dict(baslik='Ulusal basında <em>Psikolog Rojin Nazik</em>', kart=['miras', 'aldatan', 'makyaj', 'uyku', 'travma', 'asiri'], tum='/basinda-biz/',

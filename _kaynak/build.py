@@ -40,7 +40,11 @@ ADDR = 'Konutkent, Dumlupınar Blv. No:399 Kat:28 Daire:121, 06810 Çankaya / An
 ADDR_SHORT = 'Dumlupınar Blv. No:399 Kat:28 D:121, Konutkent – Yaşamkent'
 GEO = (39.8874, 32.6783)
 DIR_URL = 'https://www.google.com/maps/dir/?api=1&destination=%s,%s' % GEO
-MAP_URL = 'https://www.google.com/maps/search/?api=1&query=' + quote('Dumlupınar Bulvarı No:399 Konutkent Çankaya Ankara')
+MAP_URL = 'https://www.google.com/maps?cid=13751506915416171389'  # 28 Ara: Google işletme profili (RN Psikoloji Çayyolu)
+CAY_CID = MAP_URL
+RN_IG = 'https://www.instagram.com/rnpsikoloji/'
+RN_LI = 'https://www.linkedin.com/company/rn-psikoloji'
+ROJIN_SAMEAS = ['https://www.wikidata.org/wiki/Q141626009', 'https://www.psikologrojinnazik.com/rojin-nazik-biyografi/', 'https://www.instagram.com/psikologrojinnazik/', 'https://www.tiktok.com/@psikologrojinnazik', 'https://www.youtube.com/@psikologrojinnazik', 'https://www.facebook.com/psikologrojinnzk', 'https://www.threads.com/@psikologrojinnazik', 'https://tr.linkedin.com/in/rojin-nazik-a96137209', 'https://psychologytimes.com.tr/yazar/rojinazik/', 'https://www.kitapyurdu.com/yazar/rojin-nazik/239101.html', 'https://www.dr.com.tr/yazar/rojin-nazik/s=10109762', 'https://www.bkmkitap.com/rojin-nazik', 'https://1000kitap.com/yazar/rojin-nazik', 'https://www.goodreads.com/author/show/27881064.Rojin_Nazik', 'https://www.doktortakvimi.com/profil/rojin-nazik-2', 'https://www.doktorsitesi.com/psk-rojin-nazik/psikoloji-aile-danismani-psikolog/ankara']
 IG_ROJIN = 'https://www.instagram.com/psikologrojinnazik/'
 IG_ELIF = 'https://www.instagram.com/psikolog_eliferdogan/'
 GTM = 'GTM-KMR7XRJQ'
@@ -403,7 +407,8 @@ def footer_html():
       <p class="footer-line">%(pin)s<span>%(addr)s</span></p>
       <p class="footer-line">%(phone_ic)s<a href="tel:%(raw)s">%(phone)s</a></p>
       <p class="footer-line">%(clock)s<span>Pazartesi – Pazar · 09:00 – 22:00</span></p>
-      <p class="footer-line">%(ig)s<a href="%(igu)s" target="_blank" rel="noopener">@psikologrojinnazik</a></p>
+      <p class="footer-line">%(ig)s<span>Psikolog Rojin Nazik: <a href="https://www.instagram.com/psikologrojinnazik/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@psikologrojinnazik" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@psikologrojinnazik" target="_blank" rel="noopener">TikTok</a></span></p>
+      <p class="footer-line"><a href="https://www.instagram.com/rnpsikoloji/" target="_blank" rel="noopener">RN Psikoloji Instagram</a> · <a href="https://www.linkedin.com/company/rn-psikoloji" target="_blank" rel="noopener">LinkedIn</a></p>
       <p class="footer-line"><a href="mailto:%(email)s">%(email)s</a></p>
       <a class="text-link light" href="%(dir)s" target="_blank" rel="noopener">Yol tarifi al %(arrow)s</a>
     </div>
@@ -487,9 +492,9 @@ def business_ld():
             'geo': {'@type': 'GeoCoordinates', 'latitude': GEO[0], 'longitude': GEO[1]},
             'openingHoursSpecification': [{'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens': '09:00', 'closes': '22:00'}],
             'areaServed': ['Çayyolu', 'Ümitköy', 'Yaşamkent', 'Konutkent', 'İncek', 'Beysukent', 'Alacaatlı', 'Bilkent', 'Eryaman', 'Ankara'],
-            'sameAs': [IG_ROJIN],
+            'sameAs': [CAY_CID, RN_IG, RN_LI, IG_ROJIN], 'hasMap': CAY_CID,
             'founder': {'@type': 'Person', '@id': 'https://www.psikologrojinnazik.com/#rojin-nazik', 'name': 'Rojin Nazik', 'jobTitle': 'Psikolog ve Aile Danışmanı', 'alumniOf': [{'@type': 'CollegeOrUniversity', 'name': 'İstanbul Arel Üniversitesi', 'department': 'Psikoloji'}, {'@type': 'CollegeOrUniversity', 'name': 'İstanbul Üniversitesi'}], 'hasCredential': [{'@type': 'EducationalOccupationalCredential', 'name': 'Psikoloji lisans', 'credentialCategory': 'degree', 'recognizedBy': {'@type': 'CollegeOrUniversity', 'name': 'İstanbul Arel Üniversitesi'}}, {'@type': 'EducationalOccupationalCredential', 'name': 'Aile Danışmanlığı eğitimi', 'credentialCategory': 'certificate', 'recognizedBy': {'@type': 'CollegeOrUniversity', 'name': 'İstanbul Üniversitesi'}}],
-                        'url': SITE + '/psikolog-rojin-nazik/', 'sameAs': ['https://www.wikidata.org/wiki/Q141626009', 'https://www.psikologrojinnazik.com/rojin-nazik-biyografi/', IG_ROJIN, 'https://www.tiktok.com/@psikologrojinnazik', 'https://www.youtube.com/channel/UCvpDFha6SY2jnBxZ4Ja8FOA', 'https://tr.linkedin.com/in/rojin-nazik-a96137209']},
+                        'url': SITE + '/psikolog-rojin-nazik/', 'sameAs': ROJIN_SAMEAS},
             'employee': [{'@type': 'Person', '@id': 'https://psikologeliferdogan.com/#elif-erdogan', 'name': 'Elif Erdoğan', 'jobTitle': 'Psikolog', 'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Başkent Üniversitesi', 'department': 'Psikoloji'}, 'url': SITE + '/psikolog-elif-erdogan/',
                           'sameAs': ['https://psikologeliferdogan.com/', IG_ELIF]}]}
 
@@ -603,7 +608,7 @@ def article_page(rec, body_html, crumbs, kicker='', expert=None, lead='', hero_i
         lds.append({'@type': 'WebPage', '@id': SITE + rec['path'] + '#sayfa', 'url': SITE + rec['path'], 'inLanguage': 'tr-TR',
                     'dateModified': rec.get('modified') or rec['date'],
                     'accountablePerson': {'@type': 'Person', '@id': 'https://www.psikologrojinnazik.com/#rojin-nazik', 'name': 'Rojin Nazik', 'jobTitle': 'Psikolog ve Aile Danışmanı',
-                                          'url': SITE + '/psikolog-rojin-nazik/', 'sameAs': ['https://www.psikologrojinnazik.com/rojin-nazik-biyografi/', 'https://www.wikidata.org/wiki/Q141626009', 'https://www.tiktok.com/@psikologrojinnazik', 'https://www.youtube.com/channel/UCvpDFha6SY2jnBxZ4Ja8FOA', 'https://tr.linkedin.com/in/rojin-nazik-a96137209']}})
+                                          'url': SITE + '/psikolog-rojin-nazik/', 'sameAs': ROJIN_SAMEAS}})
     return head(tt, d, rec['path'], ld(*lds)) + nav_html(rec['path']) + '''
 <section class="page-hero">
   <div class="wrap">
@@ -763,7 +768,7 @@ def home_page(recs, posts):
     press_html = ''.join('<figure class="press-item">%s<figcaption>%s</figcaption></figure>' % (img(opt(p, 560), 'Psikolog Rojin Nazik – ' + n), esc(n)) for p, n in press)
     books = [('wp-content/uploads/2024/05/bir-hayatla-evlenmek.webp', 'Bir Hayatla Evlenmek'), ('wp-content/uploads/2024/05/bir-odanin-otesi-500x500-1.webp', 'Bir Odanın Ötesi'), ('wp-content/uploads/2024/05/dengeyi-yakalamak.webp', 'Dengeyi Yakalamak')]
     books_html = ''.join('<figure class="book">%s<figcaption>%s</figcaption></figure>' % (img(opt(p, 420), n + ' – Rojin Nazik'), esc(n)) for p, n in books)
-    reviews_html = ('<p style="grid-column:1/-1;margin:0">Danışanlarımızın değerlendirmelerini <a href="https://www.google.com/maps/search/?api=1&amp;query=RN+Psikoloji+%C3%87ayyolu+%C5%9Eubesi" target="_blank" rel="noopener">Google profilimizde</a> okuyabilirsiniz.</p>')
+    reviews_html = ('<p style="grid-column:1/-1;margin:0">Danışanlarımızın değerlendirmelerini <a href="https://www.google.com/maps?cid=13751506915416171389" target="_blank" rel="noopener">Google profilimizde</a> okuyabilirsiniz.</p>')
     # Ana sayfada semt bağlantıları açıklamalı kart (28 Ekim): sitenin en güçlü sayfasından semt sayfalarına bağlamlı bağlantı
     areas_html = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;width:100%%;margin-bottom:14px">%s</div>' % ''.join(
         '<a href="%s" style="display:block;padding:14px 16px;border:1px solid #E3E8F0;border-radius:14px;background:#fff;text-decoration:none;color:inherit">'
@@ -787,7 +792,7 @@ def home_page(recs, posts):
       %(open)s
       <ul class="hero-facts">
         <li>Kurucu: <b>Psikolog Rojin Nazik</b> · CNN Türk, Milliyet, Sabah'ta uzman konuk</li>
-        <li><a href="https://instagram.com/psikologrojinnazik?utm_source=cayyolupsikolog&amp;utm_medium=hero" target="_blank" rel="noopener" data-cta-area="instagram_hero" style="color:inherit;font-weight:700">Instagram'da 259 bin kişilik topluluk · @psikologrojinnazik ↗</a></li>
+        <li><a href="https://www.instagram.com/psikologrojinnazik/?utm_source=cayyolupsikolog&amp;utm_medium=hero" target="_blank" rel="noopener" data-cta-area="instagram_hero" style="color:inherit;font-weight:700">Instagram'da 259 bin kişilik topluluk · @psikologrojinnazik ↗</a></li>
         <li>Pazartesi – Pazar · 09:00 – 22:00</li>
         <li>Ücretsiz otopark</li>
       </ul>
@@ -893,7 +898,7 @@ def home_page(recs, posts):
 
 # 13 Ara: Instagram sosyal kanıt bandı (psikologrojinnazik.com ile aynı 6 statik görsel; embed betiği yok, ölçü: utm + data-cta-area)
 _IG_GORSEL = [('ig-duygusal-zeka-kapak', 'Duygusal zekâsı yüksek insanların 7 işareti'), ('ig-duygusal-zeka-1', 'Duygusunu adıyla söyler'), ('ig-duygusal-zeka-4', 'Sınır koyar, duvar örmez'), ('ig-duygusal-zeka-son', 'Etrafınızda böyle biri var mı?'), ('ig-randevu-kapak', 'Randevu nasıl alınır?'), ('ig-randevu-nerede', 'Nerede görüşüyoruz? Kızılay, Yaşamkent, Online')]
-_IG_U = 'https://instagram.com/psikologrojinnazik?utm_source=cayyolupsikolog&amp;utm_medium=bant'
+_IG_U = 'https://www.instagram.com/psikologrojinnazik/?utm_source=cayyolupsikolog&amp;utm_medium=bant'
 IG_BANT = ('<style>.cy-ig{padding:28px 0;background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}'
     '.cy-ig-in{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,2fr);gap:24px;align-items:center}'
     '.cy-ig-k{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amber-ink)}'
@@ -1069,7 +1074,7 @@ def route_btns():
 
 
 # Gerçek Google İşletme Profili puanı (kullanıcı tarayıcı ölçümü, 2 Kasım 2026: 4,9 · 51 yorum). Şema (AggregateRating) EKLENMEZ.
-GOOGLE_YORUM = ('<p class="g-yorum" style="margin:0 0 18px;font-size:15px"><a href="https://www.google.com/maps/search/?api=1&amp;query=RN+Psikoloji+%C3%87ayyolu+Dumlup%C4%B1nar+Bulvar%C4%B1+399" '
+GOOGLE_YORUM = ('<p class="g-yorum" style="margin:0 0 18px;font-size:15px"><a href="https://www.google.com/maps?cid=13751506915416171389" '
                 'target="_blank" rel="noopener" data-cta-area="google_yorum" style="color:inherit;text-decoration:underline;text-underline-offset:3px">'
                 '★ 4,9 · Google&#39;da 50&#39;den fazla danışan yorumu ↗</a></p>')
 
@@ -1124,7 +1129,7 @@ def contact_page(rec):
 <section class="page-hero"><div class="wrap">%(bc)s<p class="eyebrow">İletişim ve randevu</p><h1>Bize ulaşın</h1><p class="page-lead">Randevu ve bilgi için arayın ya da WhatsApp'tan yazın. Telefon ve görüşmeler her gün 09:00 – 22:00 arasında yapılır.</p>
 <div class="btn-row hero-btns">%(call)s%(wa)s</div>%(open)s
 <p class="contact-phone"><a href="tel:%(raw)s">%(phone)s</a> · <a href="mailto:%(email)s">%(email)s</a></p><p class="contact-note" style="margin-top:10px;font-size:14px">Bu telefon hattı danışan randevuları içindir. Basın, TV programı, reklam ve iş birliği teklifleri için lütfen e-posta ile yazın: <a href="mailto:%(email)s">%(email)s</a></p></div></section>
-<section class="section section-tight"><div class="wrap">%(gy)s</div></section>
+<section class="section section-tight"><div class="wrap">%(gy)s<p style="margin:0;font-size:15px"><a href="https://www.google.com/maps?cid=13751506915416171389" target="_blank" rel="noopener">Google profilimiz ve yol tarifi ↗</a> · <a href="https://www.instagram.com/rnpsikoloji/" target="_blank" rel="noopener">RN Psikoloji Instagram ↗</a> · <a href="https://www.linkedin.com/company/rn-psikoloji" target="_blank" rel="noopener">LinkedIn ↗</a></p></div></section>
 <section class="section section-tight"><div class="wrap office-grid">%(office)s<div class="office-photos single">%(o1)s</div></div></section>
 <section class="section section-tight"><div class="wrap">%(galeri)s</div></section>
 <section class="section section-tight"><div class="wrap narrow"><h2>Yaşamkent ofisi haritası</h2><p>RN Psikoloji Çayyolu · Konutkent, Dumlupınar Bulvarı No:399 Kat:28 D:121, 06810 Çankaya / Ankara</p><div style="position:relative;width:100%%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;margin-top:12px"><iframe title="RN Psikoloji Çayyolu ofisi haritası" src="https://www.google.com/maps?q=RN+Psikoloji+%%C3%%87ayyolu,+Dumlup%%C4%%B1nar+Bulvar%%C4%%B1+No:399,+06810+%%C3%%87ankaya%%2FAnkara&amp;output=embed" style="position:absolute;inset:0;width:100%%;height:100%%;border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
