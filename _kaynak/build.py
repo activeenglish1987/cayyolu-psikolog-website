@@ -296,6 +296,34 @@ ROTA = ('<ol class="rota" data-rota aria-label="Aradığınızda ne olur?"><li><
         '<li><b>2</b><span>Konunuzu kısaca dinler</span></li><li><b>3</b><span>Yaşamkent ofisinde gün ve saati birlikte belirleriz</span></li></ol>')
 OPEN_ROTA = OPEN_STATUS + ROTA
 
+# 28 Ara (dönüşüm girişleri): ilk ekranda bölge + pratik bilgi satırı (ana sayfa hariç; tel düğmesinin altında)
+SEMT_SATIR = ('<p class="semt-satir" style="margin:10px 0 0;font-size:13.5px;line-height:1.55;color:#5b6470">'
+              'Çayyolu · Ümitköy · Yaşamkent · Bilkent · Eryaman · İncek<br>Ücretsiz otopark · Her gün 09:00–22:00 · Yüz yüze veya online</p>')
+# Çocuk/ergen sayfalarında yaş seçici: JS kapalıyken üç bilgi satırı görünür; seçim yalnız kullanıcı WhatsApp'a basarsa mesaja eklenir
+SEMT_HARIC = {'/gizlilik/', '/kvkk/', '/galeri/', '/konferanslar/', '/onerilenler/', '/kitaplarimiz/', '/basinda-biz/', '/danisanlar-icin-el-kitabi/',
+              '/kisilik-kavrami/', '/kisilik-oruntuleri-ve-dinamik-yaklasim/', '/kaygili-kacingan-ve-fobik-kisilikler/', '/kisilik-orgutlenmesi-duzeyi-bozuklugun-siddeti/'}
+YAS_SAYFALARI = {'/cayyolu-cocuk-psikologu/', '/cayyolu-ergen-terapisti/', '/oyun-terapisi-ankara/', '/konutkent-cocuk-psikologu/',
+                 '/umitkoy-cocuk-psikologu/', '/yasamkent-cocuk-psikologu/', '/cocuk-ergen-danismanligi/'}
+def yas_secici():
+    m = 'Merhaba, çocuğum için randevu bilgisi almak istiyorum.'
+    sat = [('3–6', '3–6 yaş: Oyun terapisi ve ebeveyn görüşmesiyle başlanır.'),
+           ('7–11', '7–11 yaş: Oyun ve konuşma temelli çocuk görüşmeleri, ebeveyn görüşmeleriyle birlikte.'),
+           ('12–17', '12–17 yaş: Ergen görüşmeleri; ilk adımda kısa bir ebeveyn ön görüşmesi.')]
+    o = ''.join('<label style="display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid #cfd6dd;border-radius:999px;background:#fff;cursor:pointer;font-weight:600"><input type="radio" name="yas" value="%s" style="width:18px;height:18px">%s</label>' % (v, v) for v, _ in sat)
+    b = ''.join('<li data-yas-b="%s" style="margin:4px 0">%s</li>' % (v, t) for v, t in sat)
+    return ('<div class="yas-secici" data-yas style="margin:14px 0 0;padding:14px 16px;border:1px solid #e3e7eb;border-radius:14px;background:#f7f9fa">'
+            '<p style="margin:0 0 8px;font-weight:700">Çocuğunuz kaç yaşında?</p>'
+            '<div role="radiogroup" aria-label="Çocuğunuzun yaşı" style="display:flex;flex-wrap:wrap;gap:8px">%s</div>'
+            '<ul style="margin:10px 0 8px;padding-left:18px;font-size:14.5px;color:#34404a">%s</ul>'
+            '<a class="btn btn-wa" data-yas-wa href="%s" target="_blank" rel="noopener">%s<span>WhatsApp’tan bilgi alın</span></a>'
+            '<script>(function(){var r=document.currentScript.parentNode,a=r.querySelector("[data-yas-wa]"),B="%s",L=r.querySelectorAll("[data-yas-b]");'
+            'r.addEventListener("change",function(e){if(!e.target||e.target.name!=="yas")return;var v=e.target.value;'
+            'for(var i=0;i<L.length;i++)L[i].style.display=L[i].getAttribute("data-yas-b")===v?"":"none";'
+            'a.href="https://wa.me/%s?text="+encodeURIComponent(B+" Çocuğum "+v+" yaşında.");});})();</script></div>') % (o, b, wa(m), ICON['wa'], m, WA_NUM)
+SON_CTA = {'/cayyolu-psikolog-fiyatlari/': ('Güncel ücreti telefonda öğrenin', 'Merhaba, görüşme ücretleri hakkında bilgi almak istiyorum.'),
+           '/cayyolu-cift-terapisi/': ('Eşiniz gelmek istemese de tek başınıza başlayabilirsiniz', 'Merhaba, çift terapisi hakkında bilgi almak istiyorum.'),
+           '/cayyolu-aile-terapisi/': ('Aile içi iletişim için ilk adımı birlikte atalım', 'Merhaba, aile terapisi hakkında bilgi almak istiyorum.')}
+
 def inline_cta(msg='Merhaba, randevu bilgisi almak istiyorum.', title='Randevu için hemen ulaşın'):
     return '<aside class="inline-cta"><p><strong>%s</strong>Telefon her gün 09:00–22:00 · Yaşamkent ofisi · Ücretsiz otopark</p><div class="btn-row">%s%s</div></aside>' % (
         esc(title), btn_call(), btn_wa(msg))
@@ -663,7 +691,7 @@ def article_page(rec, body_html, crumbs, kicker='', expert=None, lead='', hero_i
 ''' % {'bc': bc_html, 'kicker': ('<p class="eyebrow">%s</p>' % esc(kicker)) if kicker else '', 'title': esc(title),
        'lead': ('<p class="page-lead">%s</p>' % lead) if lead else '', 'meta': meta, 'call': btn_call(),
        'wa': btn_wa(('Merhaba, %s ile görüşme için randevu bilgisi almak istiyorum.' % expert['name']) if expert else 'Merhaba, randevu bilgisi almak istiyorum.'),
-       'open': OPEN_ROTA, 'fig': hero_fig, 'body': body_html, 'side': side_card(expert), 'after': extra_after} + footer_html()
+       'open': OPEN_ROTA + ('' if rec.get('type') == 'post' or rec.get('path') in SEMT_HARIC else SEMT_SATIR) + (yas_secici() if rec.get('path') in YAS_SAYFALARI else ''), 'fig': hero_fig, 'body': body_html + (inline_cta(SON_CTA[rec['path']][1], SON_CTA[rec['path']][0]) if rec.get('path') in SON_CTA else ''), 'side': side_card(expert), 'after': extra_after} + footer_html()
 
 TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 def fmt_date(d):
@@ -1257,8 +1285,8 @@ def blog_index(posts, path, title='Blog'):
     bc, bld = breadcrumb([('Ana Sayfa', '/'), (title, None)])
     cards = ''.join(blog_card(p) for p in posts)
     return head('%s | %s' % (title, BRAND), 'RN Psikoloji Çayyolu blog: Çayyolu ve Ankara\'da psikolojik destek, terapi yöntemleri, ilişkiler ve çocuk gelişimi üzerine yazılar.', path, ld(business_ld(), bld)) + nav_html('/blog/') + '''
-<section class="page-hero"><div class="wrap">%s<h1>%s</h1><p class="page-lead">Psikolojik destek, terapi yöntemleri, ilişkiler ve çocuk gelişimi üzerine yazılar.</p></div></section>
-<section class="section section-tight"><div class="wrap"><div class="blog-grid">%s</div></div></section>''' % (bc, esc(title), cards) + footer_html()
+<section class="page-hero"><div class="wrap">%s<h1>%s</h1><p class="page-lead">Psikolojik destek, terapi yöntemleri, ilişkiler ve çocuk gelişimi üzerine yazılar.</p><div class="btn-row hero-btns">%s</div></div></section>
+<section class="section section-tight"><div class="wrap"><div class="blog-grid">%s</div></div></section>''' % (bc, esc(title), btn_call() + btn_wa('Merhaba, randevu bilgisi almak istiyorum.'), cards) + footer_html()
 
 # ---------------------------------------------------------------- ana akış
 def main():
