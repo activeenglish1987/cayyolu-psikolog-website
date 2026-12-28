@@ -896,3 +896,208 @@ LANDINGS.append({
 
 # 28 Ara 2026 – semt + çocuk psikoloğu (Konutkent)
 LANDINGS.append({'mod': '2026-12-28', 'path': '/konutkent-cocuk-psikologu/', 'kw': 'Konutkent çocuk psikoloğu', 'h1': 'Konutkent Çocuk Psikoloğu: Aynı Semtte Çocuk ve Ebeveyn Desteği', 'title': 'Konutkent Çocuk Psikoloğu | Oyun Terapisi ve Ebeveyn Görüşmesi', 'desc': "Konutkent'te çocuk psikoloğu: okul uyumu, kaygı, öfke ve ebeveyn görüşmeleri; aynı semtte ofis, ücretsiz otopark, her gün 09–22. Randevu: 0552 418 79 73.", 'lead': "Konutkent'teki aileler için çocuk görüşmeleri aynı semtteki ofisimizde yapılıyor. Bu sayfada sürecin nasıl başladığını, neler beklemeniz gerektiğini ve ilk adımı anlattık.", 'body': '<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC"><p style="margin:0 0 6px;font-weight:700">Kısa cevap: Konutkent\'te çocuğum için psikolog görüşmesi nasıl başlar?</p><ul style="margin:0;padding-left:20px;line-height:1.7"><li>Ofisimiz Konutkent\'in içinde, Dumlupınar Bulvarı No:399\'dadır; Konutkent\'ten gelen aileler için yol en kısa olanıdır ve binada ücretsiz otopark bulunur.</li><li>İlk görüşme çocuk olmadan, yalnızca ebeveynlerle yapılır; çocuğunuzu ne zaman ve nasıl getireceğinizi birlikte planlarız.</li><li>Randevular pazar dahil her gün 09:00–22:00 arasında, okul çıkışı ve hafta sonu saatlerinde de planlanabilir.</li></ul><p style="margin:10px 0 8px">İlk adım kısa bir telefon görüşmesi; aramanız sizi randevuya bağlamaz, uygun günü birlikte belirleyelim.</p><div class="btn-row" data-cta-area="semt_kutu_konutkent_cocuk"><a class="btn btn-call" href="tel:+905524187973">📞 Hemen arayın · 0552 418 79 73</a><a class="btn btn-wa" href="https://wa.me/905524187973?text=Merhaba%%2C%%20Konutkent%%27ten%%20yaz%%C4%%B1yorum%%2C%%20%%C3%%A7ocu%%C4%%9Fum%%20i%%C3%%A7in%%20randevu%%20bilgisi%%20almak%%20istiyorum." target="_blank" rel="noopener">WhatsApp\'tan yazın</a></div></div>\n<h2>Konutkent\'teki aileler çocukları için neden başvuruyor?</h2>\n<p>Konutkent\'te büyüyen çocukların günü çoğu zaman site, okul servisi ve kurs arasında geçer. Bu düzen çocuğa güvenli bir alan sağlar; ama bazen küçük işaretler de bu yoğun akışın içinde gözden kaçar. Ebeveynler genellikle şöyle cümlelerle arar: "Eskiden severek gittiği okula artık ağlayarak gidiyor", "Kardeşi doğduğundan beri bambaşka bir çocuk oldu", "Ödev saati her akşam kavgaya dönüşüyor".</p>\n<p>Bu cümlelerin ortak noktası, çocuğun bir şeyi kelimelerle değil davranışla anlatmasıdır. Çocuk psikoloğuyla çalışmanın amacı, bu davranışın arkasındaki ihtiyacı birlikte görmek ve evde uygulanabilir küçük adımlar bulmaktır.</p>\n<ul class="topic-grid">\n<li><b>Okula uyum:</b> okula başlama, yeni okul, sabah gerginliği</li>\n<li><b>Kardeş ve aile:</b> yeni kardeş, kıskançlık, ebeveyn ayrılığı</li>\n<li><b>Duygular:</b> korkular, kaygı, ani öfke patlamaları</li>\n<li><b>Ders ve dikkat:</b> ödev çatışmaları, odaklanma güçlüğü</li>\n<li><b>Sosyal ilişkiler:</b> site içinde ya da okulda arkadaş edinememe</li>\n<li><b>Gece düzeni:</b> yalnız uyuyamama, kâbuslar, gece uyanmaları</li>\n</ul>\n<h2>Aynı semtte olmanın avantajı: düzenli görüşme</h2>\n<p>Çocuklarla yapılan çalışmalarda en belirleyici şeylerden biri sürekliliktir. Haftalık görüşmeler uzun bir trafik yolculuğuna dönüştüğünde aileler zamanla randevuları seyreltmek zorunda kalabiliyor. Konutkent\'ten gelen ailelerin büyük kısmı için ofise geliş kısa sürüyor; bu da görüşmelerin okul çıkışına sıkıştırılabilmesini ve çocuğun yorgun düşmeden gelmesini kolaylaştırıyor.</p>\n<p>Okul servisinden indikten sonra kısa bir mola verip görüşmeye gelmek, akşam yemeği ve uyku düzenini bozmadan sürecin devam etmesini sağlar. Binadaki ücretsiz otopark, küçük kardeşle birlikte gelen ebeveynler için de işi kolaylaştırır.</p>\n%(cta)s\n<h2>Süreç nasıl ilerler?</h2>\n<p><b>1. Ebeveyn görüşmesi:</b> Çocuğunuzun gelişim öyküsü, sizi kaygılandıran durumun ne zaman başladığı, evde ve okulda neler gözlemlediğiniz konuşulur. Bu görüşmede çocuğunuz yanınızda olmaz; böylece her şeyi rahatça anlatabilirsiniz.</p>\n<p><b>2. Çocukla tanışma:</b> Çocuğunuzla yaşına uygun bir biçimde tanışılır. Küçük çocuklarda bu tanışma çoğunlukla oyun ve resim üzerinden olur; okul çağındaki çocuklarla sohbet ve oyun birlikte kullanılır.</p>\n<p><b>3. Birlikte plan:</b> Gözlemler size aktarılır ve görüşmelerin sıklığı, hedefleri ve evde neler yapılabileceği birlikte belirlenir. Gerekirse ailenin onayıyla okuldan da bilgi alınır.</p>\n<p><b>4. Düzenli değerlendirme:</b> Belirli aralıklarla ebeveyn görüşmesi yapılır; neler değişti, neler zorlamaya devam ediyor birlikte bakılır.</p>\n<h2>Uzmandan gözlem: "Bir şey yok ama bir şey var"</h2>\n<p>Ailelerin sık anlattığı bir durum, çocuğun sorulduğunda "bir şeyim yok" demesi ama davranışlarının farklı bir şey söylemesidir. Okul öncesi ve ilkokul çağındaki çocuklar hissettiklerini çoğu zaman adlandıramaz; karın ağrısı, uykuya geçememe ya da evde küçük şeylere verilen büyük tepkiler bu yüzden önemli ipuçlarıdır. Bu dönemde çocuğu "anlatması" için zorlamak yerine, oyun içinde ifade etmesine alan açmak çoğu zaman daha çok şey gösterir. Ebeveynin de bu sürecin içinde olması, değişikliğin evde kalıcı hâle gelmesini sağlar.</p>\n<h2>Ebeveynler için küçük bir hazırlık listesi</h2>\n<ul>\n<li>Durumun ne zaman başladığını ve o dönemde ailede neler değiştiğini not edin.</li>\n<li>Zorluğun hangi saatlerde ve hangi ortamlarda arttığına bakın.</li>\n<li>Öğretmenin gözlemlerini, sizin için uygunsa, kısaca yazıya geçirin.</li>\n<li>Çocuğunuza görüşmeyi "sorunlu olduğun için" değil, "duygularla ilgili konuşmayı ve oynamayı bilen biriyle tanışacağız" diye anlatın.</li>\n</ul>\n<p>Daha geniş bilgi için <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk ve ergen psikoloğu</a> sayfamıza; Konutkent\'te yetişkin ve çift görüşmeleri için <a href="/konutkent-psikolog/">Konutkent psikolog</a> sayfamıza bakabilirsiniz. Komşu semtlerden gelen aileler için <a href="/umitkoy-cocuk-psikologu/">Ümitköy çocuk psikoloğu</a> ve <a href="/yasamkent-cocuk-psikologu/">Yaşamkent çocuk psikoloğu</a> sayfalarımız da var.</p>\n<h2>Online görüşme çocuklar için uygun mu?</h2>\n<p>Küçük çocuklarla yapılan çalışmada yüz yüze görüşme genellikle daha verimlidir; oyun malzemeleri ve odanın kendisi sürecin bir parçasıdır. Bununla birlikte ebeveyn görüşmeleri, yoğun haftalarda ya da şehir dışındayken online da yapılabilir. Ergenlik çağındaki gençlerle ise bazı görüşmelerin online yürütülmesi mümkündür. Hangi düzenin çocuğunuz için uygun olduğuna ilk ebeveyn görüşmesinde birlikte karar veriyoruz.</p>\n<h2>Ne zaman destek almalı?</h2>\n<p>Zorluk birkaç haftadır sürüyorsa, okul, uyku ya da arkadaşlık ilişkilerini belirgin biçimde etkiliyorsa veya siz ebeveyn olarak tükenmiş hissediyorsanız destek almak için uygun bir zamandır. Çocuğunuzun kendine ya da başkasına zarar verme riski olduğunu düşündüğünüz acil bir durumda beklemeden 112\'yi arayın.</p>\n', 'faqs': [("Konutkent'te çocuk görüşmeleri nerede yapılıyor?", "Görüşmeler Konutkent'teki ofisimizde, Dumlupınar Bulvarı No:399 Kat:28'de yapılır; binada ücretsiz otopark vardır."), ('İlk görüşmeye çocuğumu getirmeli miyim?', 'Hayır. İlk görüşme yalnızca ebeveynlerle yapılır; çocukla tanışma görüşmesi bu görüşmeden sonra birlikte planlanır.'), ('Hangi yaştaki çocuklarla çalışıyorsunuz?', 'Okul öncesi dönemden itibaren çocuklarla çalışılır; küçük yaşlarda görüşmeler oyun ve ebeveyn görüşmeleri ağırlıklı yürür. Ergenlik dönemindeki gençlerle de görüşme yapılır.'), ('Görüşmeler okul saatleriyle çakışır mı?', 'Randevular pazar dahil her gün 09:00–22:00 arasında planlanabildiği için okul çıkışı ve hafta sonu saatleri tercih edilebilir.'), ("Konutkent'ten randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz. Kısa bir telefon görüşmesiyle uygun günü birlikte belirleriz; aramanız sizi randevuya bağlamaz.")]})
+
+# ---------------------------------------------------------------- 28 Ara 2026 (akşam): son girişler — ergen, pedagog (bilgilendirme), Bağlıca
+def _wa_link(msg):
+    from urllib.parse import quote
+    return 'https://wa.me/905524187973?text=' + quote(msg, safe='')
+
+def _kutu(soru, maddeler, alan, wa_msg):
+    lis = ''.join('<li>%s</li>' % m for m in maddeler)
+    return ('<div class="rn-answer" style="margin:6px 0 22px;padding:16px 18px;border-radius:14px;background:#F2F7F4;border:1px solid #D6E6DC">'
+            '<p style="margin:0 0 6px;font-weight:700">Kısa cevap: %s</p><ul style="margin:0;padding-left:20px;line-height:1.7">%s</ul>'
+            '<p style="margin:10px 0 8px">İlk adım kısa bir telefon görüşmesi; aramanız sizi randevuya bağlamaz, uygun günü birlikte belirleyelim.</p>'
+            '<div class="btn-row" data-cta-area="%s"><a class="btn btn-call" href="tel:+905524187973">📞 Hemen arayın · 0552 418 79 73</a>'
+            '<a class="btn btn-wa" href="%s" target="_blank" rel="noopener">WhatsApp\'tan yazın</a></div></div>\n') % (soru, lis, alan, _wa_link(wa_msg))
+
+def _sayfa(path, kw, h1, title, desc, lead, kutu, govde, faqs):
+    body = (kutu + govde).replace('%', '%%').replace('%%(cta)s', '%(cta)s')
+    LANDINGS.append({'mod': '2026-12-28', 'path': path, 'kw': kw, 'h1': h1, 'title': title, 'desc': desc, 'lead': lead, 'body': body, 'faqs': faqs})
+
+# ---- Çayyolu ergen terapisti
+_sayfa('/cayyolu-ergen-terapisti/', 'Çayyolu ergen terapisti', 'Çayyolu Ergen Terapisti',
+       'Çayyolu Ergen Terapisti | Ergen Danışmanlığı – RN Psikoloji',
+       "Çayyolu'nda ergen terapisti: okul isteksizliği, sınav kaygısı, ekran, arkadaşlık ve aile çatışması; mahremiyete saygılı görüşme. Randevu: 0552 418 79 73",
+       "Ergenlik, gencin ve ailenin yeniden tanıştığı bir dönem. Yaşamkent ofisimizde ergen görüşmelerinin nasıl başladığını ve mahremiyetin nasıl korunduğunu anlattık.",
+       _kutu('Çayyolu\'nda ergen çocuğum için terapi nasıl başlar?',
+             ['Önce ebeveynlerle kısa bir ön görüşme yapılır; gencin ne kadar istekli olduğu, okul ve ev düzeni konuşulur.',
+              'Ardından gençle kendi görüşmesi planlanır; konuşulanların gizliliği ve hangi durumlarda aileyle paylaşım yapılacağı en başta açıkça anlatılır.',
+              'Görüşmeler Yaşamkent ofisimizde (Konutkent, Dumlupınar Blv. No:399) pazar dahil her gün 09:00–22:00 arasında; binada ücretsiz otopark var.'],
+             'semt_kutu_cayyolu_ergen', 'Merhaba, Çayyolu\'nda ergen çocuğum için görüşme hakkında bilgi almak istiyorum.'),
+       """<h2>Ergenlik döneminde aileler en çok neyle başvuruyor?</h2>
+<p>Çayyolu, Ümitköy ve Yaşamkent'ten gelen ailelerin anlattıkları birbirine benziyor: "Odasından çıkmıyor", "Sorduğumuz her soruya tek kelimeyle cevap veriyor", "Ders çalışmıyor ama telefonu elinden düşmüyor", "Sınav yaklaştıkça uyuyamıyor". Bu cümlelerin bir kısmı ergenliğin olağan parçasıdır; bir kısmı ise gencin tek başına taşıyamadığı bir yükün işaretidir. Aradaki farkı görmek her zaman kolay değildir; ebeveynin kaygısı da bu belirsizlikten beslenir.</p>
+<ul class="topic-grid">
+<li><b>Okul isteksizliği:</b> sabah kalkamama, devamsızlık, okul değişikliği sonrası uyum</li>
+<li><b>Sınav kaygısı:</b> LGS ve YKS dönemi baskısı, deneme sonuçlarına aşırı tepki</li>
+<li><b>Arkadaşlık:</b> dışlanma, akran zorbalığı, yakın arkadaş kaybı</li>
+<li><b>Ekran ve internet:</b> oyun ve sosyal medya süresi, uyku düzeninin bozulması</li>
+<li><b>Aile çatışması:</b> sınırlar, harçlık, dışarı çıkma saatleri, kardeş gerilimi</li>
+<li><b>Duygular:</b> içe kapanma, öfke patlamaları, kendini değersiz hissetme</li>
+</ul>
+<h2>Ergenle terapi, çocukla terapiden nasıl ayrılır?</h2>
+<p>Küçük çocuklarla yapılan çalışmada oyun ön plandadır ve ebeveyn sürecin merkezindedir. Ergenlik çağında ise gencin kendi sesi öne çıkar. On üç yaşından sonra pek çok genç, görüşme odasında konuşulanların anne babasına aktarılıp aktarılmayacağını ilk seansta sorar; bu soru çok yerindedir. Bu nedenle ergen görüşmelerinde ilk iş, gizlilik çerçevesini gençle ve aileyle birlikte netleştirmektir: Gencin anlattıkları kendisinde kalır; yalnızca gencin ya da bir başkasının güvenliğini tehdit eden bir durum olduğunda aile bilgilendirilir ve bu da gençle konuşularak yapılır.</p>
+<p>Çocuklar için hazırladığımız <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> sayfası okul öncesi ve ilkokul çağına odaklanır; bu sayfa ise 12–18 yaş arasındaki gençler ve aileleri içindir.</p>
+%(cta)s
+<h2>Ebeveyn ön görüşmesi neden önemli?</h2>
+<p>Ergen terapisi çoğu zaman bir ebeveyn telefonuyla başlar ve ilk görüşme de genellikle gençsiz yapılır. Bu görüşmede durumun ne zamandır sürdüğü, okulun ve evin nasıl etkilendiği, gencin terapiye bakışı ve ailenin beklentisi konuşulur. Ebeveynin kendi kaygısını rahatça anlatabileceği bir alan olması, sonraki süreçte gence daha sakin yaklaşabilmesini sağlar.</p>
+<p>Genç görüşmeye gelmek istemiyorsa bu da konuşulabilir bir konudur. Zorla getirilen bir gençle güven kurmak zordur; bu nedenle önce gencin itirazlarını ciddiye alan bir dil bulmaya çalışırız. Bu konuda <a href="/ergen-psikologa-gitmek-istemiyor/">ergen psikoloğa gitmek istemiyorsa</a> yazımızda ailelere yönelik öneriler var.</p>
+<h2>Görüşmeleri kim yürütüyor?</h2>
+<p>Yaşamkent ofisimizde ergenlerle görüşmeleri uzmanlarımızdan <a href="/psikolog-elif-erdogan/">Psikolog Elif Erdoğan</a> yürütür; çalışma alanları arasında ergenlerde okul, sınav kaygısı, özgüven ve aile içi iletişim yer alır. Ailenin birlikte çalışması gerektiğinde aile görüşmeleri de planlanır; bu konuda <a href="/cayyolu-aile-terapisi/">Çayyolu aile terapisi</a> sayfamıza bakabilirsiniz. Hangi uzmanla ve hangi düzende başlamanın uygun olacağını ilk telefon görüşmesinde birlikte değerlendiririz.</p>
+<h2>Süreç nasıl ilerler?</h2>
+<p><b>1. Telefon ve ön görüşme:</b> Selda Hanım konuyu kısaca dinler, uygun bir gün ve saat önerir. İlk görüşme ebeveynlerle yapılır.</p>
+<p><b>2. Gençle tanışma:</b> Genç kendi görüşmesine gelir. Bu görüşmede sorun anlatmak zorunlu değildir; tanışmak, odayı ve uzmanı görmek de bir başlangıçtır.</p>
+<p><b>3. Ortak hedefler:</b> Gencin kendi istediği değişiklikler ile ailenin beklentileri yan yana konur. Hedefler gerçekçi ve küçük tutulur: "her şey düzelsin" yerine "sabahları kavga etmeden evden çıkabilelim" gibi.</p>
+<p><b>4. Düzenli ebeveyn bilgilendirmesi:</b> Gencin mahremiyeti korunarak belirli aralıklarla ebeveyn görüşmesi yapılır; evde neyin değiştiğine birlikte bakılır.</p>
+<h2>Uzmandan gözlem: "Telefon" çoğu zaman asıl konu değildir</h2>
+<p>Ergenlerle çalışırken sık karşılaşılan bir durum, ailenin şikâyetinin ekran süresi olması ama görüşmelerde başka bir şeyin ortaya çıkmasıdır: arkadaş grubunda yaşanan bir kırgınlık, okulda konuşulamayan bir utanç ya da sınav sonuçlarıyla gelen değersizlik hissi. Telefon bazen bu duygulardan kaçmanın en kolay yoludur. Ekran kurallarını konuşmak elbette önemlidir; ama yalnızca kural koymak, altta yatan duygu fark edilmediğinde çoğu zaman yeni bir çatışmaya dönüşür. Genç anlaşıldığını hissettiğinde sınırları kabul etmesi de kolaylaşır.</p>
+<h2>Ebeveynler için kısa notlar</h2>
+<ul>
+<li>Görüşmeyi bir ceza ya da "sorunlu olduğun için" yapılan bir şey gibi sunmayın; "seni zorlayan şeyleri ailen dışında biriyle konuşabileceğin bir yer" gibi anlatın.</li>
+<li>Gençten görüşme sonrası ne konuşulduğunu anlatmasını beklemeyin; anlatmak isterse dinleyin.</li>
+<li>Okuldaki değişiklikleri (not düşüşü, devamsızlık, öğretmen geri bildirimi) kısaca not alın; ön görüşmede işe yarar.</li>
+<li>Kendinizi tükenmiş hissediyorsanız bunu da söyleyin; ebeveynin desteklenmesi sürecin parçasıdır.</li>
+</ul>
+<h2>Online görüşme ergenler için uygun mu?</h2>
+<p>Ergenlik çağındaki gençlerle bazı görüşmeler online yürütülebilir; özellikle sınav dönemlerinde ya da yoğun haftalarda bu esneklik işe yarar. Bununla birlikte ilk görüşmelerin yüz yüze yapılması güven ilişkisinin kurulmasını kolaylaştırır. Ayrıntılar için <a href="/online-terapi/">online terapi</a> sayfamıza bakabilirsiniz.</p>
+<h2>Ne zaman beklememeli?</h2>
+<p>Genç kendine zarar verdiğinden, intiharla ilgili konuştuğundan ya da yazdığından endişe ediyorsanız bunu ertelemeyin; acil bir durumda hemen 112'yi arayın. Uyku ve yemek düzeninin haftalardır belirgin biçimde bozulması, okula tamamen gidememe ya da arkadaşlardan bütünüyle çekilme de bir uzmanla konuşmak için yeterli nedenlerdir.</p>
+<p>Ücretleri belirleyen etkenler için <a href="/cayyolu-psikolog-fiyatlari/">Çayyolu psikolog fiyatları</a> sayfamıza, randevu için <a href="/iletisim/">iletişim</a> sayfamıza bakabilirsiniz.</p>
+<h2>Okul ve dershane temposunda görüşme planı</h2>
+<p>Lise ve ortaokul öğrencilerinin haftası çoğu zaman okul, kurs, ödev ve deneme sınavları arasında sıkışır. Bu yoğunlukta haftalık bir görüşme "bir yük daha" gibi algılanabilir. Bu nedenle görüşme saatini gencin kendisiyle birlikte belirlemeye özen gösteriyoruz: okul çıkışı, hafta sonu sabahı ya da sınav haftalarında online bir görüşme gibi. Genç, saatin kendisine sorulduğunu gördüğünde sürece katılımı da artar. Sınav dönemlerinde görüşmeler kısa aralarla sürdürülebilir; amaç gencin ritmini bozmak değil, o ritmi taşıyabilmesine yardım etmektir.</p>
+<h2>Evde işe yarayan küçük adımlar</h2>
+<ul>
+<li>Konuşmak için doğru anı kollayın: arabada, yemek hazırlarken ya da yürürken yapılan sohbetler, karşılıklı oturup "konuşalım" demekten çoğu zaman daha kolay açılır.</li>
+<li>Çözüm önermeden önce dinleyin: "Bunu yaşamak zor olmalı" gibi bir cümle, öğütten daha çok kapı açar.</li>
+<li>Ekran kurallarını birlikte belirleyin ve sizin için de geçerli olsun; tek taraflı yasaklar çoğu zaman gizlemeye yol açar.</li>
+<li>Gencin iyi giden yanlarını da konuşun; her sohbet bir sorun üzerine kurulduğunda genç konuşmaktan kaçınmaya başlar.</li>
+</ul>
+<h2>Kaynaklar</h2>
+<ul>
+<li><a href="https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health" target="_blank" rel="noopener">Dünya Sağlık Örgütü (WHO). Adolescent mental health — bilgi notu</a></li>
+<li><a href="https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/Layout/FFF_Guide-01.aspx" target="_blank" rel="noopener">American Academy of Child and Adolescent Psychiatry (AACAP). Facts for Families</a></li>
+</ul>
+""",
+       [('Ergen çocuğum terapiye gelmek istemiyor, ne yapmalıyım?', 'İlk görüşmeyi gençsiz, ebeveynlerle yapabiliriz. Bu görüşmede gencin itirazlarını nasıl konuşabileceğinizi birlikte planlarız; gencin kendi görüşmesi, hazır olduğunda başlar.'),
+        ('Görüşmede konuşulanlar bize anlatılır mı?', 'Gencin anlattıkları kendisinde kalır. Yalnızca gencin ya da bir başkasının güvenliğini tehdit eden bir durum olduğunda aile bilgilendirilir; bu da gençle konuşularak yapılır. Ebeveynlerle düzenli bilgilendirme görüşmeleri ayrıca planlanır.'),
+        ('Ergen görüşmelerini kim yürütüyor?', 'Yaşamkent ofisimizde ergen görüşmelerini Psikolog Elif Erdoğan yürütür. Aile görüşmesi gerektiğinde bu da ayrıca planlanır.'),
+        ('Sınav döneminde görüşmeler zaman kaybı olmaz mı?', 'Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabildiği için okul ve dershane saatleriyle çakışmadan ayarlanabilir. Sınav kaygısıyla çalışmak çoğu zaman çalışma verimini de olumlu etkiler.'),
+        ('Hangi yaş aralığıyla çalışıyorsunuz?', 'Bu sayfa 12–18 yaş arasındaki gençler içindir. Daha küçük çocuklar için Çayyolu çocuk psikoloğu sayfamıza bakabilirsiniz.'),
+        ('Randevu almak için ne yapmalıyım?', "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz. Kısa bir telefon görüşmesiyle uygun günü birlikte belirleriz; aramanız sizi randevuya bağlamaz.")])
+
+# ---- Çayyolu pedagog mu çocuk psikoloğu mu (bilgilendirme)
+_sayfa('/cayyolu-pedagog/', 'Çayyolu pedagog', "Çayyolu'nda Pedagog mu, Çocuk Psikoloğu mu?",
+       'Çayyolu Pedagog mu Çocuk Psikoloğu mu? | RN Psikoloji',
+       "Çayyolu'nda pedagog mu çocuk psikoloğu mu arıyorsunuz? Farkları, hangi durumda kime başvurulur ve RN Psikoloji'de kim görüşür. Randevu: 0552 418 79 73",
+       "Pedagog ile çocuk psikoloğu arasındaki farkı ve hangi durumda kime başvurulacağını Çayyolu'ndaki aileler için kısaca anlattık.",
+       _kutu('Çayyolu\'nda pedagog mu, çocuk psikoloğu mu aramalıyım?',
+             ['RN Psikoloji\'de pedagog unvanıyla hizmet vermiyoruz; çocuk ve ergen görüşmelerini psikologlarımız yürütür.',
+              'Çocuğunuzun duyguları, davranışları, korkuları, öfkesi ya da uyum sorunları için başvurulacak uzman çocuk ve ergenlerle çalışan bir psikologdur.',
+              'Ders çalışma yöntemi, okul seçimi ya da öğrenme planı gibi eğitim odaklı konularda öğretmen, okul rehber öğretmeni veya eğitim uzmanları da yol gösterebilir.'],
+             'semt_kutu_cayyolu_pedagog', 'Merhaba, Çayyolu\'nda çocuğum için psikolog görüşmesi hakkında bilgi almak istiyorum.'),
+       """<p>Açıkça belirtelim: <b>RN Psikoloji'de pedagog unvanıyla hizmet vermiyoruz; çocuk ve ergen görüşmelerini psikologlarımız yürütür.</b> Bu sayfayı, aynı soruyu bize telefonda sıkça soran ailelere net bir cevap vermek için hazırladık.</p>
+<h2>"Pedagog" kelimesi neyi anlatıyor?</h2>
+<p>Pedagoji, çocukların nasıl öğrendiğini ve eğitimin nasıl planlanacağını inceleyen bir alandır. Günlük dilde "pedagog" kelimesi çoğu zaman çocuklarla ilgilenen her uzman için kullanılıyor; oysa kelimenin kökü eğitim ve öğretimle ilgilidir. Türkiye'de "pedagog" adıyla tanımlanmış yaygın bir lisans programı ya da tek bir meslek unvanı bulunmadığı için bu kelimeyi kullanan kişilerin eğitim geçmişi birbirinden çok farklı olabilir. Bu yüzden bir uzmana başvurmadan önce hangi bölümden mezun olduğunu ve çocuklarla hangi alanda çalıştığını sormak en sağlıklı yoldur.</p>
+<h2>Çocuk psikoloğu ne yapar?</h2>
+<p>Çocuklarla çalışan bir psikolog; duygular, davranışlar, ilişkiler ve gelişim üzerine çalışır. Korkular, kaygı, öfke patlamaları, uyku düzeni, kardeş kıskançlığı, okula uyum, ayrılık kaygısı ve aile içindeki değişikliklerin çocuğa etkisi bu çalışmanın tipik konularıdır. Küçük yaşlarda görüşmelerde oyun önemli bir araçtır; ebeveyn görüşmeleri de sürecin ayrılmaz bir parçasıdır. Tanı ve ilaç gerektirebilecek durumlarda çocuk ve ergen psikiyatristine yönlendirme yapılır.</p>
+<h2>Kısaca fark: hangi konuda kime?</h2>
+<ul class="topic-grid">
+<li><b>Duygu ve davranış:</b> korku, kaygı, öfke, içe kapanma → çocuk ve ergenlerle çalışan psikolog</li>
+<li><b>Aile içi değişiklikler:</b> yeni kardeş, taşınma, ayrılık → psikolog ve ebeveyn görüşmeleri</li>
+<li><b>Okula uyum ve okul isteksizliği:</b> önce psikolog; gerekirse okulla iş birliği</li>
+<li><b>Ders çalışma alışkanlığı ve öğrenme planı:</b> öğretmen ve okul rehberlik servisi; duygusal bir zorlanma eşlik ediyorsa psikolog</li>
+<li><b>Tanı ve ilaç değerlendirmesi:</b> çocuk ve ergen psikiyatristi</li>
+</ul>
+%(cta)s
+<h2>RN Psikoloji Çayyolu'nda çocuk ve ergen görüşmeleri</h2>
+<p>Yaşamkent ofisimizde çocuk ve ergenlerle görüşmeleri psikologlarımız yürütür. <a href="/psikolog-elif-erdogan/">Psikolog Elif Erdoğan</a> ergenlerle görüşmeler yapar ve çocuklarla oyun terapisi yaklaşımıyla çalışır; kurucumuz <a href="/psikolog-rojin-nazik/">Psikolog ve Aile Danışmanı Rojin Nazik</a> yetişkin, çift ve aile görüşmeleri yürütür. Ekibimizin tamamını <a href="/uzmanlarimiz/">uzmanlarımız</a> sayfasında görebilirsiniz.</p>
+<p>Çocukla çalışma çoğunlukla ebeveyn görüşmesiyle başlar: çocuğunuzun gelişim öyküsü, sizi kaygılandıran durumun ne zaman başladığı ve evde neler gözlemlediğiniz konuşulur. Ardından çocuğunuzla yaşına uygun bir biçimde tanışılır. Ayrıntılı bilgi için <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> sayfamıza, küçük çocuklarda oyunun nasıl kullanıldığı için <a href="/oyun-terapisi-ankara/">oyun terapisi</a> sayfamıza bakabilirsiniz.</p>
+<h2>Uzmandan gözlem: Asıl soru unvan değil, ihtiyaç</h2>
+<p>Telefonda "pedagog arıyorum" diyen ailelerle konuştuğumuzda çoğu zaman ihtiyacın bir unvandan çok bir dertle ilgili olduğunu görüyoruz: çocuk okula gitmek istemiyor, geceleri ağlayarak uyanıyor ya da kardeşi doğduktan sonra öfkesi artmış. Bu noktada en işe yarayan şey, durumu birkaç cümleyle anlatmak ve bunun hangi uzmanın alanına girdiğini birlikte netleştirmek. Bazen kısa bir ebeveyn görüşmesi bile, ailenin nereden başlayacağını görmesi için yeterli oluyor.</p>
+<h2>Başvurmadan önce sorabileceğiniz sorular</h2>
+<ul>
+<li>Uzman hangi bölümden mezun, çocuklarla hangi alanda çalışıyor?</li>
+<li>İlk görüşme çocukla mı, yalnızca ebeveynlerle mi yapılıyor?</li>
+<li>Ebeveynler sürece nasıl dahil ediliyor, ne sıklıkla bilgilendirme yapılıyor?</li>
+<li>Gerektiğinde psikiyatriste ya da okula yönlendirme nasıl yapılıyor?</li>
+</ul>
+<p>Bu soruları bize de sorabilirsiniz; telefonda kısa bir görüşmeyle durumunuza hangi uzmanın uygun olduğunu birlikte değerlendiririz. Ücretleri belirleyen etkenler için <a href="/cayyolu-psikolog-fiyatlari/">Çayyolu psikolog fiyatları</a> sayfamıza bakabilirsiniz.</p>
+<h2>Okul rehberlik servisi ile psikolog arasındaki fark</h2>
+<p>Okullardaki rehberlik servisi, öğrencilerin okul içindeki uyumunu, ders ve meslek yönelimlerini ve okul ortamındaki sorunları takip eder; pek çok aile için ilk ve çok değerli bir başvuru noktasıdır. Rehber öğretmen sınıf içindeki gözlemleri, arkadaş ilişkilerini ve okul düzenini yakından bilen kişidir. Okul dışında çocukla ve aileyle düzenli, uzun soluklu bir çalışma gerektiğinde ise çocuk ve ergenlerle çalışan bir psikologla görüşmek gündeme gelir. İkisi birbirinin alternatifi değil, tamamlayıcısıdır: Ailenin onayıyla psikolog ile okul arasında bilgi alışverişi yapılması, çocuğun hem evde hem okulda desteklenmesini kolaylaştırır.</p>
+<h2>Çocuğunuza görüşmeyi nasıl anlatabilirsiniz?</h2>
+<p>Çocuklar psikologla görüşmeyi çoğu zaman merakla karşılar; kaygıyı daha çok yetişkinlerin tonundan alırlar. Görüşmeyi bir ceza ya da "sorunlu olduğu için" gidilen bir yer gibi değil, "duygular hakkında konuşmayı ve oynamayı bilen biriyle tanışacağız" diye anlatmak yeterlidir. Okul çağındaki çocuklara görüşmenin ne kadar süreceğini ve sizin de yakında olacağınızı söylemek güven verir. İlk görüşmeyi ebeveynlerle yaptığımız için, çocuğunuzu nasıl hazırlayacağınızı o görüşmede birlikte de konuşabiliriz.</p>
+<p>Son olarak: Hangi unvanla arama yaptığınız değil, çocuğunuzun neye ihtiyaç duyduğu önemlidir. Durumu kısaca anlattığınızda, size doğru kişiye ulaşmanız için yol göstermeye çalışırız; bu uzman bizim ekibimizde değilse bunu da açıkça söyleriz.</p>
+<h2>Kaynaklar</h2>
+<ul>
+<li><a href="https://www.apa.org/topics/children" target="_blank" rel="noopener">American Psychological Association (APA). Children, youth and families — psikologların çocuklarla çalışması</a></li>
+<li><a href="https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/Layout/FFF_Guide-01.aspx" target="_blank" rel="noopener">American Academy of Child and Adolescent Psychiatry (AACAP). Facts for Families</a></li>
+</ul>
+""",
+       [('RN Psikoloji\'de pedagog var mı?', 'Hayır. RN Psikoloji\'de pedagog unvanıyla hizmet vermiyoruz; çocuk ve ergen görüşmelerini psikologlarımız yürütür.'),
+        ('Çocuğum için pedagoga mı, psikoloğa mı gitmeliyim?', 'Duygu, davranış, korku, öfke ya da uyum sorunlarında çocuk ve ergenlerle çalışan bir psikolog uygun başlangıçtır. Ders çalışma yöntemi gibi eğitim odaklı konularda öğretmen ve okul rehberlik servisi de yol gösterebilir.'),
+        ('Çocuk görüşmelerinde ilk görüşme nasıl olur?', 'İlk görüşme genellikle yalnızca ebeveynlerle yapılır. Çocuğunuzla tanışma bu görüşmeden sonra yaşına uygun biçimde planlanır.'),
+        ('Psikolog tanı koyar mı, ilaç yazar mı?', 'Hayır. Tanı ve ilaç değerlendirmesi gerektiren durumlarda çocuk ve ergen psikiyatristine yönlendirme yapılır.'),
+        ('Randevu almak için ne yapmalıyım?', "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz. Kısa bir telefon görüşmesiyle uygun günü birlikte belirleriz; aramanız sizi randevuya bağlamaz.")])
+
+# ---- Bağlıca psikolog
+_sayfa('/baglica-psikolog/', 'Bağlıca psikolog', 'Bağlıca Psikolog',
+       "Bağlıca Psikolog | Yaşamkent'teki Ofisimiz – RN Psikoloji",
+       "Bağlıca'dan gelen yetişkin, çift, çocuk ve ergenler için Yaşamkent ofisimizde yüz yüze ya da online görüşme; ücretsiz otopark. Randevu: 0552 418 79 73",
+       "Bağlıca'da yaşayan aileler, yetişkinler ve gençler için görüşmelerimizi Yaşamkent'teki ofisimizde ve online olarak yürütüyoruz. Bu sayfada nasıl başlayabileceğinizi ve hangi seçeneklerin size uygun olabileceğini anlattık.",
+       _kutu('Bağlıca\'dan psikolog görüşmesi nasıl başlar?',
+             ['Bağlıca\'ya en yakın ofisimiz Yaşamkent\'tedir: Konutkent, Dumlupınar Bulvarı No:399 Kat:28; binada ücretsiz otopark vardır.',
+              'Gelmenin zor olduğu haftalarda görüşmeler online da yapılabilir; yetişkin ve çift görüşmelerinin bir kısmı tamamen online yürütülebilir.',
+              'Randevular pazar dahil her gün 09:00–22:00 arasında, iş çıkışı ve hafta sonu saatlerinde de planlanabilir.'],
+             'semt_kutu_baglica', "Merhaba, Bağlıca'dan yazıyorum, randevu bilgisi almak istiyorum."),
+       """<h2>Bağlıca'dan kimler başvuruyor?</h2>
+<p>Bağlıca, Etimesgut'a bağlı, son yıllarda yeni sitelerle hızla büyüyen bir semt. Danışanlarımızın anlattıkları da bu büyümeyle ilişkili: yeni bir eve ve çevreye uyum, şehrin öbür ucundaki işe gidip gelmenin yorgunluğu, küçük çocuklu ailelerde ebeveynlerin kendine zaman ayıramaması ve okul değişikliğiyle zorlanan çocuklar. Bağlıca'dan gelen danışanlarımızın başvurdukları konular kabaca şöyle:</p>
+<ul class="topic-grid">
+<li><b>Yetişkinler:</b> kaygı, stres, tükenmişlik, uyku sorunları, özgüven</li>
+<li><b>Çiftler:</b> iletişim sorunları, tekrarlayan tartışmalar, ebeveynlik sonrası ilişki</li>
+<li><b>Çocuklar:</b> okula uyum, korkular, öfke, kardeş kıskançlığı</li>
+<li><b>Ergenler:</b> sınav kaygısı, ekran süresi, arkadaşlık ve aile çatışması</li>
+<li><b>Aileler:</b> taşınma ve yeni düzene uyum, ebeveynler arası farklı yaklaşımlar</li>
+</ul>
+<h2>Yaşamkent ofisimize ulaşım</h2>
+<div class="route-box"><ul>
+<li>Adres: Konutkent, Dumlupınar Bulvarı No:399 Kat:28 D:121, 06810 Çankaya/Ankara.</li>
+<li>Binada ücretsiz otopark bulunur; araçla gelen danışanlarımız park yeri aramak zorunda kalmaz.</li>
+<li>Toplu taşıma ve araçla en güncel yol için aşağıdaki Google Haritalar yol tarifini kullanabilirsiniz; süre trafik saatine göre değişir.</li>
+</ul></div>
+<p>Bağlıca'dan ofise geliş süresi saatine ve trafiğe göre değiştiği için burada dakika vermiyoruz. Haftalık görüşmeleri sürdürmek zor geldiğinde online görüşme iyi bir tamamlayıcıdır; ilk görüşmeyi yüz yüze yapıp sonrakileri dönüşümlü ya da online sürdüren danışanlarımız var.</p>
+%(cta)s
+<h2>Online seçenek: Bağlıca'dan evden görüşme</h2>
+<p>Yetişkin bireysel görüşmeleri ve çift görüşmelerinin önemli bir kısmı online olarak da yürütülebilir. Görüntülü görüşme için sessiz ve kimsenin sizi duymayacağı bir oda, iyi bir internet bağlantısı ve kulaklık yeterlidir. Küçük çocuklarla yapılan çalışmalarda ise oyun malzemeleri sürecin parçası olduğu için yüz yüze görüşme genellikle daha verimlidir; ebeveyn görüşmeleri online yapılabilir. Ayrıntılar için <a href="/online-terapi/">online terapi</a> sayfamıza bakabilirsiniz.</p>
+<h2>Hangi hizmet size uygun?</h2>
+<ul>
+<li>Çocuğunuz için: <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> ve küçük yaşlar için <a href="/oyun-terapisi-ankara/">oyun terapisi</a></li>
+<li>Ergen için: <a href="/cayyolu-ergen-terapisti/">Çayyolu ergen terapisti</a></li>
+<li>Eşinizle birlikte: <a href="/cayyolu-cift-terapisi/">Çayyolu çift terapisi</a></li>
+<li>Aile olarak: <a href="/cayyolu-aile-terapisi/">Çayyolu aile terapisi</a></li>
+</ul>
+<p>Batı yakasında Bağlıca'ya komşu semtlerden gelen danışanlar için <a href="/eryaman-psikolog/">Eryaman ve Etimesgut psikolog</a> ile <a href="/yasamkent-psikolog/">Yaşamkent psikolog</a> sayfalarımız da var.</p>
+<h2>Süreç nasıl başlar?</h2>
+<p><b>1. Telefon:</b> 0552 418 79 73'ü aradığınızda telefonu Selda Hanım açar; konunuzu kısaca dinler, uygun uzmanı ve saati birlikte belirlersiniz.</p>
+<p><b>2. İlk görüşme:</b> Başvuru nedeniniz, beklentileriniz ve görüşmelerin nasıl ilerleyeceği konuşulur. Çocuklar için ilk görüşme ebeveynlerle yapılır.</p>
+<p><b>3. Plan:</b> Görüşme sıklığı ve biçimi (yüz yüze, online ya da dönüşümlü) birlikte kararlaştırılır.</p>
+<h2>Uzmandan gözlem: Uzak görünen yol, düzenli görüşmeyle kısalır</h2>
+<p>Yeni gelişen semtlerde yaşayan danışanların sık söylediği bir şey var: "Destek almayı çok düşündüm ama gelip gitmek gözümde büyüdü." Bu kaygı çok anlaşılır; özellikle küçük çocuklu ailelerde haftada bir saat bile zor bulunur. Deneyimimiz, görüşme saatini gün içinde zaten yapılan bir rutine (iş çıkışı, okul servisi sonrası) bağlamanın ve gerektiğinde online görüşmeyle esneklik sağlamanın, sürecin yarıda kalmasını belirgin biçimde azalttığı yönünde. Önemli olan mükemmel düzen değil, sürdürülebilir bir düzen.</p>
+<h2>Ne zaman destek almalı?</h2>
+<p>Zorlandığınız durum birkaç haftadır sürüyorsa, işinizi, uykunuzu, ilişkilerinizi ya da çocuğunuzun okulunu etkiliyorsa bir uzmanla konuşmak için uygun bir zamandır. Kendinize ya da bir başkasına zarar verme düşüncesi gibi acil bir durumda beklemeden 112'yi arayın.</p>
+<p>Ücretleri belirleyen etkenler için <a href="/cayyolu-psikolog-fiyatlari/">Çayyolu psikolog fiyatları</a> sayfamıza, randevu için <a href="/iletisim/">iletişim</a> sayfamıza bakabilirsiniz.</p>
+<h2>Yeni taşınan aileler: uyum dönemi</h2>
+<p>Bağlıca'ya son yıllarda taşınan pek çok aile için yeni ev, yeni okul ve yeni bir çevre aynı anda gelir. Yetişkinler işe gidip gelme düzenine alışmaya çalışırken çocuklar eski arkadaşlarını özleyebilir, okul değişikliği sonrası içe kapanabilir ya da öfkeyle tepki verebilir. Bu dönemde ailenin her bireyinin farklı hızda uyum sağlaması çok doğaldır. Görüşmelerde değişimin her bir aile üyesini nasıl etkilediğine bakar, evde uyumu kolaylaştıracak küçük düzenlemeler üzerinde birlikte çalışırız.</p>
+<h2>Çalışan yetişkinler için akşam ve hafta sonu saatleri</h2>
+<p>Bağlıca'dan şehrin farklı noktalarına işe gidenler için gün içinde görüşmeye zaman ayırmak zor olabilir. Randevular pazar dahil her gün 09:00–22:00 arasında planlandığı için iş çıkışı akşam saatleri ve hafta sonları sık tercih ediliyor. Yorucu bir iş gününün ardından yola çıkmak istemediğiniz haftalarda görüşmeyi online yapabilirsiniz. Düzenli bir saat belirlemek, görüşmelerin gündelik hayatın bir parçası hâline gelmesini kolaylaştırır.</p>
+<h2>Çiftler için: ebeveynlikle değişen ilişki</h2>
+<p>Bağlıca'dan gelen çiftlerin önemli bir kısmı küçük çocuklu aileler. Çocuk doğduktan sonra eşler çoğu zaman birbirini yalnızca "işleri bölüşen iki kişi" olarak görmeye başlar; konuşmalar okul servisi, alışveriş ve faturalar etrafında döner, ikisinin de ihtiyaç duyduğu yakınlık geri plana düşer. Bu durum bir başarısızlık değil, yoğun bir dönemin doğal sonucudur. Çift görüşmelerinde tartışmaların altındaki ihtiyaçları görmeye, birbirinize yeniden zaman ayırmanın yollarını bulmaya ve ebeveynlik kararlarında ortak bir dil kurmaya çalışırız. Ayrıntılar için <a href="/cayyolu-cift-terapisi/">Çayyolu çift terapisi</a> sayfamıza bakabilirsiniz.</p>
+<h2>Kaynaklar</h2>
+<ul>
+<li><a href="https://www.apa.org/topics/psychotherapy/understanding" target="_blank" rel="noopener">American Psychological Association (APA). Understanding psychotherapy and how it works</a></li>
+<li><a href="https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank" rel="noopener">Dünya Sağlık Örgütü (WHO). Mental health: strengthening our response — bilgi notu</a></li>
+</ul>
+""",
+       [("Bağlıca'ya en yakın ofisiniz hangisi?", "Bağlıca'ya en yakın ofisimiz Yaşamkent'tedir: Konutkent, Dumlupınar Bulvarı No:399 Kat:28. Binada ücretsiz otopark vardır."),
+        ("Bağlıca'dan online görüşme yapabilir miyim?", 'Evet. Yetişkin bireysel ve çift görüşmelerinin önemli bir kısmı online yapılabilir. Küçük çocuklarla çalışmada yüz yüze görüşme genellikle daha verimlidir; ebeveyn görüşmeleri online olabilir.'),
+        ('Çocuğum ve kendim için ayrı ayrı görüşme alabilir miyim?', 'Evet. Çocuk, ergen, yetişkin ve çift görüşmeleri ayrı ayrı planlanabilir; hangi uzmanla başlamanın uygun olduğunu ilk telefon görüşmesinde birlikte değerlendiririz.'),
+        ('Hafta sonu randevu var mı?', 'Evet. Görüşmeler pazar dahil her gün 09:00–22:00 arasında planlanabilir.'),
+        ("Bağlıca'dan randevu almak için ne yapmalıyım?", "0552 418 79 73 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz. Kısa bir telefon görüşmesiyle uygun günü birlikte belirleriz; aramanız sizi randevuya bağlamaz.")])

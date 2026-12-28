@@ -1782,3 +1782,45 @@ for _y, _h in {'/cift-iliski-terapisi/': '<p>Yaşamkent ofisimizde çift görü�
     EKLER.setdefault(_y, {"html": "", "tarih": "2026-12-28"})
     EKLER[_y]["html"] += "\n" + _h
     EKLER[_y]["tarih"] = "2026-12-28"
+
+# ---- 28 Ara 2026 (akşam): son girişler — mevcut sayfalara bölümler ve yeni sayfalara iç bağlantılar
+def _ek(yol, html, sss=None):
+    EKLER.setdefault(yol, {'html': '', 'tarih': '2026-12-28'})
+    EKLER[yol]['html'] += '\n' + html
+    if sss: EKLER[yol]['sss'] = EKLER[yol].get('sss', []) + sss
+    EKLER[yol]['tarih'] = '2026-12-28'
+
+_ek('/oyun-terapisi-ankara/', """<h2>Çayyolu'nda oyun terapisi: Çayyolu, Ümitköy ve Yaşamkent'teki aileler için</h2>
+<p>Çayyolu ve çevresindeki ailelerin büyük kısmı oyun terapisine bir öğretmen geri bildirimi ya da evde uzun süredir çözülemeyen bir zorlanma sonrası başvuruyor: okula giderken her sabah yaşanan ayrılık gözyaşları, yeni kardeşle birlikte artan öfke, taşınma sonrası içe kapanma ya da geceleri yalnız uyuyamama. Yaşamkent'teki ofisimiz Çayyolu, Ümitköy, Konutkent ve İncek'ten gelen aileler için okul çıkışına sığdırılabilecek bir mesafede; bu da haftalık görüşmelerin sürekliliğini kolaylaştırıyor. Binada ücretsiz otopark bulunuyor ve randevular pazar dahil her gün 09:00–22:00 arasında planlanabiliyor.</p>
+<p>Ofisimizde çocuklarla oyun terapisi yaklaşımıyla <a href="/psikolog-elif-erdogan/">Psikolog Elif Erdoğan</a> çalışır. Süreç her zaman bir ebeveyn görüşmesiyle başlar: çocuğunuzun gelişim öyküsü, zorlanmanın ne zaman başladığı, evde ve okulda neler gözlemlendiği konuşulur. Ardından çocukla oyun odasında tanışılır; ilk seanslarda amaç bir sorunu "çözmek" değil, çocuğun kendini güvende hissettiği bir ilişki kurmaktır. Belirli aralıklarla yapılan ebeveyn görüşmeleri, oyun odasında fark edilenlerin evde nasıl desteklenebileceğini konuşmak için ayrılır.</p>
+<p>Aileler bize sık sık "pedagog mu, çocuk psikoloğu mu?" diye soruyor. RN Psikoloji'de pedagog unvanıyla hizmet vermiyoruz; çocuk ve ergen görüşmelerini psikologlarımız yürütür. Farkı <a href="/cayyolu-pedagog/">Çayyolu'nda pedagog mu, çocuk psikoloğu mu?</a> sayfamızda açıkça anlattık. Oyun terapisi genellikle okul öncesi ve ilkokul çağındaki çocuklar içindir; 12 yaşından büyük gençler için görüşmelerin nasıl yürüdüğünü <a href="/cayyolu-ergen-terapisti/">Çayyolu ergen terapisti</a> sayfamızda bulabilirsiniz. Çocuklarla ilgili tüm hizmetlerimiz için <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> sayfamıza bakabilirsiniz.</p>
+<p>Ücretin görüşme türüne ve süresine göre nasıl belirlendiğini <a href="/cayyolu-psikolog-fiyatlari/">Çayyolu psikolog fiyatları</a> sayfamızda anlattık; güncel bilgi ve uygun gün için 0552 418 79 73'ü arayabilir ya da WhatsApp'tan yazabilirsiniz.</p>""",
+    [("Çayyolu'nda oyun terapisini kim yürütüyor?", 'Yaşamkent ofisimizde çocuklarla oyun terapisi yaklaşımıyla Psikolog Elif Erdoğan çalışır. Süreç ebeveyn görüşmesiyle başlar.'),
+     ('Oyun terapisi için pedagoga mı gitmeliyim?', "RN Psikoloji'de pedagog unvanıyla hizmet vermiyoruz; çocuk ve ergen görüşmelerini psikologlarımız yürütür. Duygu ve davranışla ilgili zorlanmalarda çocuklarla çalışan bir psikolog uygun başlangıçtır.")])
+
+_ek('/cayyolu-cocuk-psikologu/', """<h2>Oyun terapisi seanslarda nasıl işler?</h2>
+<p>Küçük çocuklarla yapılan görüşmelerde oyun, çocuğun dilidir. Seanslar oyuncaklar, resim malzemeleri ve hikâyelerin bulunduğu bir odada yapılır; uzman çocuğun oyununu izler, ona eşlik eder ve oyunda tekrar eden temaları fark eder. Ebeveynler her seansa girmez, ama belirli aralıklarla yapılan ebeveyn görüşmeleriyle sürecin içinde kalır. Ayrıntılı anlatım için <a href="/oyun-terapisi-ankara/">oyun terapisi</a> sayfamıza bakabilirsiniz.</p>
+<p>Netlik için belirtelim: RN Psikoloji'de pedagog unvanıyla hizmet vermiyoruz; çocuk ve ergen görüşmelerini psikologlarımız yürütür. Pedagog ile çocuk psikoloğu arasındaki farkı <a href="/cayyolu-pedagog/">bu sayfada</a> anlattık. 12–18 yaş arasındaki gençler için <a href="/cayyolu-ergen-terapisti/">Çayyolu ergen terapisti</a> sayfamızı hazırladık.</p>""")
+
+_ek('/cayyolu-cift-terapisi/', """<h2>Tek başına gelmek mümkün mü?</h2>
+<p>Evet. Eşlerden biri henüz hazır değilse ya da görüşmeye gelmek istemiyorsa, ilişkiyle ilgili görüşmelere tek başına başlamak mümkündür. Bu görüşmelerde ilişkide sizi zorlayan döngüleri, kendi tepkilerinizi ve eşinizle konuşma biçiminizi ele alırız. Bir kişinin değişmesi bile ilişkideki dengeyi etkileyebilir; bazen eşin görüşmeye katılma isteği de bu süreçte ortaya çıkar. Tek başına başlamak "ilişkiden vazgeçmek" anlamına gelmez; ilişki için ilk adımı atmaktır.</p>
+<h2>Online çift terapisi</h2>
+<p>Eşlerden birinin şehir dışında çalıştığı, çocuk bakımı nedeniyle birlikte evden çıkmanın zor olduğu ya da yoğun haftalarda çift görüşmeleri online da yapılabilir. Görüntülü görüşmede iki eşin aynı odada ve aynı ekranın karşısında olması önerilir; sessiz bir oda, iyi bir internet bağlantısı ve kulaklık yeterlidir. İlk görüşmenin yüz yüze yapılması çoğu çift için güven ilişkisini kolaylaştırır; sonrasında görüşmeler online ya da dönüşümlü sürdürülebilir. Ayrıntılar için <a href="/online-terapi/">online terapi</a> sayfamıza bakabilirsiniz.</p>
+<p>Çift görüşmelerini kurucumuz <a href="/psikolog-rojin-nazik/">Psikolog ve Aile Danışmanı Rojin Nazik</a> ve <a href="/psikolog-elif-erdogan/">Psikolog Elif Erdoğan</a> yürütür. Çocukların da etkilendiği durumlarda <a href="/cayyolu-aile-terapisi/">aile görüşmeleri</a> planlanabilir. Uygun gün için <a href="/iletisim/">iletişim</a> sayfamızdan ya da 0552 418 79 73'ten bize ulaşabilirsiniz.</p>""",
+    [('Eşim gelmek istemiyor, tek başıma başlayabilir miyim?', 'Evet. İlişkiyle ilgili görüşmelere tek başınıza başlayabilirsiniz; eşinizin katılımı ileride, hazır olduğunda planlanabilir.')])
+
+_ek('/cayyolu-psikolog-fiyatlari/', """<h2>Çayyolu'nda psikolog ücretleri neden farklı? Fiyatı belirleyen 6 etken</h2>
+<p>Çayyolu ve çevresinde farklı merkezlerin ücretlerini karşılaştırırken rakamların neden birbirinden ayrıldığını bilmek, doğru karşılaştırma yapmanızı kolaylaştırır:</p>
+<ol>
+<li><b>Görüşme türü:</b> Bireysel, çift, aile ve çocuk görüşmeleri farklı hazırlık ve süre gerektirir.</li>
+<li><b>Seans süresi:</b> Görüşmenin kaç dakika sürdüğü; çift ve aile görüşmeleri bazen daha uzun planlanır.</li>
+<li><b>Ebeveyn görüşmeleri:</b> Çocuk ve ergen çalışmasında çocukla yapılan seansların yanında ebeveyn görüşmeleri de sürecin parçasıdır.</li>
+<li><b>Uzmanın deneyimi ve çalışma alanı:</b> Uzmanın hangi alanda ve ne kadar süredir çalıştığı.</li>
+<li><b>Görüşme biçimi:</b> Yüz yüze ya da online görüşme.</li>
+<li><b>Ofis ve ulaşım kolaylığı:</b> Ofisin konumu, otopark ve randevu saatlerinin esnekliği gibi koşullar.</li>
+</ol>
+<p>Karşılaştırma yaparken yalnızca rakama değil, görüşmenin süresine, kimin yürüttüğüne ve ebeveyn görüşmelerinin dahil olup olmadığına da bakmanızı öneririz. Çocuklar için <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> ve <a href="/oyun-terapisi-ankara/">oyun terapisi</a>, çiftler için <a href="/cayyolu-cift-terapisi/">Çayyolu çift terapisi</a> sayfalarımıza bakabilirsiniz. Güncel ücreti öğrenmek için <a href="/iletisim/">bize ulaşın</a>; telefonda görüşme türünüze göre bilgi veririz.</p>""")
+
+_ek('/eryaman-psikolog/', """<p>Bağlıca'dan gelen danışanlarımız için ayrıca <a href="/baglica-psikolog/">Bağlıca psikolog</a> sayfamızı hazırladık. Etimesgut'tan gelen aileler için ergenlerle görüşmelerin nasıl yürüdüğünü <a href="/cayyolu-ergen-terapisti/">ergen terapisti</a> sayfamızda, küçük çocuklar için oyunun nasıl kullanıldığını <a href="/oyun-terapisi-ankara/">oyun terapisi</a> sayfamızda anlattık. Etimesgut'tan gelmenin zor olduğu haftalarda yetişkin ve çift görüşmeleri online da sürdürülebilir.</p>""")
+
+_ek('/online-terapi/', """<p>Ergenlik çağındaki gençlerle bazı görüşmeler online yürütülebilir; ayrıntılar için <a href="/cayyolu-ergen-terapisti/">Çayyolu ergen terapisti</a> sayfamıza bakabilirsiniz. Online görüşmenin size uygun olup olmadığını konuşmak için 0552 418 79 73'ü arayın ya da <a href="/iletisim/">iletişim</a> sayfamızdan bize yazın; kısa bir ön görüşmeyle birlikte karar verelim.</p>""")

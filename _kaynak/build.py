@@ -244,6 +244,7 @@ AREAS = [
     ('Mutlukent', '/mutlukent-psikolog/'),
     ('Dodurga', '/dodurga-psikolog/'),
     ('Angora Evleri', '/angora-evleri-psikolog/'),
+    ('Bağlıca', '/baglica-psikolog/'),
 ]
 SEMT_KISA = {
     '/umitkoy-psikolog/': "Ümitköy'e birkaç dakika mesafede; çalışan aileler için akşam ve hafta sonu randevusu.",
@@ -259,10 +260,14 @@ SEMT_KISA = {
     '/dodurga-psikolog/': "Dodurga'da yeni düzen kuran genç aileler ve çocuklar için.",
     '/angora-evleri-psikolog/': "Angora Evleri ve Beysukent tarafında gizliliğe özen gösterilen görüşmeler.",
 }
+# Ana sayfa (kural E) değişmesin: 28 Ara akşam eklenen sayfalar ana sayfa çiplerine girmez
+_ANA_HARIC = {'/baglica-psikolog/', '/cayyolu-ergen-terapisti/'}
+
 FOCUS = [
     ('/cayyolu-cocuk-psikologu/', 'Çocuk ve Ergen Psikoloğu'),
     ('/cayyolu-cift-terapisi/', 'Çift Terapisi'),
     ('/cayyolu-aile-terapisi/', 'Aile Terapisi'),
+    ('/cayyolu-ergen-terapisti/', 'Ergen Terapisti'),
     ('/cayyolu-psikolojik-danismanlik-merkezi/', 'Psikolojik Danışmanlık Merkezi'),
     ('/cayyolu-psikolog-fiyatlari/', 'Psikolog Fiyatları'),
     ('/cayyolu-terapist/', 'Terapist'),
@@ -801,8 +806,8 @@ def home_page(recs, posts):
     areas_html = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;width:100%%;margin-bottom:14px">%s</div>' % ''.join(
         '<a href="%s" style="display:block;padding:14px 16px;border:1px solid #E3E8F0;border-radius:14px;background:#fff;text-decoration:none;color:inherit">'
         '<b style="display:block;margin-bottom:4px">%s %s psikolog</b><span style="font-size:14.5px;color:#5b6475">%s</span></a>' % (p, ICON['pin'], esc(a), esc(SEMT_KISA.get(p, '')))
-        for a, p in AREAS if p != '/') + \
-        ''.join('<a class="area-chip" href="%s">%s Çayyolu %s</a>' % (p, ICON['arrow'], esc(t)) for p, t in FOCUS)
+        for a, p in AREAS if p != '/' and p not in _ANA_HARIC) + \
+        ''.join('<a class="area-chip" href="%s">%s Çayyolu %s</a>' % (p, ICON['arrow'], esc(t)) for p, t in FOCUS if p not in _ANA_HARIC)
     latest = ''.join(blog_card(p) for p in posts[:3])
     # WordPress döneminde yıllarca 1. sırada duran başlık korunur (2026-10-05)
     title = 'Çayyolu Psikolog | Ankara Çayyolu Psikolog – RN Psikoloji'
