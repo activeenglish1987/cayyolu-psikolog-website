@@ -414,3 +414,16 @@ body.menu-open .sticky-bar{display:none}
 @media (prefers-reduced-motion:reduce){.hat-acik .sb-call::before{animation:none}}
 
 @media(max-width:360px){.page-hero{padding-top:10px}.page-hero .eyebrow{margin:0 0 4px}.page-hero h1{font-size:1.62rem;line-height:1.16;margin-top:4px}.page-hero .page-lead{font-size:.98rem;line-height:1.5;margin-bottom:8px}.page-hero .article-meta{font-size:12px;margin:6px 0 10px}}
+/* 29 Ara: imza kapanış kartı (footer üstü) — portre + Selda notu + rehbere kaydet */
+.imza{display:flex;gap:16px;align-items:center}
+.imza-foto{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;border:2px solid #E8A33D;box-shadow:0 8px 22px -10px rgba(0,0,0,.5)}
+.imza-not{margin-top:6px!important;color:#fff;font-weight:600}
+.imza-cta{display:grid;gap:10px}
+.imza-vcf{display:inline-flex;align-items:center;justify-content:center;min-height:44px;color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media (min-width:900px){.imza-foto{width:96px;height:96px}.imza-vcf{justify-content:flex-end}}
+/* 29 Ara: gündüz telefon bir tık daha önde (gece kuralları aynı) */
+.hero-btns .btn-call{position:relative}.hat-acik .hero-btns .btn-call{box-shadow:0 10px 24px -8px rgba(20,38,74,.6),0 0 0 2px #E8A33D}
+.hat-acik .hero-btns .btn-call::after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid #E8A33D;opacity:0;pointer-events:none;animation:rnHalka 4.5s ease-out 1.8s infinite}
+@keyframes rnHalka{0%{opacity:.7;transform:scale(.98)}45%,100%{opacity:0;transform:scale(1.04)}}
+.hat-acik .sticky-bar{grid-template-columns:2fr 1fr}
+@media (prefers-reduced-motion:reduce){.hat-acik .hero-btns .btn-call::after{animation:none}}

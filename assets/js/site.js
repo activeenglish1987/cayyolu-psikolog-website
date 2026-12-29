@@ -28,7 +28,7 @@
   var open = mins >= 540 && mins < 1320;
   var text = open ? 'Şu an açığız · Telefonu Selda Hanım açar.' : "Ofis her gün 09:00–22:00 açık; telefon hattı şu an kapalı. WhatsApp'tan yazabilirsiniz, telefon saatinde dönüş yapılır.";
   for (var i = 0; i < els.length; i++) {
-    if (!open) { els[i].style.display = 'none'; continue; } // mesai dışında "kapalı" yazısı gösterilmez
+    if (!open) { els[i].innerHTML = '<span class="dot"></span><span></span>'; els[i].lastChild.textContent = 'WhatsApp’tan yazın · Sabah 09:00’dan itibaren dönüş'; continue; } // 29 Ara: gizlemek yerine aynı yerde gece metni (sayfa kaymasın)
     els[i].innerHTML = '<span class="dot"></span><span></span>';
     els[i].lastChild.textContent = text;
     if (open) els[i].classList.add('is-open');

@@ -2,6 +2,8 @@
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
+# Rehber kartı (vCard): telefonlarda "Kişi ekle" ekranı açılsın
+AddType text/vcard .vcf
 AddDefaultCharset UTF-8
 AddType image/webp .webp
 AddType image/svg+xml .svg
@@ -33,6 +35,11 @@ RewriteRule ^ankara-psikolog/?$ https://www.psikologrojinnazik.com/ [R=301,L]
 RewriteRule ^cayyolu-psikolog/?$ / [R=301,L]
 RewriteRule ^psikolog-hazal-aksahin/?$ /uzmanlarimiz/ [R=301,L]
 RewriteRule ^hipnoterapist-ali-bahadir/?$ /uzmanlarimiz/ [R=301,L]
+# 2026-12-29: sık yazılan adresler 404 yerine doğru sayfaya
+RewriteRule ^hakkimda/?$ /hakkimizda/ [R=301,L]
+RewriteRule ^(ekibimiz|uzmanlar)/?$ /uzmanlarimiz/ [R=301,L]
+RewriteRule ^biyografi/?$ /psikolog-rojin-nazik/ [R=301,L]
+RewriteRule ^randevu/?$ /iletisim/ [R=301,L]
 RewriteRule ^cayyolu-psikolog-tavsiyesi-2025-en-iyi-ozel-ve-kadin-terapist-arayanlara-rehber/?$ / [R=301,L]
 RewriteRule ^cayyolu-kadin-psikolog-ve-guvenilir-psikolojik-danismanlik-hizmeti-tavsiye-edilen-psikoterapi-merkezi/?$ /uzmanlarimiz/ [R=301,L]
 RewriteRule ^cayyolu-ozel-terapi-alanlari-iliski-stres-dikkat-eksikligi-tik-uyku-ve-annelik-kaygisi-uzerine-psikolojik-destek/?$ /bireysel-danismanlik/ [R=301,L]

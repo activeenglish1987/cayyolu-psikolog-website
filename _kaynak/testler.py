@@ -133,8 +133,11 @@ if(kriz)h+='<div class="ts-kriz" role="alert"><b>Kendinize zarar verme düşünc
 h+='<h2>'+V.ad+' sonucunuz</h2><div class="ts-puan">'+t+' <small style="font-size:18px;color:#6b5f73">/ '+max+'</small></div><div class="ts-bar"><i style="width:'+Math.round(t/max*100)+'%%"></i></div>';
 h+='<p><b>'+b[3]+'</b> Bu sonuç bir tanı değildir; son iki haftadaki belirtilerinizin yoğunluğu hakkında genel bir fikir verir.</p>';
 h+='<p>'+(dusuk?'Sizi zorlayan bir durum varsa bunu konuşmak için yüksek bir puan gerekmez.':'Bu belirtiler günlük hayatınızı etkiliyorsa bir uzmanla konuşmak faydalı olabilir. İlk görüşmede ne yaşadığınız ve sizi nasıl etkilediği konuşulur, çalışma planı birlikte oluşturulur.')+'</p>';
-h+='<a class="ts-ara" href="tel:+905524187973" data-cta-area="test_sonuc">📞 Selda Hanım\\'ı Arayın · 0552 418 79 73</a><p class="ts-not">Telefonu Selda Hanım açar; uygun saati ve ücret bilgisini söyler. Her gün 09:00–22:00.</p>';
-out.innerHTML=h;out.hidden=false;var k=out.querySelector('[data-112]');if(k)k.onclick=function(ev){ev.preventDefault();location.href='tel:112'};
+h+='<p style="margin:14px 0 8px;font-weight:700">Bu sonucu bir uzmanla konuşmak ister misiniz?</p><a class="ts-ara" href="tel:+905524187973" data-cta-area="test_sonuc">📞 Telefonla bilgi alın · 0552 418 79 73</a>';
+var wm='Merhaba, sitedeki '+V.ad+' sonucum hakkında bilgi almak istiyorum.';
+h+='<a class="ts-wa" data-ts-wa data-cta-area="test_sonuc" target="_blank" rel="noopener" href="https://wa.me/905524187973?text='+encodeURIComponent(wm)+'" style="display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:8px;border:2px solid #17A34A;border-radius:14px;color:#0B7A3E;font-weight:700;text-decoration:none">WhatsApp\\'tan sorun</a>';
+h+='<label style="display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;color:#5b6470"><input type="checkbox" data-ts-ekle style="width:18px;height:18px"> Sonucumu mesaja ekle (isteğe bağlı)</label><p class="ts-not">Telefonu Selda Hanım açar. Her gün 09:00–22:00.</p>';
+out.innerHTML=h;var we=out.querySelector('[data-ts-wa]'),ek=out.querySelector('[data-ts-ekle]');if(we&&ek)ek.onchange=function(){we.href='https://wa.me/905524187973?text='+encodeURIComponent(wm+(ek.checked?' Puanım: '+t+'/'+max+'.':''))};out.hidden=false;var k=out.querySelector('[data-112]');if(k)k.onclick=function(ev){ev.preventDefault();location.href='tel:112'};
 out.scrollIntoView({behavior:'smooth',block:'start'});
 (window.dataLayer=window.dataLayer||[]).push({event:'test_tamamlandi',test:V.olcek,test_duzey:b[2]});});
 })();</script>''' % json.dumps(veri, ensure_ascii=False)

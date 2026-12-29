@@ -345,6 +345,7 @@ def head(title, desc, path, extra_ld='', og_img='/assets/img/opt/og-1200.webp', 
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-357083.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/nunito-sans-latin-2a8836.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-ext-35e12d.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/nunito-sans-latin-ext-a9a069.woff2" crossorigin>
 <script>/* GTM ertelenir: ziyaretçinin ilk dokunuşu/tuşu ya da sayfa yüklendikten 4 sn sonra yüklenir. Dönüşümler gtag (AW) ile anında sayılır. */
 (function(w,d,i){w.dataLayer=w.dataLayer||[];var y=0;function f(){if(y)return;y=1;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;d.head.appendChild(j);}['pointerdown','keydown','touchstart','wheel'].forEach(function(e){w.addEventListener(e,f,{once:true,passive:true})});w.addEventListener('load',function(){setTimeout(f,4000)});})(window,document,'%(gtm)s');</script>
 <title>%(title)s</title>
@@ -423,8 +424,8 @@ def footer_html():
     return '''</main>
 <section class="cta-band">
   <div class="wrap cta-band-inner">
-    <div><p class="eyebrow light">İlk adım</p><h2>Randevu ve bilgi için bize ulaşın.</h2><p>Kurucumuz Psikolog Rojin Nazik ve ekibi · Yaşamkent ofisi · Telefon her gün 09:00–22:00</p></div>
-    <div class="btn-row">%(call)s%(wa)s</div>
+    <div class="imza"><img class="imza-foto" src="/assets/img/rojin-imza.webp" width="96" height="96" alt="Psikolog Rojin Nazik" loading="lazy" decoding="async"><div><p class="eyebrow light">İlk adım</p><h2>Randevu ve bilgi için bize ulaşın.</h2><p>Kurucumuz Psikolog Rojin Nazik ve ekibi · Yaşamkent ofisi · Ücretsiz otopark · Hafta sonu ve akşam dahil her gün 09:00–22:00</p><p class="imza-not">Telefonu Selda Hanım açar. Aramanız sizi randevuya bağlamaz.</p></div></div>
+    <div class="imza-cta"><div class="btn-row">%(call)s%(wa)s</div><a class="imza-vcf" href="/rn-psikoloji-cayyolu.vcf" download>Numarayı rehberinize kaydedin</a></div>
   </div>
 </section>
 <footer class="site-footer">
@@ -518,7 +519,7 @@ def faq_ld(faqs=FAQS):
     return {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in faqs]}
 
 def business_ld():
-    return {'@type': 'MedicalBusiness', '@id': SITE + '/#isletme', 'name': BRAND, 'url': SITE + '/', 'parentOrganization': {'@type': 'MedicalBusiness', '@id': 'https://www.psikologrojinnazik.com/#rn-psikoloji', 'name': 'RN Psikoloji Danışmanlık Merkezi', 'url': 'https://www.psikologrojinnazik.com/'}, 'telephone': PHONE_RAW,
+    return {'@type': 'MedicalBusiness', '@id': SITE + '/#isletme', 'name': 'RN Psikoloji Çayyolu Şubesi', 'alternateName': BRAND, 'url': SITE + '/', 'parentOrganization': {'@type': 'MedicalBusiness', '@id': 'https://www.psikologrojinnazik.com/#rn-psikoloji', 'name': 'RN Psikoloji Danışmanlık Merkezi', 'url': 'https://www.psikologrojinnazik.com/'}, 'telephone': PHONE_RAW,
             'email': EMAIL, 'image': SITE + '/assets/img/opt/og-1200.webp', 'priceRange': '₺₺',
             'address': {'@type': 'PostalAddress', 'streetAddress': 'Konutkent, Dumlupınar Blv. No:399 Kat:28 Daire:121',
                         'addressLocality': 'Çankaya', 'addressRegion': 'Ankara', 'postalCode': '06810', 'addressCountry': 'TR'},
@@ -617,6 +618,12 @@ def write(path, content):
         if _i >= 0:
             content = (content[:_i] + '<p class="ucret-tel" style="margin:4px 0 10px;font-size:16px"><strong>Güncel ücreti telefonda öğrenin.</strong> Görüşme türüne göre bilgiyi birkaç dakikada verelim.</p>'
                        + content[_i:].replace('<span>Hemen Ara · 0552 418 79 73</span>', '<span>Güncel ücreti sorun · 0552 418 79 73</span>', 1))
+    # Kaygı sayfası: telefonda konuşmak zor gelen için yazılı seçenek (2026-12-29)
+    if path == '/kaygi-sorunlari/' and 'data-kaygi-wa' not in content:
+        _i = content.find('<div class="btn-row hero-btns">')
+        if _i >= 0:
+            _j = content.find('</div>', _i) + 6
+            content = content[:_j] + '<p data-kaygi-wa style="margin:8px 0 0;font-size:14.5px;color:#5b6470">Telefonda konuşmak zor geliyorsa WhatsApp’tan yazabilirsiniz; Selda Hanım size yazılı olarak da dönebilir.</p>' + content[_j:]
     # WhatsApp hazır mesajı sayfa konusuna göre (genel mesaj yerine; numara ve olay aynı) — ana sayfa (kural E) hariç (2026-12-28)
     if path != '/':
         _genel = quote('Merhaba, randevu bilgisi almak istiyorum.')
@@ -1445,6 +1452,21 @@ def main():
     open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(
         head('Sayfa bulunamadı | %s' % BRAND, 'Aradığınız sayfa bulunamadı.', '/404.html', noindex=True) + nav_html('') +
         '<section class="page-hero"><div class="wrap"><h1>Sayfa bulunamadı</h1><p class="page-lead">Aradığınız sayfa taşınmış olabilir. Ana sayfaya dönebilir ya da bize doğrudan ulaşabilirsiniz.</p><div class="btn-row hero-btns">%s%s</div><p><a class="text-link" href="/">Ana sayfa %s</a></p></div></section>' % (btn_call(), btn_wa(), ICON['arrow']) + footer_html())
+    # Google'da değerlendirme sayfası (noindex; site haritasında yok; review_click yalnız GA4 bilgisi) — 2026-12-29
+    _yc = 'https://search.google.com/local/writereview?placeid=ChIJP-9vo9o50xQRfWO1U64q174'
+    _yk = 'https://search.google.com/local/writereview?placeid=ChIJkau86GhP0xQRYgLPgXePgB0'
+    _ybtn = lambda b, u, t, alt: ('<a class="btn %s" data-yorum="%s" href="%s" target="_blank" rel="noopener" style="width:100%%;max-width:420px;justify-content:space-between">'
+                                  '<span>%s<small style="display:block;font-weight:500;font-size:13px;opacity:.85">%s</small></span>%s</a>') % ('btn-call' if b == 'cayyolu' else 'btn-wa', b, u, t, alt, ICON['arrow'])
+    os.makedirs(os.path.join(ROOT, 'yorum'), exist_ok=True)
+    open(os.path.join(ROOT, 'yorum', 'index.html'), 'w', encoding='utf-8').write(
+        head("Google'da Değerlendirme | %s" % BRAND, 'Görüşmelerimizle ilgili düşüncelerinizi Google’da paylaşabilirsiniz.', '/yorum/', noindex=True) + nav_html('') +
+        '<section class="page-hero"><div class="wrap"><p class="eyebrow">RN Psikoloji</p><h1>Deneyiminizi paylaşmak ister misiniz?</h1>'
+        '<p class="page-lead">Görüşmelerimizle ilgili düşüncelerinizi Google’da paylaşabilirsiniz. Yorumunuz isteğe bağlıdır; kimlik ya da görüşme ayrıntısı paylaşmanız gerekmez.</p>'
+        '<div class="yorum-btns" style="display:grid;gap:10px;margin:18px 0">%s%s</div>'
+        '<p style="font-size:14px;color:#5b6470">Randevu ve bilgi: <a href="tel:%s">%s</a></p></div></section>'
+        '<script>(function(){var w=document.querySelector(".yorum-btns");if(!w)return;if(/[?&]s=kizilay/.test(location.search)){var k=w.querySelector("[data-yorum=kizilay]");if(k)w.insertBefore(k,w.firstChild)}'
+        'w.addEventListener("click",function(e){var a=e.target.closest("[data-yorum]");if(a)(window.dataLayer=window.dataLayer||[]).push({event:"review_click",branch:a.getAttribute("data-yorum")})})})();</script>'
+        % (_ybtn('cayyolu', _yc, 'Çayyolu – Yaşamkent ofisi', 'RN Psikoloji Çayyolu Şubesi'), _ybtn('kizilay', _yk, 'Kızılay ofisi', 'Psikolog Rojin Nazik'), PHONE_RAW, PHONE) + footer_html())
     # Google Ads'e özel sade açılış sayfaları (noindex; site haritasına eklenmez) — _kaynak/reklam.py
     import reklam
     print('reklam sayfaları:', ', '.join(reklam.cayyolu_yaz(ROOT)))
