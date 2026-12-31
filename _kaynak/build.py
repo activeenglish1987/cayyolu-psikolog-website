@@ -1180,11 +1180,17 @@ def landing_page(cfg):
     return article_page(rec, body, [('Ana Sayfa', '/'), (cfg['h1'], None)], kicker='RN Psikoloji · Yaşamkent ofisi',
                         lead=cfg['lead'], extra_after=after, extra_ld=[faq_ld(faqs), service_ld(cfg)], desc=cfg['desc'], title_tag=cfg['title'])
 
+# 31 Ara: hizmet şemasında semt + komşu semtler (areaServed)
+SEMT_KOMSU = {'/bilkent-psikolog/': ('Bilkent', 'Beytepe'), '/eryaman-psikolog/': ('Eryaman', 'Etimesgut', 'Elvankent'),
+              '/umitkoy-psikolog/': ('Ümitköy', 'Çayyolu', 'Koru'), '/incek-psikolog/': ('İncek', 'Alacaatlı'),
+              '/konutkent-psikolog/': ('Konutkent', 'Yaşamkent', 'Çayyolu'), '/yasamkent-psikolog/': ('Yaşamkent', 'Konutkent', 'Çayyolu')}
+
 def service_ld(cfg):
     area = cfg['kw'].replace(' psikolog', '').replace(' Psikolog', '')
     return {'@type': 'Service', 'name': cfg['h1'], 'serviceType': 'Psikolojik danışmanlık', 'url': SITE + cfg['path'],
             'provider': {'@id': SITE + '/#isletme'},
-            'areaServed': {'@type': 'Place', 'name': '%s, Ankara' % area} if 'psikolog' in cfg['kw'].lower() and len(cfg['kw'].split()) == 2 else {'@type': 'City', 'name': 'Ankara'}}
+            'areaServed': ([{'@type': 'Place', 'name': n + ', Ankara'} for n in SEMT_KOMSU[cfg['path']]] if cfg['path'] in SEMT_KOMSU else
+                           {'@type': 'Place', 'name': '%s, Ankara' % area} if 'psikolog' in cfg['kw'].lower() and len(cfg['kw'].split()) == 2 else {'@type': 'City', 'name': 'Ankara'})}
 
 # ---------------------------------------------------------------- diğer özel sayfalar
 def experts_page(rec):
