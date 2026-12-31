@@ -1189,10 +1189,25 @@ def service_ld(cfg):
 # ---------------------------------------------------------------- diğer özel sayfalar
 def experts_page(rec):
     body = '<p class="page-lead">RN Psikoloji Çayyolu şubesinde çocuk, ergen, yetişkin ve çift görüşmeleri yürüten uzmanlarımız.</p>' + expert_cards()
+    rehber = '''<h2>Hangi uzmanla görüşeceğimi nasıl öğrenirim?</h2>
+<p>Bunu sizin tek başınıza çözmeniz gerekmez. Aradığınızda telefonu Selda Hanım açar; başvuru nedeninizi birkaç cümleyle anlatmanız yeterlidir. Görüşmenin kimin için olduğu (çocuk, ergen, yetişkin, çift ya da aile), konunun ne olduğu ve yüz yüze mi online mı görüşmek istediğiniz konuşulur; buna göre size uygun uzman ve gün birlikte belirlenir. Aramanız sizi randevuya bağlamaz; yalnızca bilgi almak için de arayabilirsiniz.</p>
+<p>Ekibimizde iki psikolog görüşme yapar. <a href="/psikolog-rojin-nazik/">Psikolog Rojin Nazik</a> ağırlıklı olarak yetişkin, bireysel, çift ve aile görüşmeleri yürütür. <a href="/psikolog-elif-erdogan/">Psikolog Elif Erdoğan</a> yetişkin ve ergen görüşmeleri, çift danışmanlığı, oyun terapisi ve psikolojik test değerlendirmesi alanlarında çalışır. İki uzmanımız da Yaşamkent ofisinde yüz yüze ve <a href="/online-terapi/">online</a> görüşme yapar.</p>
+<h2>Çocuğum ya da ergenim için uygun uzman nasıl belirlenir?</h2>
+<p>Çocuk ve ergen başvurularında süreç çoğunlukla ebeveynle yapılan bir ön görüşmeyle başlar. Bu görüşmede çocuğun yaşı, okul ve evdeki durumu, sizi kaygılandıran davranışlar ve daha önce bir uzmana başvurulup başvurulmadığı konuşulur. Küçük yaştaki çocuklarda oyunla çalışmak daha uygun olabileceğinden <a href="/oyun-terapisi-ankara/">oyun terapisi</a> deneyimi olan uzmanımız önerilir; ergenlerde ise gencin kendini rahat ifade edebileceği, mahremiyetine özen gösterilen bir görüşme düzeni kurulur. Hangi uzmanın uygun olduğu bu ön görüşmeden sonra size açıkça söylenir. Ayrıntılı bilgi için <a href="/cayyolu-cocuk-psikologu/">Çayyolu çocuk psikoloğu</a> ve <a href="/cayyolu-ergen-terapisti/">ergen terapisti</a> sayfalarına bakabilirsiniz.</p>
+<h2>Rojin Hanım'la görüşmek istersem ne yapmalıyım?</h2>
+<p>Aradığınızda görüşmeyi Rojin Hanım'la yapmak istediğinizi belirtmeniz yeterli; takvimindeki uygun gün ve saatleri Selda Hanım size iletir. Belirli bir uzman tercihiniz yoksa da bunu söylemeniz yeterlidir; başvuru nedeninize göre size en uygun seçenek önerilir.</p>
+<p class="uzman-gozlem"><strong>Uzmandan gözlem:</strong> Danışanların ilk telefonda en çok çekindiği şey "doğru kişiye mi düştüm" sorusudur. Oysa ilk görüşmenin amacı da tam olarak budur: birbirinizi tanımak ve birlikte çalışmanın size iyi gelip gelmeyeceğini görmek. Uyum olmadığını hissederseniz bunu söylemeniz hiçbir sorun yaratmaz; ekip içinde başka bir uzmanla devam etmek mümkündür.</p>'''
+    sss = [
+        ('Hangi uzmanla görüşeceğimi ben mi seçmeliyim?', 'Hayır. Telefonda başvuru nedeninizi kısaca anlatmanız yeterlidir; görüşmenin kimin için olduğuna ve konuya göre size uygun uzman önerilir. Belirli bir uzman tercihiniz varsa bunu söyleyebilirsiniz.'),
+        ('Çocuğum için ilk görüşmeye kim gelmeli?', 'Çocuk başvurularında süreç çoğunlukla ebeveynle yapılan bir ön görüşmeyle başlar. Çocuğun katılacağı görüşmelerin düzeni bu ön görüşmeden sonra birlikte planlanır.'),
+        ('Uzmanlarınız online görüşme yapıyor mu?', 'Evet. İki uzmanımız da Yaşamkent ofisinde yüz yüze görüşmenin yanında online görüşme de yapar. Randevu ve bilgi için 0552 418 79 73 numarasını arayabilir ya da WhatsApp\'tan yazabilirsiniz.'),
+    ]
     bc, bld = breadcrumb([('Ana Sayfa', '/'), ('Uzmanlarımız', None)])
-    return head('Uzmanlarımız | %s' % BRAND, ACIKLAMA['/uzmanlarimiz/'], rec['path'], ld(business_ld(), bld)) + nav_html(rec['path']) + '''
+    return head('Uzmanlarımız | %s' % BRAND, ACIKLAMA['/uzmanlarimiz/'], rec['path'], ld(business_ld(), bld, faq_ld(sss))) + nav_html(rec['path']) + '''
 <section class="page-hero"><div class="wrap">%s<h1>Uzmanlarımız</h1><div class="btn-row hero-btns">%s%s</div>%s</div></section>
-<section class="section section-tight"><div class="wrap">%s</div></section>''' % (bc, btn_call(), btn_wa(), OPEN_ROTA, body) + footer_html()
+<section class="section section-tight"><div class="wrap">%s</div></section>
+<section class="section"><div class="wrap narrow">%s%s</div></section>
+<section class="section section-alt"><div class="wrap narrow">%s%s</div></section>''' % (bc, btn_call(), btn_wa(), OPEN_ROTA, body, rehber, inline_cta('Merhaba, hangi uzmanla görüşebileceğim konusunda bilgi almak istiyorum.', 'Size uygun uzmanı birlikte belirleyelim'), section_head('Uzmanlarımız hakkında', 'Sık sorulan sorular'), faq_html(sss)) + footer_html()
 
 def contact_page(rec):
     bc, bld = breadcrumb([('Ana Sayfa', '/'), ('İletişim', None)])
