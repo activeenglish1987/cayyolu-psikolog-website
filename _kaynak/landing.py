@@ -451,7 +451,7 @@ LANDINGS = [
  'path': '/cayyolu-psikolog-fiyatlari/',
  'kw': 'Çayyolu psikolog fiyatları',
  'h1': 'Çayyolu Psikolog Fiyatları ve Seans Ücretleri',
- 'title': 'Çayyolu Psikolog Fiyatları 2026 | Seans Ücretleri – RN Psikoloji',
+ 'title': 'Çayyolu Psikolog Fiyatları 2027 | Seans Ücretleri – RN Psikoloji',
  'desc': "Çayyolu, Yaşamkent ve Konutkent'te psikolog seans ücretleri: bireysel, çift, aile, çocuk ve ergen görüşmelerinde ücreti belirleyen etkenler ve güncel bilgi. Tel: 0552 418 79 73.",
  'lead': "Seans ücretleri uzmana ve görüşme türüne göre değişir. Güncel ücret bilgisini arayarak ya da WhatsApp'tan yazarak birkaç dakika içinde öğrenebilirsiniz; bu sayfada ücreti belirleyen etkenleri özetledik.",
  'body': """
